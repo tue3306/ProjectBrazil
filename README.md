@@ -6,18 +6,17 @@ Jogo 3D de sobrevivência e terror em um Brasil depois da Febre do Sereno. Os in
 
 Roda no navegador, no seu computador e sem internet. Um jogador só. **Para adultos: tem sangue e violência.**
 
-[![Prévia do trailer](trailer/previa.gif)](trailer/trailer-2.mp4)
+[![Prévia do trailer](trailer/previa.gif)](https://github.com/tue3306/ProjectBrazil/raw/main/trailer/trailer-2.mp4)
 
 ## Trailers
 
-- [Trailer 2](trailer/trailer-2.mp4): 70 segundos, 1080p, com som
-- [Trailer 1](trailer/trailer-1.mp4): 36 segundos, o primeiro rascunho
+- [Baixar o trailer 2](https://github.com/tue3306/ProjectBrazil/raw/main/trailer/trailer-2.mp4): 70 segundos, 1080p, com som (50 MB)
+- [Baixar o trailer 1](https://github.com/tue3306/ProjectBrazil/raw/main/trailer/trailer-1.mp4): 36 segundos, o primeiro rascunho, com som (17 MB)
 
-Se o vídeo não abrir na página, use o botão de baixar do GitHub.
+A imagem acima é uma prévia sem som. O GitHub não toca vídeos deste tamanho na página, por isso os links baixam o arquivo.
 
-| | |
-|---|---|
 | ![Catedral ao pôr do sol](trailer/fotos/1.jpg) | ![Morro ao entardecer](trailer/fotos/2.jpg) |
+|---|---|
 | ![Tiros na escadaria](trailer/fotos/3.jpg) | ![Camburão contra a horda](trailer/fotos/4.jpg) |
 | ![Porta explodindo](trailer/fotos/5.jpg) | ![Avião decolando](trailer/fotos/6.jpg) |
 
