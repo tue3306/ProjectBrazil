@@ -1,0 +1,4 @@
+// O litoral tem mais comida que o Planalto, na mesma renda e no mesmo dia, em cinco sementes.
+import test from 'node:test';
+import { assert } from './ajuda.js'; import { mapa, predios, revistar, media, CASAS } from './ajuda_mapa.js';
+for (const semente of ['r1', 'r2', 'r3', 'r4', 'r5']) test(`semente ${semente}: cem casas do subúrbio contra cem da cidade-satélite`, async () => { const v = {}; for (const r of ['suburbio', 'cidade_satelite']) { const m = await mapa(r, semente); const l = (await predios(m, CASAS, 130)).filter((c) => c.p.renda === 1).slice(0, 100); assert.ok(l.length >= 60, `${r}: ${l.length} casas de renda 1`); v[r] = media(l.map((c) => revistar(m.sim, c, { fundo: false })), (c) => c.dias); } console.log(`${semente}: litoral ${v.suburbio.toFixed(2)} e Planalto ${v.cidade_satelite.toFixed(2)} dias por casa`); assert.ok(v.suburbio > v.cidade_satelite, JSON.stringify(v)); });

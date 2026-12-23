@@ -1,0 +1,85 @@
+{
+  "sangue": { "perda_min": 0.03, "recupera_h": 0.0065, "morre": 0.07, "desmaia": 0.48, "chance_desmaio": 0.55, "fraco": 0.82, "muito_fraco": 0.5, "desmaio_min": [3, 9], "nao_acorda": 0.2},
+  "ferida": {
+    "minima": 0.04, "maximo": 26, "maximo_cicatrizes": 14, "golpe_fatal": [0.74, 1.0], "trauma_fatal": 1.7, "desmaio_cabeca": 0.62,
+    "grave": 0.52, "escorre": 0.2, "coagula_pressao_min": 12, "coagula_curativo_min": 45, "coagula_ponto_min": 3, "coagula_repouso_min": 700, "estanca_curativo": 3.2, "estanca_pressao": 4.5, "estanca_repouso": 0.8, "curativo_segura": 0.85, "curativo_estanca": 2.6, "ponto_segura": 0.92, "pressao_min": 14, "corpo_tampa": 0.45, "corpo_jorra": 0.4,
+    "poeira_h": 0.012, "suja_h": 0.028, "suja_sangue": 0.02, "suja_pus": 0.0004, "suja_molhado_h": 0.09, "suja_chao_passo": 0.00006, "curativo_velho": 0.6, "curativo_contamina_h": 0.035, "curativo_teto": 0.8, "limpo_dura_h": 10,
+    "infecta_h": 0.042, "infecta_rasa": 0.35, "imune_h": 0.013, "imune_repouso": 0.004, "imune_coberta": 0.012, "antibiotico_h": 0.09, "infectada": 0.35, "febre_acima": 0.55, "febre_graus": 1.7, "espalha_acima": 0.92, "espalha_chance_h": 0.07,
+    "cura_base": 0.34, "cura_coberta": 0.24, "cura_limpa": 0.18, "cura_ponto": 0.34, "cura_repouso": 0.24, "cura_fraco": 0.45, "sem_tala": 0.3, "piora_infectada": 0.9, "sangrando_cura": 0.25,
+    "fechando": 0.55, "reabre_corrida": 0.0011, "uso_piora": 0.00005, "torta_a_partir": 0.55, "torta_peso": 0.16, "tetano_chance": 0.042, "tetano_sujo": 0.35, "tetano_h": 6, "tetano_limpo": 0.12
+  },
+  "roupa": { "segura": 0.72, "amortece": 0.7, "gasta": 0.05, "rasga": 0.1, "mancha": 0.35, "grossa": 0.12 },
+  "dor": { "infectada": 0.35, "coberta": -0.12, "pomada": -0.4, "imobilizada": -0.42, "peso_parte": 1.05, "adrenalina": 0.42, "ardor_min": 3.5, "desmaia": 0.93, "chance_desmaio": 0.02, "geme_acima": 0.62, "mancar": 0.1, "correr_ate": 0.5 },
+  "mao": { "solta_acima": 0.34, "solta_golpe": 0.3, "solta_min": 0.012, "coberta": 0.45 },
+  "tratar": {
+    "alcance": 2.2, "chao": 0.62, "habilidade": 0.42, "luz_minima": 0.55, "maos_sujas": 0.22, "mao_ruim": 0.4, "dor": 0.28, "panico": 0.3, "uma_mao": 0.82, "variacao": 0.05, "bom": 0.62, "medio": 0.36, "agua_l": 0.3,
+    "segundos": { "estancar": 8, "limpar": 7, "pomada": 6, "curativo": 9, "trocar": 11, "costurar": 24, "imobilizar": 16, "tirar_corpo": 13, "mito": 8, "remedio": 3, "examinar": 7, "febre": 6, "sapato": 2.5, "agua_parada": 7, "espelho": 4 },
+    "limpeza": { "antisseptico": 0.97, "alcool_70": 0.92, "cachaca": 0.52, "sabao": 0.8, "agua_tratada": 0.6, "agua_comum": 0.44, "agua_turva": 0.16 },
+    "arde": { "antisseptico": 0.12, "alcool_70": 0.38, "cachaca": 0.42, "sabao": 0.12, "agua": 0.03, "costurar": 0.55, "tirar_corpo": 0.35, "imobilizar": 0.25 },
+    "turva_suja": 0.18, "costura": { "kit_sutura": 0.97, "agulha_linha": 0.55, "fita_silver": 0.3, "esparadrapo": 0.34 }, "pontos_abrem": 0.12, "limpa_pus": 0.75,
+    "tala": { "tala": 1, "madeira": 0.62, "papel": 0.36, "faixa": 0.5 },
+    "pinca": { "alicate": 0.72, "agulha_linha": 0.75, "tesoura": 0.55, "faca_cozinha": 0.42, "maos": 0.34 }, "pano_comum": 0.26, "pomada": 0.95, "pomada_min": 480, "maos_estancam": 0.62, "pano_estanca": 0.9, "fixa_ajuda": 0.12, "aprende": 0.6,
+    "kit": { "item": "kit_primeiros", "usos": 8, "base": { "estancar": 0.95, "limpar": 0.95, "curativo": 0.9, "trocar": 0.9 } }, "acudir": { "raio": 25, "alcance": 1.9, "confia": 0.45, "perigo": 7 }
+  },
+  "mitos": {
+    "cafe": { "itens": ["cafe_po"], "tipos": ["arranhao", "corte", "perfuracao", "mordida"], "sujo": 0.3, "inf": 0.04, "dor": 0.08, "sangra": -0.12, "descobre_h": 6 },
+    "oleo": { "itens": ["oleo"], "tipos": ["queimadura"], "sujo": 0.28, "inf": 0.05, "dor": 0.22, "sangra": 0, "descobre_h": 2 },
+    "fumo": { "itens": ["fumo_corda"], "tipos": ["perfuracao"], "bicho": true, "sujo": 0.3, "inf": 0.05, "dor": 0.05, "sangra": 0, "descobre_h": 1.5 },
+    "amarrar": { "itens": ["corda", "barbante", "arame"], "tipos": ["perfuracao"], "bicho": true, "sujo": 0, "inf": 0.03, "dor": 0.3, "sangra": 0, "piora_veneno": 0.12, "descobre_h": 1 }
+  },
+  "remedio": {
+    "dor": { "forca": 0.5, "horas": 5, "cheio": 0.42 }, "febre": { "forca": 0.6, "horas": 5, "cheio": 0.42 }, "infeccao": { "forca": 0.42, "horas": 15, "cheio": 0.72 }, "alergia": { "forca": 0.85, "horas": 8, "cheio": 0.5 },
+    "hidrata": { "forca": 0.6, "horas": 6, "cheio": 0.8 }, "veneno": { "forca": 1, "horas": 60, "cheio": 0.5 }, "vitamina": { "forca": 0.5, "horas": 24, "cheio": 0.45 }, "calma": { "forca": 0.55, "horas": 7, "cheio": 0.4 }, "enjoo": { "forca": 0.3, "horas": 3, "cheio": 1.1 }, "tosse": { "forca": 0.65, "horas": 6, "cheio": 0.45 }, "intestino": { "forca": 0.6, "horas": 8, "cheio": 0.42 },
+    "cha_forca": 0.26, "abuso": 0.45, "soro_l": 1
+  },
+  "doenca": {
+    "sobe": 0.18, "desce": 0.4, "febre_graus": 3.1, "febre_remedio": 0.55, "crise_curso": 2.6, "crise_alivia_h": 0.02, "crise_grave": 0.45, "crise_sangue": 0.4, "crise_avisa_min": 240, "fraco_dose": 0.5, "fraco_dura": 0.35, "cuidado_encurta": 0.45, "cuidado_ameniza": 0.4, "agua_l_h": 0.09, "sangue_h": 0.012,
+    "sintoma_cada_min": 55, "avisa_h": 5, "tosse_s": [14, 70], "tosse_baixa": 4, "tosse_folego": 0.05, "contagia_h": 0.09, "contagia_raio": 3, "repouso_min": 80, "nivel": [0.15, 0.5], "npc_fala_min": 95, "remissao_repouso": 0.45,
+    "pesa": {
+      "dor": { "dor_corpo": 0.34, "dor_pernas": 0.38, "colica": 0.36, "dor_picada": 0.55, "dor_olhos": 0.14, "garganta": 0.12, "espasmo": 0.5, "inchaco": 0.15 }, "fraco": { "fraqueza": 0.9, "febre": 0.22, "intestino": 0.25, "sono_pesado": 0.3 }, "tremor": { "calafrio": 0.7, "tremor": 1, "espasmo": 0.9, "formigamento": 0.4 },
+      "confuso": { "confusao": 1, "tontura": 0.55 }, "ar": { "falta_ar": 1, "tosse": 0.25, "coracao": 0.35 }, "rigido": { "rigidez": 1 }
+    }
+  },
+  "mosquito": { "raio": 20, "por_foco": 0.05, "maximo": 0.34, "transmite": 0.05, "temp_minima": 18, "horas_fortes": [5, 6, 7, 8, 16, 17, 18, 19], "fora_de_hora": 0.3, "com_agua": 0.55, "repelente": 0.1, "repelente_h": 6, "mosquiteiro": 0.1, "fechado": 0.45, "vento": 0.5, "larva_h": 60, "agua_seca_h": 240, "volta_a_encher": ["calha", "planta_vaso", "barco_seco", "fonte", "buraco_asfalto", "caixa_dagua", "cisterna", "tambor", "balde_goteira"], "focos": ["pneus", "vaso_pneu", "vaso_balde", "tambor", "balde_goteira", "calha", "caixa_dagua", "cisterna", "planta_vaso", "barco_seco", "fonte", "buraco_asfalto"]},
+  "enxurrada": { "chuva": 0.55, "demora_min": 25, "escoa_min": 90, "por_min": 0.02, "poca_por_min": 0.006, "sem_ferida": 0.06, "rato": 1.8, "bota": 0.12, "contrai": 0.16, "limpa_min": 0.004, "lavar": 0.7 },
+  "frio": { "molhado": 0.45, "temp": 17, "chance_h": 0.02, "cansado": 1.7, "cansaco": 70, "umido": 1.35, "vitamina": 0.6 },
+  "calor": { "corpo_c": 39.3, "por_grau": 0.4, "npc_temp": 35, "npc_chance_h": 0.03, "de": 32, "faixa": 12, "sol_graus": 8, "chapeu": 0.5, "protetor": 0.65, "protetor_h": 4, "parado": 0.3, "lida_met": 2.2, "acao_met": 2.4, "agua": 0.14, "sede": 0.24, "alivia_h": 0.7, "avisa": [0.42, 0.75], "dose_sol": [0.6, 1] },
+  "peconha": {
+    "mato_passo": 0.00016, "entulho_passo": 0.0001, "sapato": 0.05, "sapato_molhado": 1.6, "horas_fora": 6, "gravidade": 0.12, "noite": 1.5, "seca_sem_choque": 0.25,
+    "bichos": { "cobra": { "doenca": "picada_cobra", "roupa": 1.7, "dose": [0.65, 1] }, "escorpiao": { "doenca": "picada_escorpiao", "roupa": 1.3, "dose": [0.45, 1] }, "aranha": { "doenca": "picada_aranha", "roupa": 1.3, "dose": [0.4, 0.95] } }, "alergico": 0.6
+  },
+  "queda": { "comeca": 1.6, "por_metro": 0.17, "fratura": 0.42, "entorse": 0.55, "mortal": 7.5, "agachado": 0.85, "rolando": 0.45, "rola_ileso": 0.55 },
+  "chao": { "caco_passo": 0.16, "caco_correndo": 1.8, "descalco": 1.5, "caco_fica": 0.45, "atrito": { "nenhum": 1.2, "chinelo": 0.9, "galocha": 1.25, "botina": 0.75, "tenis": 0.35, "outro": 0.6 }, "molhado": 1.7, "carga": 0.8, "bolha_passos": 5200, "mao_segundos": 260, "vidro_janela": 0.3, "fogo_s": 1.2, "fogo_grav": 0.26, "fumaca_min": 0.05, "fumaca_acima": 0.25 },
+  "cicatriz": { "chuva_h": 12, "acerta": 0.8, "engana": 0.03, "dor": 0.14, "descanso_h": 30, "frio": 14, "umida": 0.72, "salto": 0.12, "memoria": 0.03 },
+  "vacina": { "em_dia": 0.35, "velha": 0.45, "protege_em_dia": 0.97, "protege_velha": 0.75, "ameniza": 0.6 },
+  "umidade": { "seca_min": 150, "sol": 2, "bota_ate": 0.32, "altura": { "pe": 0.03, "perna": 0.22, "coxa": 0.55, "mao": 0.75, "abdome": 0.95, "torax": 1.2 }, "piso": { "agua_rasa": 0.3, "lama": 0.06, "lama_mangue": 0.16 }, "mole_min": 420, "mole_avisa": 200 },
+  "sereno": {
+    "chance": { "mordida": 0.72, "arranhao": 0.2, "fluido": 0.035, "mofo": 0.5 }, "espera_min": 22, "lavar_ajuda": { "mordida": 0.85, "arranhao": 0.5, "fluido": 0.3 }, "lavar_ate_min": 12, "dedupe_s": 1.2,
+    "incubacao_h": { "mordida": [14, 34], "arranhao": [24, 56], "fluido": [36, 72], "mofo": [40, 80] }, "febre_h": [14, 26], "delirio_h": [7, 14], "conversao_min": [18, 45], "seco_atrasa": 0.3, "cuidado_atrasa": 0.25,
+    "febre_graus": [1.0, 2.9], "reacao_chance": 0.4, "raro": 0.16, "raro_exige": 0.52, "folha_chance": 0.5, "fluido_coberta": 0.12, "mofo_min": 0.0017, "mofo_perto": 6, "mofo_ninho": 0.9, "mofo_mancha": 0.28, "mofo_limpa_h": 0.022, "mofo_pega": 0.55, "mofo_chance_h": 0.16, "mofo_tosse": 0.3, "filtro_gasta": 0.00035,
+    "levanta_min": [6, 22], "levanta_seco": 0.04, "engano_s": [22, 75], "engano_febre": 0.12, "npc_esconde": 0.55, "npc_fala_min": [4, 16]
+  },
+  "mente": {
+    "panico": { "alcance": 18, "sobe_s": 1.6, "desce_s": 0.075, "pesos": { "atacando": 1.25, "perseguindo": 1, "despertando": 0.45, "investigando": 0.5, "procurando": 0.6, "vagando": 0.36, "caido": 0.12, "dormente": 0.07 }, "ouvido": 0.3, "cerco_raio": 6, "cerco": 0.35, "agarrado": 0.75, "escuro": 0.2, "escuro_abaixo": 0.14, "companhia": 0.78, "calo": 0.45, "acostuma": 0.0006, "ataque": 0.9, "ataque_s": 5, "ataque_dura_s": 20, "ataque_descanso_min": 45, "grito": 0.14, "visto_susto": 0.28, "susto_dist": 5 },
+    "estresse": { "panico_min": 0.0065, "dor_min": 0.0012, "falta_min": 0.0005, "sujo_min": 0.00016, "escuro_min": 0.0006, "calma_min": 0.0009, "abrigo": 1.7, "sono_min": 0.0021, "piso_trauma": 0.22 },
+    "tristeza": { "cai_h": 0.0042, "solidao_h": 0.004, "chuva_h": 0.0008, "piso_luto": 0.1 },
+    "tedio": { "sobe_h": 0.026, "parado": 1.7, "novo": 0.05, "agir": 0.0045, "perigo_min": 0.02, "sono_h": 0.01 },
+    "solidao": { "sobe_h": 0.019, "folga_h": 5, "gente_h": 0.11, "bicho_h": 0.035, "raio": 12, "fala": 0.012, "radio": 0.02 },
+    "culpa": { "cai_h": 0.0016, "tristeza_h": 0.005 }, "trauma": { "cai_h": 0.0005, "marca_cai_h": 0.0022 },
+    "eventos": { "membro": { "panico": 0.12, "estresse": 0.03, "raio": 9 }, "poca": { "panico": 0.05 }, "cadaver": { "estresse": 0.012, "tristeza": 0.008 }, "mata_sereno": { "estresse": 0.006, "culpa": 0.0015 }, "mata_conhecido": { "estresse": 0.2, "tristeza": 0.4, "culpa": 0.32, "trauma": 0.22 }, "mata_gente": { "estresse": 0.28, "tristeza": 0.28, "culpa": 0.5, "trauma": 0.3 }, "ve_morrer": { "panico": 0.25, "estresse": 0.2, "tristeza": 0.18, "trauma": 0.1, "raio": 25 }, "abandona": { "tristeza": 0.2, "culpa": 0.4, "trauma": 0.16, "estresse": 0.1 }, "perde_amigo": { "tristeza": 0.45, "culpa": 0.22, "trauma": 0.12 }, "desmaio": { "estresse": 0.12, "trauma": 0.08 }, "mordida": { "panico": 0.5, "estresse": 0.3 }, "trovao": { "panico": 0.04 }, "tiro": { "panico": 0.12, "estresse": 0.02 } },
+    "alivio": {
+      "conversa": { "solidao": 0.16, "tedio": 0.09, "estresse": 0.04, "tristeza": 0.02, "culpa": 0.01 }, "musica_min": { "tedio": 0.007, "estresse": 0.004, "tristeza": 0.0015 }, "cozinhar": { "tedio": 0.1, "estresse": 0.05, "tristeza": 0.02 }, "bicho": { "solidao": 0.09, "estresse": 0.05, "tristeza": 0.03, "tedio": 0.05 },
+      "rezar": { "estresse": 0.13, "tristeza": 0.05, "culpa": 0.05, "panico": 0.4 }, "velar": { "tristeza": 0.12, "culpa": 0.12, "estresse": 0.05 }, "enterrar": { "tristeza": 0.1, "culpa": 0.16, "estresse": 0.04 }, "enterrar_sereno": { "culpa": 0.04, "estresse": 0.02 }, "lembrar": { "solidao": 0.09, "tristeza": -0.025, "estresse": 0.05 }, "cuidar": { "culpa": 0.05, "tristeza": 0.03, "solidao": 0.03 }, "respirar": { "panico": 0.5, "estresse": 0.03 }
+    },
+    "lazer": {
+      "romance": { "segundos": 45, "pose": "ler", "tedio": 0.26, "estresse": 0.07, "luz": true }, "revista": { "segundos": 25, "pose": "ler", "tedio": 0.16, "estresse": 0.03, "luz": true }, "domino": { "segundos": 40, "pose": "sentado", "tedio": 0.24, "estresse": 0.06, "solidao": 0.12, "tristeza": 0.03, "social": true }, "baralho": { "segundos": 35, "pose": "sentado", "tedio": 0.2, "estresse": 0.05, "solidao": 0.09, "social": true },
+      "bola": { "segundos": 35, "pose": "chutar", "tedio": 0.24, "estresse": 0.09, "solidao": 0.12, "tristeza": 0.04, "social": true, "som": "golpe", "folego": 0.35, "kcal": 45, "fora": true }, "violao": { "segundos": 45, "pose": "violao", "tedio": 0.26, "estresse": 0.12, "tristeza": 0.07, "solidao": 0.05, "som": "violao" }, "brinquedo": { "segundos": 14, "pose": "mexer", "tedio": 0.05, "tristeza": -0.04, "solidao": 0.04 },
+      "mesa_sinuca": { "segundos": 40, "pose": "mexer", "tedio": 0.24, "estresse": 0.07, "solidao": 0.1, "social": true, "som": "golpe" }, "brinquedo_praca": { "segundos": 14, "pose": "sentado", "tedio": 0.08, "tristeza": -0.03, "estresse": 0.03 }, "outro": { "segundos": 25, "pose": "mexer", "tedio": 0.06, "estresse": 0.02 }
+    },
+    "repete": 0.5, "repete_volta_dias": 2.5, "sozinho_social": 0.45, "junto_social": 1.25, "raio_junto": 5, "segundos": { "rezar": 25, "velar": 24, "enterrar": 70, "lembrar": 10, "respirar": 9 }, "rezar_cheio_h": 7, "enterro_folego": 0.5, "enterro_kcal": 160,
+    "niveis": [0.18, 0.38, 0.6, 0.82], "frase_h": 6, "susto_corpo": 0.12,
+    "marcas": { "quase_morri": { "forca": 0.7, "sangrar": 1.6 }, "matei": { "forca": 0.9, "conversa": 0.6 }, "sozinho": { "forca": 0.6, "dias": 3, "solidao": 0.65 }, "perda": { "forca": 0.8, "tristeza": 0.12 }, "abandonei": { "forca": 0.8 } }, "marca_some": 0.1, "marca_alivia": 0.05, "marca_conversa": 0.03, "marca_fica": 0.95, "silencio_acima": 0.3,
+    "abandono": { "perto_m": 14, "longe_m": 32, "horas": 24, "gravidade": 0.45, "culpa_ir": 0.1 }, "gatilho": { "minimo": 0.25, "depois_min": 180, "descanso_h": 5, "panico": 0.45, "lugar_m": 7 },
+    "pesa": { "panico": { "velocidade": -0.06, "forca": -0.06, "acao": 0.24, "mira": 0.42, "percepcao": 0.25 }, "ataque": { "velocidade": 0.2, "acao": 0.35, "mira": 0.45, "percepcao": 0.35, "folego": 0.5, "recuperar": 0.5 }, "estresse": { "acao": 0.12, "mira": 0.1, "percepcao": 0.08, "recuperar": 0.15 }, "tristeza": { "acao": 0.14, "forca": 0.06, "aprender": 0.25, "recuperar": 0.1 }, "tedio": { "acao": 0.07, "aprender": 0.1, "percepcao": 0.05 }, "solidao": { "aprender": 0.08, "recuperar": 0.05 } }
+  }
+}

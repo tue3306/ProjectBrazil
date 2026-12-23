@@ -1,0 +1,26 @@
+// Esquema de data/receitas.json. Um só arquivo para cozinhar, preparar, deixar de repouso, curar, fabricar, desmontar e consertar.
+// Ingrediente: "arroz_1kg*0.35kg" (peso), "prego*8" (unidade), "fita_silver*4u" (usos), "#faca" (etiqueta ou função do balanço), "~gasolina*0.2l" (líquido).
+const INGREDIENTE = /^([#~]?)([a-z0-9_]+)(?:\*(\d+(?:\.\d+)?)(kg|l|u)?)?$/;
+const PRECISA = { cozinha: ['resultado', 'qtd', 'preparo', 'fogo', 'papeis', 'calor', 'vasilha'], preparo: ['resultado', 'qtd', 'preparo', 'papeis'], repouso: ['resultado', 'qtd', 'preparo', 'horas', 'papeis'], cura: ['resultado', 'como', 'horas', 'rende', 'papeis'], fabricar: ['minutos', 'papeis'], desmontar: ['alvo', 'minutos', 'volta'], conserto: ['alvo', 'minutos', 'ganho', 'perda'] };
+export default {
+  forma: 'mapa',
+  campos: {
+    tipo: 'um:cozinha|preparo|repouso|cura|fabricar|desmontar|conserto', nome: 'texto', grupo: 'um:refeicao|acompanhamento|doce|bebida|conserva|saude|luz|material|arma|agua|roupa|bolsa|abrigo|armadilha|ferramenta|lazer|desmontar|conserto',
+    resultado: 'id:itens?', objeto: 'id:moveis?', qtd: 'numero>0?', junto: 'mapa:numero>0?', papeis: 'lista?', ferramentas: 'lista:texto?', habilidade: 'id:habilidades', nivel: 'numero>=0', dificuldade: 'numero0a1', aprende: 'qualquer?',
+    // cozinha
+    preparo: 'numero>0?', fogo: 'qualquer?', agua_l: 'numero>0?', agua_limpa: 'bool?', liquido: 'numero>0?', vasilha: 'um:panela|grelha|balde|garrafa?', calor: 'lista:um:gas|lenha|alcool?', pressao: 'bool?', seco: 'bool?', fritura: 'bool?', mexer: 'numero>0?', forno: 'bool?', tira_veneno: 'bool?', kcal: 'numero>0?', rende: 'numero>0?', comida: 'bool?', horas: 'numero>0?', como: 'um:secar|defumar?', cafeina_x: 'numero>0?', interno: 'bool?',
+    // oficina
+    minutos: 'numero>0?', som: 'id:sons?', falha: 'um:solta|racha|rasga|vaza|apaga|entorta|arrebenta|pisca|queima?', prazo: 'numero>0?', queima: 'numero>0?', volta: 'mapa:numero>=0?', sem_gambiarra: 'bool?', bancada: 'bool?', fora: 'bool?', teto: 'numero0a1?', usos: 'numero>0?', caseira: 'bool?', alvo: 'lista:texto?', fora_de: 'lista:texto?', ganho: 'numero0a1?', perda: 'numero0a1?', seca: 'bool?',
+  },
+  extra(dados, tudo, erro) {
+    const itens = tudo.itens || {}, moveis = tudo.moveis || {}, funcoes = tudo['balance/oficio']?.funcoes || {}; const etiquetas = new Set(); for (const i of Object.values(itens)) for (const e of i.etiquetas || []) etiquetas.add(e);
+    const conferir = (onde, s, comFuncao) => { const m = INGREDIENTE.exec(s); if (!m) return erro(onde, `"${s}" não segue o formato de ingrediente`); if (m[3] !== undefined && !(+m[3] > 0)) erro(onde, `"${s}" pede quantidade zero`); if (!m[1] && !itens[m[2]]) erro(onde, `"${m[2]}" não existe em itens.json`); if (m[1] === '#' && !etiquetas.has(m[2]) && !(comFuncao && funcoes[m[2]])) erro(onde, `nenhum item tem a etiqueta "${m[2]}"`); if (m[4] === 'u' && !m[1] && !itens[m[2]]?.usos) erro(onde, `"${m[2]}" é pedido em usos, mas não tem usos`); };
+    for (const [id, r] of Object.entries(dados)) {
+      for (const c of PRECISA[r.tipo] || []) if (r[c] === undefined) erro(id, `falta "${c}" numa receita de ${r.tipo}`); if (r.tipo === 'fabricar' && !r.resultado === !r.objeto) erro(id, 'precisa de resultado ou de objeto, e só de um'); if (r.tipo === 'cozinha' && typeof r.fogo !== 'number') erro(id, 'fogo é o tempo no fogo, em minutos'); if (r.tipo === 'fabricar' && r.fogo !== undefined && !['gas', 'lenha', 'alcool'].includes(r.fogo)) erro(id, 'fogo, na oficina, é o tipo de fogo que precisa estar aceso');
+      const vistos = new Set(); for (const p of r.papeis || []) { if (!p || typeof p.papel !== 'string' || !Array.isArray(p.aceita) || !p.aceita.length) { erro(id, 'papel sem nome ou sem o que aceita'); continue; } if (vistos.has(p.papel)) erro(id, `o papel "${p.papel}" aparece duas vezes`); vistos.add(p.papel); for (const k in p) if (!['papel', 'aceita', 'opcional', 'min'].includes(k)) erro(id, `campo desconhecido em papel: ${k}`); for (const s of p.aceita) conferir(`${id} › ${p.papel}`, s, true); } if (r.papeis?.length && r.papeis.every((p) => p.opcional)) erro(id, 'todos os papéis são opcionais: sairia do nada');
+      for (const linha of r.ferramentas || []) for (const s of linha.split('|')) conferir(`${id} › ferramentas`, s, true); for (const s of [...(r.alvo || []), ...(r.fora_de || [])]) conferir(`${id} › alvo`, s, false); for (const mapa of [r.volta, r.junto]) for (const k in mapa || {}) if (!itens[k]) erro(id, `"${k}" não existe em itens.json`);
+      if (r.falha && !r.prazo) erro(id, 'tem jeito de falhar, mas não tem prazo'); if (r.aprende) { for (const k in r.aprende) if (!['nivel', 'livro', 'profissao', 'origem'].includes(k)) erro(id, `campo desconhecido em aprende: ${k}`); if (r.aprende.livro && !Object.values(itens).some((i) => i.ensina === r.aprende.livro)) erro(id, `nenhum livro ensina "${r.aprende.livro}"`); for (const p of r.aprende.profissao || []) if (tudo.profissoes && !tudo.profissoes[p]) erro(id, `profissão desconhecida: ${p}`); if (r.aprende.nivel === undefined) erro(id, 'aprende precisa de nivel: ninguém pode ficar sem caminho para saber'); }
+      if (r.tipo === 'cura' && !Object.values(moveis).some((m) => m.marcas?.includes(r.como))) erro(id, `nenhum móvel serve para ${r.como}`);
+    }
+  },
+};

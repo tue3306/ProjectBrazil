@@ -1,0 +1,41 @@
+// Fase 4, seção 2.2: incubação, febre, delírio, conversão. O jogador vê sintomas e nunca um aviso de que está infectado.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { rodar } from '../apoio.js';
+import { patio, climaFixo, quadroDoCorpo, semAcento, avancarSo, ouvirTextos, num, dist } from './fase4_5_ajuda.js';
+
+const raiz = new URL('../../jogo/', import.meta.url), CORPO = ['saude', 'infeccao', 'mente'];
+const DELIRIO = /del[ií]r|alucin|voz|vozes|ou[cç]o|ouvi|sussurr|vejo|vi algu|vulto|confus|n[ãa]o sei (que|onde|quem)|onde (eu )?(estou|t[ôo])|esque[cç]|sonh|falando|me cham|a[ií] parad|n[ãa]o est[áa] aqui/i;
+const FEBRE = /febre|febril|quente|calor|suor|suan|calafrio|frio|ard(e|end)|queim|testa|treme/i;
+/** Dizer à própria pessoa que ela pegou a coisa. "Ferida infeccionada" e "os infectados" na rua são outra conversa. */
+const AVISO = /\b(voce|ce|vc|tu|eu)\s+(ja\s+|agora\s+)?(esta|ta|estas|estou|to|foi|fui|ficou|fiquei|virou|vai virar|vou virar)\s+(com\s+(a\s+)?febre do sereno|infectad[oa]|contaminad[oa]|(um\s+|uma\s+)?serenad[oa]|se transformando)|^(estou|to|fui|fiquei)\s+(infectad|contaminad)|infecc?ao do sereno (em voce|no seu corpo|confirmad)|(peguei|pegou|contraiu|contrai)\s+(a\s+)?(febre do sereno|infeccao)/;
+/** Dentro da própria doença, o que aparece ao jogador não dá o nome da coisa. */
+const NOME = /infectad|contaminad|febre do sereno|serenad|zumbi|estagio|incubac|conversao/;
+const frases = (sim) => quadroDoCorpo(sim).doencas.map((d) => String(d.frase ?? ''));
+
+/** Do contato até a morte, de hora em hora. */
+async function adoecer(semente) {
+  const sim = await patio({ semente, opcoes: { minutosPorDia: 6, letalidade: 'sempre' } }); climaFixo(sim, { umidade: 0.7 }); const textos = ouvirTextos(sim); let causa = null; sim.eventos.em('jogador:morreu', (e) => { causa = e.causa ?? 'sem causa'; }); sim.infeccao.expor(sim.jogador, 'mordida', 5);
+  const fases = [{ h: 0, l: frases(sim).join(' | ') }]; let h = 0; const viuCorpo = []; for (; h < 24 * 15 && sim.jogador.vivo; h++) { avancarSo(sim, CORPO, 60, () => !sim.jogador.vivo); if (!sim.jogador.vivo) break; const q = quadroDoCorpo(sim), l = q.doencas.map((d) => String(d.frase ?? '')); viuCorpo.push(...l, ...q.partes.flatMap((p) => (p.ferimentos || []).flatMap((f) => [f.nome, f.frase])).map(String), ...(sim.corpo.niveis?.() || []).flatMap((n) => [n.frase, n.causa]).map(String), ...(sim.mente.niveis?.() || []).map((n) => String(n.frase))); if (l.join(' | ') !== fases.at(-1).l) fases.push({ h: h + 1, l: l.join(' | ') }); }
+  return { sim, textos: textos.map((t) => t.texto), viuCorpo, fases, h, causa };
+}
+const casos = []; for (const s of ['febre1', 'febre2', 'febre3', 'febre4']) casos.push(await adoecer(s).catch((erro) => ({ erro }))); const conta = () => casos.map((c, i) => (c.erro ? `caso ${i + 1}: ${c.erro.message}` : `caso ${i + 1}: ${c.fases.map((f) => `${f.h} h [${f.l || 'nada'}]`).join(' → ').slice(0, 500)} → ${c.causa ? `morreu com ${c.h} h` : `vivo com ${c.h} h`}`)).join('\n  ');
+const inteiros = () => { const e = casos.find((c) => c.erro); if (e) throw e.erro; const l = casos.filter((c) => c.fases.length > 1); assert.ok(l.length >= 3, `Uma exposição por mordida cinco vezes acima do normal devia pegar em pelo menos 3 de 4; pegou em ${l.length}.\n  ${conta()}`); return l; };
+
+test('primeiro não aparece nada (incubação), depois os sintomas vêm e mudam (febre, delírio), e no fim mata', () => {
+  for (const c of inteiros()) { const [antes, primeiro] = c.fases; assert.equal(antes.l, '', `No instante da mordida já havia sintoma.\n  ${conta()}`); assert.ok(primeiro.h >= 2, `Incubação de ${primeiro.h} h não dá tempo de haver dúvida.\n  ${conta()}`); const com = c.fases.filter((f) => f.l); assert.ok(com.length >= 2, `Os sintomas deviam mudar de um estágio para o outro (febre → delírio).\n  ${conta()}`); assert.ok(com.some((f) => FEBRE.test(f.l)), `Nenhum sintoma fala de febre, calor, suor ou calafrio.\n  ${conta()}`); const antesDoFim = [...com.slice(-6).map((f) => f.l), ...c.textos.slice(-25)]; assert.ok(antesDoFim.some((l) => DELIRIO.test(l)), `Antes da conversão vem o delírio (ver, ouvir ou confundir coisas), e nada do que apareceu no fim lembra isso: ${JSON.stringify(antesDoFim.slice(0, 12))}.`); assert.ok(c.causa, `Com letalidade "sempre", 15 dias depois ainda estava vivo.\n  ${conta()}`); }
+});
+test('conversão: quem morre da febre se levanta como serenado perto de onde caiu', () => {
+  let levantou = 0; const l = inteiros().filter((c) => c.causa); assert.ok(l.length, `Ninguém chegou a morrer.\n  ${conta()}`); for (const c of l) { const j = c.sim.jogador; for (let m = 0; m < 24 * 60 && !c.sim.serenados.lista.some((s) => s.vivo && dist(s, j) < 8); m += 10) rodar(c.sim, 10 * c.sim.tempo.segundosPorMinuto, 0.25); if (c.sim.serenados.lista.some((s) => s.vivo)) levantou++; } assert.equal(levantou, l.length, `${l.length} morreram da febre e só ${levantou} se levantaram em até 24 h, num mundo sem nenhum outro serenado.`);
+});
+test('durante a doença inteira nada na tela diz ao jogador o que ele tem', () => { const l = inteiros(); const ditos = [...new Set(l.flatMap((c) => [...c.textos, ...c.viuCorpo]))].filter((t) => t && t !== 'undefined' && (NOME.test(semAcento(t)) || AVISO.test(semAcento(t)))); assert.deepEqual(ditos, [], `Mostre sintomas, nunca o nome: ${JSON.stringify(ditos)}.`); assert.ok(l.some((c) => c.textos.length), 'Nenhum pensamento em primeira pessoa (evento "frase") saiu em dias de febre e delírio.'); });
+test('a mesma febre pode ser uma doença comum: gripe também dá sintoma de febre, e a tela não entrega qual é', async () => {
+  const sim = await patio({ semente: 'gripe', opcoes: { minutosPorDia: 6 } }); climaFixo(sim, { umidade: 0.6 }); sim.saude.adoecer('gripe', 1); const vistas = new Set(); for (let h = 0; h < 24 * 5; h++) { avancarSo(sim, CORPO, 60); for (const f of frases(sim)) vistas.add(f); } const com = [...vistas].filter((f) => FEBRE.test(f)); assert.ok(com.length, `Cinco dias de gripe e nenhum sintoma de febre na tela: ${JSON.stringify([...vistas])}.`);
+  const nomeou = [...vistas].filter((f) => /gripe|influenza/.test(semAcento(f))); assert.deepEqual(nomeou, [], 'Se a gripe se apresenta pelo nome, a febre sem nome deixa de ser dúvida.');
+});
+/** Todos os textos do jogo em português, com o lugar de onde vieram. */
+function textos() { const l = []; const anda = (v, de) => { if (typeof v === 'string') l.push([de, v]); else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) anda(x, `${de} › ${k}`); }; const le = (pasta) => { for (const e of fs.readdirSync(new URL(pasta, raiz), { withFileTypes: true })) { if (e.isDirectory()) le(`${pasta}${e.name}/`); else if (e.name.endsWith('.json')) anda(JSON.parse(fs.readFileSync(new URL(pasta + e.name, raiz), 'utf8')), pasta + e.name); } }; le('locale/pt_BR/'); le('data/'); return l; }
+test('nenhum texto do jogo avisa "você está infectado"', () => { const l = textos(); assert.ok(l.length > 500, `Só ${l.length} textos encontrados.`); const ruins = l.filter(([, v]) => AVISO.test(semAcento(v))); assert.deepEqual(ruins, [], ruins.map(([de, v]) => `${de}: "${v}"`).join('\n')); });
+test('nenhum código de tela escreve o aviso à mão', () => { const ruins = []; const le = (pasta) => { for (const e of fs.readdirSync(new URL(pasta, raiz), { withFileTypes: true })) { if (e.isDirectory()) { if (e.name !== 'assets') le(`${pasta}${e.name}/`); } else if (/\.(js|html)$/.test(e.name)) for (const [i, linha] of fs.readFileSync(new URL(pasta + e.name, raiz), 'utf8').split('\n').entries()) for (const [, , s] of linha.replace(/\/\/.*$/, '').matchAll(/(['"`])((?:(?!\1).){4,200})\1/g)) if (AVISO.test(semAcento(s))) ruins.push(`${pasta}${e.name}:${i + 1} "${s}"`); } }; le(''); assert.deepEqual(ruins, []); });
+test('os textos de saúde não trazem dose real nem protocolo', () => { const ruins = textos().filter(([de, v]) => /saude|doenc|ferimento|itens/.test(de) && /\d+\s?(mg|mcg|µg)\b|\d+\s?(ml|gotas?|comprimidos?)\s+(a cada|de \d+ em|por dia)|de \d+ em \d+ horas|a cada \d+ horas/i.test(v)); assert.deepEqual(ruins, [], `O jogo não é manual médico: ${ruins.map(([de, v]) => `${de}: "${v}"`).join('; ')}`); });

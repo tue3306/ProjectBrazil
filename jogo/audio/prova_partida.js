@@ -1,0 +1,14 @@
+// Partida de prova: a simulação de verdade, sem imagem, tocando num contexto de som parado. Mede o que o jogador ouviria, segundo a segundo.
+import { carregarDados, lerPelaRede } from '../core/dados.js'; import { carregarTextos } from '../core/texto.js'; import { Simulacao } from '../sim/simulacao.js'; import { geradorPeloOperario } from '../world/geradores.js'; import { gerarPatio, PATIO } from '../world/geracao/patio.js'; import { registrarDepuracao, irPara } from '../sim/depurar.js';
+let base = null; const pronto = () => (base ??= (async () => { const ler = lerPelaRede('/'), [dados, a, r] = await Promise.all([carregarDados(ler, { conferir: false }), fetch('/assets/mapa/altura.bin').then((x) => x.arrayBuffer()), fetch('/assets/mapa/regioes.bin').then((x) => x.arrayBuffer())]); await carregarTextos(ler); return { dados, mapas: { altura: new Uint16Array(a), regioes: new Uint8Array(r) } }; })());
+/** Partida nova. onde: 'patio' ou { x, z, procurar } no mapa. Devolve { sim, manda(nome, args), ir(x, z, k) } */
+export async function partida({ onde = 'patio', semente = 'prova', hora, clima, umidade, sozinho = true, opcoes } = {}) {
+  const b = await pronto(), patio = onde === 'patio', c = { semente, ...b }, op = patio ? null : geradorPeloOperario(semente), sim = new Simulacao({ dados: b.dados, semente, opcoes, gerador: patio ? { agora: (sx, sz) => gerarPatio(c, sx, sz) } : op }); await sim.comecar({ pessoa: { nome: 'Prova' }, lugar: patio ? PATIO : onde }); registrarDepuracao(sim);
+  const manda = (nome, args = {}) => { const r = sim.comandos.executar(nome, args); if (!r.ok) throw new Error(`${nome}: ${r.motivo}`); return r; }; if (hora !== undefined) manda('DepurarHora', { hora }); if (clima) manda('DepurarClima', { estado: clima, horas: 24 }); if (umidade !== undefined) manda('DepurarUmidade', { valor: umidade }); if (sozinho) { sim.serenados.lista.length = 0; manda('DepurarIA', { parada: true }); }
+  for (let i = 0; i < 20; i++) sim.passo(0.05); return { sim, manda, ir: (x, z, k) => irPara(sim, x, z, k), fechar: () => op?.encerrar() };
+}
+/** Toca a partida por alguns segundos. quando: [[segundo, (sim, audio) => ...]]; olhar(t, sim, audio) é chamado 4 vezes por segundo e o que devolver entra na linha do tempo */
+export async function tocar(p, segundos, { quando = [], olhar, ajustes, direcao, antes, dt = 1 / 30 } = {}) {
+  const cena = { direcao: direcao || ((x, y) => ({ x, z: -y })) }, linha = [], fila = [...quando].sort((a, b) => a[0] - b[0]); let ultimo = -1;
+  const r = await window.prova.renderizar(segundos, (m, a) => { if (ajustes) a.opcoes(ajustes); a.ligar(p.sim, cena); antes?.(p.sim, a); return { quadro: (t) => { while (fila.length && t >= fila[0][0]) fila.shift()[1](p.sim, a); p.sim.avancar(dt); a.quadro(dt); if (olhar && t - ultimo >= 0.25) { ultimo = t; linha.push(olhar(t, p.sim, a)); } } }; }, { passo: dt }); return { ...r, linha };
+}

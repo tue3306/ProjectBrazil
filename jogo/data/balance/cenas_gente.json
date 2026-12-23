@@ -1,0 +1,9 @@
+{
+ "parede": { "gente": 0.62, "hora": [21.2, 23.6], "series": 9, "pausa_s": [6, 10], "bate_s": 0.55, "ouve_m": 13, "fala_m": 5, "raiva_max": 2, "conf": 0.56, "noites": 2, "acorda": 0.35 },
+ "mala": { "pesos": { "gente": 0.36, "cao": 0.22, "serenado": 0.42 }, "ouve_m": 15, "voz_s": [14, 24], "nota": 0.5, "nota_torto": { "firme": 0.35, "interesseiro": 0.2, "falso": 0.45 }, "aguenta_h": 30, "conf": 0.42, "cao_conf": 0.42, "sede": 0.36, "ouvido_s": 4 },
+ "radio": { "gasta": 0.06, "segundos": 5, "desconfia_nivel": 3 },
+ "onibus": { "placa_m": 12, "ve_m": 13, "chega_m": 18, "verdade": 0.4, "por_conversa": 0.06, "esperou": 0.5, "espera_min": 60, "parte_h": 23.67, "diesel_l": 70, "peca_min": 0.72, "conf": 0.6 },
+ "guarita": { "balas": 5, "trocas": 3, "leva": 16, "ouve_m": 14, "area_max": 34, "conf": 0.3, "solto_conf": 0.1, "chama_n": 2 },
+ "cao": { "chance": 1, "conf": 0.14, "fome": 0.18, "treino": 0.6 },
+ "comeco": { "agua_l": 5, "agua_volta_h": [9, 14], "agua_raio_m": 70, "janela_m": 14, "janela_ve_m": 9, "vista_sobe": 1.19 }
+}

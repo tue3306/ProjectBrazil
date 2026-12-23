@@ -1,0 +1,26 @@
+// As peças do jogo estão ligadas? Uma prova por tipo de ligação, sobre o projeto de verdade. Enquanto um sistema for molde, a prova dele falha: é para falhar.
+// Quem confere é tools/ligacoes.js; a prova de que ele não erra está em ligacoes_fiscal.test.js. Lista completa: node tools/ligacoes.js --todos
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { analisar, onde, TIPOS } from '../../tools/ligacoes.js';
+let pronto = null; const jogo = () => (pronto ??= analisar()); const MOSTRA = 25;
+const porArquivo = (g) => { const m = new Map(); for (const a of g) m.set(a.arquivo, (m.get(a.arquivo) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([a, n]) => `${a} (${n})`).join(', '); };
+/** O que cada tipo garante a quem joga, em uma frase. */
+const ESPERADO = {
+  arquivo_ilegivel: 'todo arquivo de código, dado e texto abre', simulacao: 'o jogo monta sem janela, anda mais de uma hora de jogo e responde o que dá para fazer com cada móvel e cada item sem dar erro', import_quebrado: 'todo import aponta para um arquivo e um nome que existem', arquivo_solto: 'todo arquivo do jogo é carregado por alguma página',
+  comando_sem_registro: 'todo comando do contrato, das telas, das interações e das pessoas está registrado', comando_sem_alcance: 'a pessoa chega a todo comando por uma tela, tecla ou interação (nada de botão decorativo nem de comando escondido)', evento_sem_emissor: 'todo evento do contrato, ou esperado por alguém, é emitido', evento_sem_ouvinte: 'alguém reage a cada evento do contrato', leitura_ausente: 'toda leitura prometida entre sistemas e telas existe',
+  texto_ausente: "toda chave t('...') tem texto em português", texto_sem_uso: 'todo texto escrito aparece em algum lugar', conteudo_proibido: 'nenhuma marca real, outro jogo, facção, partido ou termo proibido', provisorio: 'nada de TODO, "em breve", molde ou texto provisório', funcao_vazia: 'nenhuma função vazia, sistema oco ou resposta de fachada', fora_do_lugar: 'core, world, sim e actors não usam Math.random, Date.now, document nem three.js',
+  dado_ausente: 'tudo o que o prompt mestre e o contrato listam está nos dados', dado_sem_leitor: 'todo traço, profissão, habilidade, doença e opção de mundo muda alguma coisa no jogo', sem_modelo: 'todo móvel, veículo e animal tem modelo para aparecer', item_sem_origem: 'dá para encontrar, fazer ou trocar todo item', item_sem_uso: 'todo item serve para alguma coisa', receita_impossivel: 'dá para fazer toda receita', construcao_impossivel: 'dá para erguer toda construção',
+  som_sem_sintese: 'todo som emitido toca', predio_sem_mapa: 'todo tipo de prédio aparece no mapa', excecao_invalida: 'toda exceção tem motivo que explique',
+};
+/** Do que cada conferência depende: se a base não está de pé, ela não prova nada e precisa falhar dizendo isso, em vez de passar por falta do que olhar. */
+const BASE = {
+  leitura_ausente: (n) => n.simulacao.ligou || 'a simulação não montou', comando_sem_alcance: (n) => n.comandos.registrados > 0 || 'nenhum comando registrado', comando_sem_registro: (n) => n.comandos.registrados > 0 || 'nenhum comando registrado', evento_sem_emissor: (n) => n.eventos.contrato > 40 || 'não achei a tabela de eventos do contrato', evento_sem_ouvinte: (n) => n.eventos.contrato > 40 || 'não achei a tabela de eventos do contrato', arquivo_solto: (n) => n.soltos.alcancados > 0 || 'nenhuma página carrega código',
+  texto_ausente: (n) => n.textos.chaves > 0 || 'não há texto em locale/pt_BR', texto_sem_uso: (n) => n.textos.chaves > 0 || 'não há texto em locale/pt_BR', item_sem_origem: (n) => n.itens.itens > 0 || 'data/itens.json está vazio', item_sem_uso: (n) => n.itens.itens > 0 || 'data/itens.json está vazio', sem_modelo: (n) => n.modelos.modelos > 0 || 'não há modelo nenhum em render/modelos', som_sem_sintese: (n) => n.sons.emitidos > 0 || 'nenhum som é emitido', receita_impossivel: (n) => n.receitas.receitas > 0 || 'data/receitas.json está vazio: não há receita nenhuma para fazer', construcao_impossivel: (n) => n.receitas.construcoes > 0 || 'data/construcoes.json está vazio: não há construção nenhuma para erguer',
+  dado_sem_leitor: (n) => n.leitores.efeitos > 0 || 'nenhum traço ou profissão traz efeito', predio_sem_mapa: (n) => n.predios.tipos > 40 || 'não achei a lista de tipos de prédio', simulacao: (n) => n.simulacao.ligou || 'a simulação não montou',
+};
+for (const [tipo, nome] of Object.entries(TIPOS)) test(`${ESPERADO[tipo]} [${tipo}]`, async () => {
+  const r = await jogo(); const g = r.achados.filter((a) => a.tipo === tipo); const lista = g.slice(0, MOSTRA).map((a) => `  ${onde(a)}  ${a.texto}`).join('\n'); const base = BASE[tipo]?.(r.numeros) ?? true;
+  assert.ok(g.length === 0, `${nome}. Esperado: ${ESPERADO[tipo]}. Veio ${g.length} problema(s):\n${lista}${g.length > MOSTRA ? `\n  … e mais ${g.length - MOSTRA}. Por arquivo: ${porArquivo(g)}\n  Lista inteira: node tools/ligacoes.js --todos --tipo ${tipo}` : ''}`);
+  assert.ok(base === true, `${nome}. Esperado: ${ESPERADO[tipo]}. Não deu para provar: ${base}`);
+});
+test('exceção que não serve mais sai da lista', async () => { const { sobrando } = await jogo(); assert.deepEqual(sobrando.map((e) => `linha ${e.linha}: ${e.tipo} | ${e.id}`), [], 'docs/exigencias/excecoes_ligacoes.txt tem exceção que não casa com nenhum achado'); });

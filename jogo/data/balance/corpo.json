@@ -1,0 +1,1626 @@
+{
+ "sono": {
+  "tau_acordado_h": 18.2,
+  "tau_dormindo_h": 4.2,
+  "peso_circadiano": 0.12,
+  "pico_h": 4,
+  "s_inicial": 0.093,
+  "niveis": [
+   62,
+   72,
+   82,
+   92
+  ],
+  "qualidade": [
+   0.3,
+   1.2
+  ],
+  "base": {
+   "chao": 0.5,
+   "banco_carro": 0.6,
+   "papelao": 0.65,
+   "esteira": 0.65,
+   "sofa": 0.75,
+   "rede": 0.85,
+   "colchao": 0.9,
+   "cama": 1
+  },
+  "estado_do_movel": {
+   "novo": 1,
+   "gasto": 0.96,
+   "podre": 0.86
+  },
+  "fator": {
+   "temperatura": [
+    0.95,
+    0.75
+   ],
+   "pernilongo": 0.8,
+   "ruido": [
+    0.9,
+    0.6
+   ],
+   "dor": [
+    0.95,
+    0.6
+   ],
+   "fome_sede": 0.8,
+   "estresse": [
+    0.95,
+    0.7
+   ],
+   "molhado": 0.75,
+   "cafeina": 0.85,
+   "alcool": 0.8,
+   "trancado": 1.05,
+   "vigia": 1.1,
+   "cadaver": 0.9,
+   "claro": 0.95,
+   "pesadelo": 0.9,
+   "cochilo": 0.92,
+   "goteira": 0.85,
+   "ar": 0.8
+  },
+  "de_quanto": {
+   "temperatura": 0.22,
+   "ruido": [
+    0.12,
+    0.7
+   ],
+   "dor": [
+    0.08,
+    0.7
+   ],
+   "nivel_fome_sede": 3,
+   "estresse": [
+    0.55,
+    1
+   ],
+   "molhado": 0.3,
+   "cafeina_h": 6,
+   "alcool": 0.22,
+   "pernilongo": 0.35,
+   "claro": 0.6,
+   "cadaver_m": 4,
+   "goteira_molha": 0.012,
+   "molhado_ja_e_frio": 0.18
+  },
+  "avaliar_cada_min": 5,
+  "ciclo_min": 90,
+  "peso_profundo": [
+   1,
+   0.8,
+   0.45,
+   0.22,
+   0.1
+  ],
+  "sonho_de": [
+   0.9,
+   0.84,
+   0.78,
+   0.72,
+   0.68
+  ],
+  "acordar_s": 0.095,
+  "acordar_luz": 0.25,
+  "acordar_c": 0.7,
+  "minimo_natural_min": 25,
+  "maximo_h": 14,
+  "adormecer": {
+   "min": 11,
+   "amplitude": 5,
+   "centro": 34,
+   "escala": 6,
+   "teto": 240,
+   "estresse": 1.1,
+   "panico": 2,
+   "dor": 0.9,
+   "cafeina": 0.8,
+   "alcool": 0.55,
+   "cha": 0.75,
+   "ruido": 0.8,
+   "desconforto": 0.5,
+   "cochilo_longo": 1.45,
+   "abstinencia": 0.7,
+   "susto_min": 12,
+   "apaga": 0.6,
+   "apaga_de": [
+    48,
+    92
+   ],
+   "cansaco_vence": [
+    66,
+    90
+   ]
+  },
+  "sem_sono": 22,
+  "despertar": {
+   "limiar_leve": 0.1,
+   "limiar_base": 0.16,
+   "limiar_profundo": 0.52,
+   "faixa": 0.36,
+   "traco": 0.9,
+   "alcool": 0.12,
+   "desmaio": 0.22,
+   "exaustao": 0.08,
+   "leveza": 0.16,
+   "leveza_some_min": 14,
+   "ruido_soma": 0.5,
+   "ruido_some_min": 40,
+   "alarme_forca": 0.85,
+   "alarme_toques": 4,
+   "alarme_cada_min": 1,
+   "sem_alarme_min": [
+    -8,
+    35
+   ],
+   "costume": 0.35,
+   "atrasa_min": 8,
+   "aparelhos": {
+    "despertador": 18,
+    "celular": 12,
+    "relogio": 6
+   },
+   "corpo": {
+    "depois_min": 120,
+    "temperatura": 0.02,
+    "sede": 0.006,
+    "bexiga_de": 0.95,
+    "bexiga": 0.03,
+    "dor_de": 0.6,
+    "dor": 0.003,
+    "temperatura_min": 60
+   },
+   "cabeca_min": [
+    -5,
+    5
+   ],
+   "cabeca_exausto_min": [
+    8,
+    55
+   ]
+  },
+  "inercia": {
+   "min": [
+    5,
+    20
+   ],
+   "profundo": 0.65,
+   "pressao": 0.35,
+   "natural": 0.5,
+   "susto": 0.6,
+   "forca": [
+    0.3,
+    1
+   ]
+  },
+  "cochilo": {
+   "ate_min": 35,
+   "de_min": 15,
+   "alivio": 7,
+   "alivio_min": 150,
+   "longo_min": 60,
+   "depois_das_h": 14,
+   "noite_h": 20,
+   "curto_min": 60,
+   "pega": 0.3
+  },
+  "relogio": {
+   "adapta_h_por_noite": 0.8,
+   "minimo_h": 4,
+   "meio_do_sono_h": 3.5
+  },
+  "pesadelo": {
+   "base": 0.04,
+   "trauma": 0.5,
+   "max": 0.6,
+   "acorda": 0.6,
+   "grita": 0.3,
+   "grito_alcance": 16,
+   "panico": 0.35,
+   "estresse": 0.05,
+   "gasta": 0.86,
+   "meia_vida_dias": 9,
+   "max_traumas": 8,
+   "por_noite": 2,
+   "mente": 0.9
+  },
+  "trauma_peso": {
+   "agarrao": 0.35,
+   "ferida": 0.3,
+   "morte_perto": 0.6,
+   "matei": 0.75,
+   "carne": 0.18,
+   "queda": 0.2,
+   "fogo": 0.3,
+   "fome": 0.25,
+   "cadaver": 0.12,
+   "fumaca": 0.3,
+   "explosao": 0.3,
+   "sozinho": 0.12
+  },
+  "sonambulo": {
+   "raio": 16,
+   "porta": 0.75,
+   "ciclos": 2,
+   "passos_min": 8
+  },
+  "ronco": {
+   "base": 0.02,
+   "por_massa": 0.5,
+   "alcool": 0.35,
+   "cada_min": 4,
+   "de": 0.12
+  },
+  "costas": {
+   "abaixo_de": 0.72,
+   "por_hora": 0.055,
+   "dorme_h": 2.5
+  },
+  "pescoco": {
+   "capacete": 0.5,
+   "mochila": 0.38,
+   "sentado": 0.35,
+   "dorme_h": 1.5
+  },
+  "exaustao": {
+   "micro_por_min": 0.04,
+   "micro_s": [
+    0.9,
+    3.2
+   ],
+   "alucina_por_min": 0.02,
+   "desmaia_de": 93.2,
+   "desmaia_por_min": 0.0022,
+   "desmaio_min": [
+    35,
+    110
+   ],
+   "aviso_min": 45,
+   "vulto_s": [
+    1.2,
+    3
+   ],
+   "vulto_m": [
+    7,
+    15
+   ]
+  },
+  "vigia": {
+   "acorda_m": 12
+  },
+  "deitado": {
+   "cama_solteiro": 0.56,
+   "cama_casal": 0.56,
+   "beliche": 0.62,
+   "colchao": 0.2,
+   "rede": 0.5,
+   "sofa": 0.46,
+   "poltrona": 0.44,
+   "maca": 0.86,
+   "banco_praca": 0.46,
+   "barraca_campanha": 0.12,
+   "papelao": 0.04,
+   "esteira": 0.04
+  },
+  "assento": {
+   "cama_solteiro": 0.5,
+   "cama_casal": 0.5,
+   "colchao": 0.2,
+   "rede": 0.5,
+   "sofa": 0.42,
+   "poltrona": 0.42,
+   "banco_praca": 0.44,
+   "cadeira": 0.45,
+   "cadeira_plastico": 0.43,
+   "carteira_escolar": 0.43,
+   "banco_igreja": 0.44,
+   "placa_onibus": 0.45,
+   "tronco": 0.4
+  },
+  "seguranca_celulas": 900,
+  "galo": {
+   "horas": [
+    4.4,
+    6
+   ],
+   "cada_min": 12,
+   "tem": 0.4,
+   "dist": [
+    30,
+    60
+   ],
+   "some_dia": 45
+  },
+  "susto": {
+   "forca": 0.8,
+   "min": [
+    15,
+    90
+   ]
+  },
+  "insonia": {
+   "estresse_de": 0.45,
+   "estresse": 0.5,
+   "traco_de": 0.3,
+   "traco": 0.35,
+   "madrugada_min": 180,
+   "exausto_de": 0.8,
+   "estica_min": [
+    75,
+    190
+   ],
+   "reclama_min": [
+    40,
+    60
+   ],
+   "sem_traco": 0.45
+  },
+  "limite_cochilo": 0.62,
+  "longe_m": 2.4,
+  "seguranca": {
+   "fechado": 0.62,
+   "aberto": 0.3,
+   "ceu": -0.12,
+   "rua": 0.12,
+   "trancado": 0.16,
+   "barricado": 0.12,
+   "janela": -0.14,
+   "vigia": 0.14,
+   "ameaca": -0.3,
+   "visto": -0.35,
+   "cadaver": -0.04,
+   "fogo": -0.12,
+   "alto": 0.12,
+   "veiculo": 0.5,
+   "visto_m": 40,
+   "ameaca_min": 240
+  },
+  "nota_conforto": [
+   0.42,
+   0.58,
+   0.74,
+   0.9
+  ],
+  "nota_seguranca": [
+   0.2,
+   0.4,
+   0.6,
+   0.82
+  ],
+  "nota_tempo": [
+   8,
+   20,
+   45
+  ],
+  "bebado_dorme": 0.35
+ },
+ "descanso": {
+  "folego": 1.5,
+  "musculo": 1.8,
+  "estresse_min": 0.0012,
+  "alivio_apos_min": 4,
+  "fogo_m": 4,
+  "fogo_tristeza_min": 0.0012,
+  "minutos": 30
+ },
+ "calor": {
+  "pele": 34,
+  "met_w": 58.2,
+  "aproveita": 0.78,
+  "ar_clo": 0.7,
+  "vento_ar": 3,
+  "clo_base": 0.12,
+  "clo_roupa": 2.9,
+  "capuz_calor": 0.035,
+  "capuz_baixo": 0.7,
+  "capuz_tapa": 0.9,
+  "clo_coberta": 4.5,
+  "molhada_perde": 0.72,
+  "parte": {
+   "cabeca": 0.1,
+   "rosto": 0.02,
+   "tronco": 0.26,
+   "casaco": 0.24,
+   "pernas": 0.28,
+   "pes": 0.07,
+   "maos": 0.05
+  },
+  "sol_w": 85,
+  "sombra": 0.45,
+  "evapora_w": 55,
+  "suor_w_por_kpa": 45,
+  "abafado": 12,
+  "abafado_de": [
+   25,
+   0.5
+  ],
+  "treme_w": 105,
+  "aperta_w": 24,
+  "aquece_por_min": 0.00018,
+  "esfria_por_min": 0.00012,
+  "volta_min": 0.022,
+  "sente_w": {
+   "frio": 170,
+   "calor": 230,
+   "deitado": 60
+  },
+  "fogo_m": 4.5,
+  "copa_m": 2.7,
+  "copa": { "mangueira": 0.18, "arvore_copa": 0.25, "ipe": 0.45, "pequizeiro": 0.4, "arvore_cerrado": 0.55, "arvore_mangue": 0.4, "coqueiro": 0.6, "bananeira": 0.55 },
+  "fogo_w": {
+   "fogueira": 170,
+   "tambor_fogo": 150,
+   "tocha_fincada": 18,
+   "braseiro": 120,
+   "churrasqueira": 95,
+   "fogao_lenha": 90,
+   "fogao": 28,
+   "fogareiro": 22,
+   "vela_acesa": 2,
+   "lampiao": 4
+  },
+  "incendio_w": 260,
+  "ventilador": 0.35,
+  "ventilador_m": 4,
+  "dentro_vento": 0.05,
+  "seca_min": 0.0042,
+  "seca_vento": 2,
+  "seca_fogo": 3,
+  "chuva_min": 0.065,
+  "pele_seca": 4,
+  "niveis_frio": [
+   35.9,
+   35.2,
+   34.2
+  ],
+  "niveis_calor": [
+   38,
+   38.8,
+   39.8
+  ],
+  "morre_frio": 29,
+  "morre_calor": 42.2,
+  "febre_soma": 1,
+  "sente": [
+   0.22,
+   0.5
+  ],
+  "desloca": 0.55,
+  "kcal_por_w": 0.008,
+  "suor_na_pele": 0.6,
+  "agua": {
+   "rasa": 0.12,
+   "funda": 0.5
+  },
+  "suor_alivia": 0.8,
+  "suor_ref": 120,
+  "clo_chao": 0.14,
+  "clo_colchao": 0.24
+ },
+ "energia": {
+  "imc": 22.5,
+  "kcal_por_kg": 7700,
+  "kcal_por_kg_magro": 4300,
+  "escada_kcal": 0.012,
+  "reserva_max": 2100,
+  "reserva_inicial": 1800,
+  "met": {
+   "dormindo": 0.92,
+   "deitado": 1,
+   "sentado": 1.1,
+   "parado": 1.3,
+   "agachado": 1.5,
+   "agachar": 2.6,
+   "andar": 2.8,
+   "correr": 6.2,
+   "dirigindo": 1.7,
+   "mexer": 1.9,
+   "trabalho": 4.2
+  },
+  "pose_trabalho": [
+   "pregar",
+   "cavar",
+   "varrer",
+   "carregar"
+  ],
+  "carga_met": 0.45,
+  "fome": {
+   "vazio": 0.18,
+   "reserva": 0.54,
+   "falta": 0.28,
+   "falta_kcal": 8500,
+   "falta_curva": 0.7,
+   "agua_engana": 0.12,
+   "niveis": [0.3,0.46,0.8,0.93]
+  },
+  "magro": [
+   0.92,
+   0.72
+  ],
+  "morre_peso": 0.7,
+  "engorda_max": 1.35
+ },
+ "estomago": {
+  "cheio_l": 1.25,
+  "max_l": 1.75,
+  "vomita_l": 1.95,
+  "solido_min": 0.0072,
+  "gordura_atrasa": 0.45,
+  "liquido_min": 0.042,
+  "nada_fome_l": 0.45,
+  "cru_aproveita": 0.35,
+  "refeicao_min": 45,
+  "refeicoes_guardadas": 16
+ },
+ "nutricao": {
+  "por_dia": {
+   "p_kg": 0.85,
+   "g": 55,
+   "c": 280,
+   "fibra": 22,
+   "micro": 1
+  },
+  "tau_dias": {
+   "p": 3,
+   "g": 4,
+   "c": 1.5,
+   "fibra": 2,
+   "micro": 6
+  },
+  "fracao_kcal": {
+   "base": [
+    0.1,
+    0.82,
+    0.08,
+    7,
+    0.12
+   ],
+   "proteina": [
+    0.45,
+    0.05,
+    0.5,
+    0,
+    0.3
+   ],
+   "carne": [
+    0.45,
+    0,
+    0.55,
+    0,
+    0.25
+   ],
+   "peixe": [
+    0.7,
+    0,
+    0.3,
+    0,
+    0.45
+   ],
+   "legume": [
+    0.14,
+    0.8,
+    0.06,
+    30,
+    3.2
+   ],
+   "fruta": [
+    0.05,
+    0.9,
+    0.05,
+    22,
+    3.4
+   ],
+   "doce": [
+    0.02,
+    0.9,
+    0.08,
+    2,
+    0.05
+   ],
+   "gordura": [
+    0.08,
+    0.02,
+    0.9,
+    0,
+    0.1
+   ],
+   "prato": [
+    0.18,
+    0.56,
+    0.26,
+    8,
+    0.7
+   ],
+   "tempero": [
+    0.1,
+    0.8,
+    0.1,
+    10,
+    2
+   ],
+   "alcool": [
+    0,
+    0.12,
+    0,
+    0,
+    0
+   ],
+   "podre": [
+    0.15,
+    0.7,
+    0.15,
+    2,
+    0
+   ],
+   "padrao": [
+    0.12,
+    0.66,
+    0.22,
+    4,
+    0.2
+   ]
+  },
+  "por_item": {
+   "feijao_cru_1kg": [
+    0.25,
+    0.7,
+    0.05,
+    45,
+    0.6
+   ],
+   "arroz_feijao": [
+    0.16,
+    0.68,
+    0.16,
+    18,
+    0.7
+   ],
+   "feijoada": [
+    0.24,
+    0.32,
+    0.44,
+    14,
+    0.7
+   ],
+   "feijoada_lata": [
+    0.24,
+    0.34,
+    0.42,
+    14,
+    0.5
+   ],
+   "couve": [
+    0.3,
+    0.6,
+    0.1,
+    60,
+    9
+   ],
+   "laranja": [
+    0.07,
+    0.9,
+    0.03,
+    26,
+    7
+   ],
+   "manga": [
+    0.04,
+    0.92,
+    0.04,
+    14,
+    4.5
+   ],
+   "banana": [
+    0.05,
+    0.92,
+    0.03,
+    24,
+    2.6
+   ],
+   "tomate": [
+    0.2,
+    0.72,
+    0.08,
+    60,
+    8
+   ],
+   "abobora": [
+    0.12,
+    0.84,
+    0.04,
+    26,
+    5
+   ],
+   "legumes_cozidos": [
+    0.13,
+    0.79,
+    0.08,
+    28,
+    4.5
+   ],
+   "sopa": [
+    0.18,
+    0.6,
+    0.22,
+    14,
+    2.4
+   ],
+   "moqueca": [
+    0.34,
+    0.2,
+    0.46,
+    6,
+    1.4
+   ],
+   "peixe_assado": [
+    0.68,
+    0.02,
+    0.3,
+    0,
+    0.6
+   ],
+   "ovo": [
+    0.35,
+    0.02,
+    0.63,
+    0,
+    1
+   ],
+   "ovo_cozido": [
+    0.35,
+    0.02,
+    0.63,
+    0,
+    1
+   ],
+   "leite_po": [
+    0.21,
+    0.31,
+    0.48,
+    0,
+    0.8
+   ],
+   "leite_fresco": [
+    0.21,
+    0.31,
+    0.48,
+    0,
+    0.8
+   ],
+   "macarrao_ze_pressa": [
+    0.08,
+    0.6,
+    0.32,
+    4,
+    0.05
+   ],
+   "salgadinho": [
+    0.05,
+    0.45,
+    0.5,
+    5,
+    0.02
+   ],
+   "sal": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "refrigerante": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "goma_tapioca": [
+    0.01,
+    0.98,
+    0.01,
+    1,
+    0.02
+   ],
+   "farinha_mandioca": [
+    0.02,
+    0.96,
+    0.02,
+    14,
+    0.08
+   ],
+   "pequi": [
+    0.05,
+    0.2,
+    0.75,
+    30,
+    4
+   ],
+   "buriti_fruto": [
+    0.05,
+    0.45,
+    0.5,
+    26,
+    8
+   ]
+  },
+  "falta": {
+   "p": 0.55,
+   "micro": 0.5,
+   "fibra": 0.35
+  },
+  "monotonia": {
+   "horas": 72,
+   "peso": 0.78,
+   "enjoa": 4,
+   "piso": -0.6
+  },
+  "prazer": {
+   "tristeza": 0.008,
+   "estresse": 0.009,
+   "tedio": 0.012,
+   "quente": 0.8,
+   "quente_de": 45,
+   "frio_soma": 1.2,
+   "afeto": 5,
+   "sentado": 0.5,
+   "mesa": 0.7,
+   "fome": 1.2,
+   "max": 9
+  },
+  "afeto_por_origem": {
+   "norte": [
+    "peixe_assado",
+    "farinha_mandioca",
+    "tapioca"
+   ],
+   "nordeste": [
+    "cuscuz",
+    "tapioca",
+    "carne_seca",
+    "canjica"
+   ],
+   "centro_oeste": [
+    "galinhada",
+    "pequi",
+    "arroz_feijao"
+   ],
+   "sudeste": [
+    "pao_queijo",
+    "feijoada",
+    "cafe_coado"
+   ],
+   "sul": [
+    "caldo_mandioca",
+    "carne_assada",
+    "sopa"
+   ],
+   "qualquer": [
+    "arroz_feijao",
+    "canjica",
+    "goiabada",
+    "pao_frances",
+    "farofa",
+    "sopa",
+    "caldo_mandioca"
+   ]
+  }
+ },
+ "risco_comida": {
+  "podre_de": 0.35,
+  "podre_chance": 0.85,
+  "cru": {
+   "carne": 0.35,
+   "peixe": 0.28,
+   "ovo": 0.12
+  },
+  "toxico": 0.95,
+  "contaminada": 0.8,
+  "agua": {
+   "turva": 0.3,
+   "crua": 0.1,
+   "por_litro": 1,
+   "quimica": 0.75
+  }
+ },
+ "sede": {
+  "litros_dia": 2.3,
+  "ar_seco": [
+   0.42,
+   0.12
+  ],
+  "ar_seco_soma": 0.35,
+  "febre_por_grau": 0.13,
+  "suor_l_por_w": 4.4e-05,
+  "agua_da_comida": 0.55,
+  "niveis": [
+   0.55,
+   1.3,
+   2.7,
+   4.6
+  ],
+  "morre_l": 8.2,
+  "sobra_l": -0.35,
+  "salgada": 1.4,
+  "sal_da_comida": 0.9,
+  "desmaia_l": 6.2
+ },
+ "folego": {
+  "taxa": {
+   "correr": 0.04,
+   "agachar": 0.006,
+   "andar": -0.018,
+   "parado": -0.048,
+   "agachado": -0.042
+  },
+  "sobe_m": 0.034,
+  "desce_m": 0.006,
+  "sobe_espera_s": 0.8,
+  "niveis": [
+   0.4,
+   0.62,
+   0.82,
+   0.985
+  ],
+  "avisa_de": 0.82,
+  "ofega_s": 7,
+  "volta_em": 0.22,
+  "corrida_nivel": 0.03,
+  "condicao": 0.2,
+  "carga": 0.9,
+  "calor": 0.5,
+  "sono": 0.35,
+  "fome": 0.3,
+  "minimo_ganho": 0.35,
+  "carga_andar": 0.1
+ },
+ "condicao": {
+  "inicial": 0.35,
+  "sobe_min": 0.00028,
+  "desce_dia": 0.012,
+  "max": 1
+ },
+ "musculo": {
+  "desce_dor_pescoco_h": 22,
+  "desce_dor_dente_h": 90,
+  "desce_colica_h": 3,
+  "dorme_ajuda": 1.35,
+  "corre_por_min": 1,
+  "anda_por_min": 0.02,
+  "folga_condicao": 0.6,
+  "livre_dia": {
+   "pernas": 14,
+   "bracos": 9,
+   "costas": 10
+  },
+  "por_unidade": 0.011,
+  "vira_dor_h": 12,
+  "some_h": 26,
+  "carga_de": 0.6,
+  "carga_por_min": 0.045,
+  "braco_por_folego": 5.5,
+  "escada_por_m": 0.05,
+  "max": 0.85,
+  "niveis": [
+   0.12,
+   0.3,
+   0.5,
+   0.72
+  ],
+  "quanto_doi": 1.6
+ },
+ "carga": {
+  "niveis": [
+   0.7,
+   0.9,
+   1.02,
+   1.3
+  ],
+  "de": 0.55,
+  "torto_kg": 4,
+  "torto_soma": 0.35
+ },
+ "efeitos": {
+  "fome": {
+   "velocidade": 0.12,
+   "forca": 0.3,
+   "mira": 0.12,
+   "acao": 0.14,
+   "recuperar": 0.35,
+   "cicatrizar": 0.4,
+   "imunidade": 0.35,
+   "capricho": 0.15,
+   "aprender": 0.25
+  },
+  "magreza": {
+   "velocidade": 0.18,
+   "forca": 0.42,
+   "recuperar": 0.3,
+   "cicatrizar": 0.45,
+   "imunidade": 0.5
+  },
+  "sede": {
+   "velocidade": 0.18,
+   "forca": 0.24,
+   "mira": 0.18,
+   "percepcao": 0.18,
+   "acao": 0.2,
+   "recuperar": 0.45,
+   "reacao": 0.2,
+   "capricho": 0.2,
+   "equilibrio": 0.2,
+   "aprender": 0.3
+  },
+  "sono_leve": {
+   "leitura": 0.25,
+   "aprender": 0.2
+  },
+  "sono": {
+   "velocidade": 0.1,
+   "forca": 0.12,
+   "mira": 0.34,
+   "percepcao": 0.25,
+   "acao": 0.2,
+   "recuperar": 0.45,
+   "reacao": 0.35,
+   "leitura": 0.45,
+   "capricho": 0.4,
+   "aprender": 0.55,
+   "equilibrio": 0.25,
+   "imunidade": 0.25,
+   "cicatrizar": 0.2
+  },
+  "sono_grave": {
+   "visao": 0.45,
+   "percepcao": 0.15,
+   "reacao": 0.25,
+   "acao": 0.1
+  },
+  "inercia": {
+   "velocidade": 0.2,
+   "mira": 0.4,
+   "percepcao": 0.35,
+   "acao": 0.3,
+   "reacao": 0.45,
+   "visao": 0.2,
+   "leitura": 0.4,
+   "capricho": 0.3,
+   "equilibrio": 0.3
+  },
+  "carga": {
+   "velocidade": 0.42,
+   "recuperar": 0.3,
+   "equilibrio": 0.45,
+   "acao": 0.08,
+   "mira": 0.1
+  },
+  "torto": {
+   "equilibrio": 0.3
+  },
+  "frio": {
+   "velocidade": 0.12,
+   "mira": 0.3,
+   "acao": 0.32,
+   "forca": 0.12,
+   "capricho": 0.3,
+   "imunidade": 0.25
+  },
+  "frio_grave": {
+   "velocidade": 0.35,
+   "forca": 0.35,
+   "percepcao": 0.3,
+   "reacao": 0.4,
+   "acao": 0.35,
+   "equilibrio": 0.3
+  },
+  "calor": {
+   "velocidade": 0.1,
+   "forca": 0.1,
+   "recuperar": 0.35,
+   "acao": 0.12,
+   "reacao": 0.1,
+   "aprender": 0.2
+  },
+  "calor_grave": {
+   "velocidade": 0.3,
+   "forca": 0.3,
+   "mira": 0.3,
+   "percepcao": 0.3,
+   "reacao": 0.35,
+   "acao": 0.25,
+   "equilibrio": 0.35
+  },
+  "folego": {
+   "velocidade": 0.16,
+   "mira": 0.4,
+   "forca": 0.25,
+   "reacao": 0.1
+  },
+  "pernas": {
+   "velocidade": 0.22,
+   "equilibrio": 0.15
+  },
+  "bracos": {
+   "forca": 0.25,
+   "mira": 0.22,
+   "acao": 0.12
+  },
+  "costas": {
+   "forca": 0.2,
+   "velocidade": 0.08,
+   "acao": 0.1,
+   "recuperar": 0.1
+  },
+  "pescoco": {
+   "percepcao": 0.22,
+   "visao": 0.22,
+   "mira": 0.08
+  },
+  "colica": {
+   "forca": 0.1,
+   "velocidade": 0.08,
+   "acao": 0.08
+  },
+  "dente": {
+   "acao": 0.06,
+   "aprender": 0.15,
+   "percepcao": 0.06
+  },
+  "alcool": {
+   "velocidade": 0.12,
+   "mira": 0.5,
+   "percepcao": 0.3,
+   "reacao": 0.45,
+   "equilibrio": 0.55,
+   "acao": 0.2,
+   "capricho": 0.45,
+   "leitura": 0.5
+  },
+  "ressaca": {
+   "mira": 0.18,
+   "percepcao": 0.12,
+   "acao": 0.12,
+   "recuperar": 0.2,
+   "reacao": 0.15,
+   "leitura": 0.3
+  },
+  "abstinencia": {
+   "mira": 0.2,
+   "acao": 0.1,
+   "percepcao": 0.1,
+   "capricho": 0.22,
+   "leitura": 0.25,
+   "aprender": 0.2
+  },
+  "tremedeira": {
+   "mira": 0.25,
+   "capricho": 0.2
+  },
+  "fumaca": {
+   "velocidade": 0.2,
+   "forca": 0.2,
+   "mira": 0.3,
+   "percepcao": 0.4,
+   "reacao": 0.4,
+   "equilibrio": 0.4,
+   "recuperar": 0.5,
+   "acao": 0.2
+  },
+  "molhado": {
+   "velocidade": 0.04,
+   "acao": 0.05
+  },
+  "sujeira": {
+   "imunidade": 0.15,
+   "cicatrizar": 0.2
+  },
+  "aperto": {
+   "velocidade": 0.08,
+   "acao": 0.1,
+   "recuperar": 0.1
+  },
+  "estufado": {
+   "velocidade": 0.1,
+   "recuperar": 0.3
+  },
+  "sem_proteina": {
+   "forca": 0.24,
+   "recuperar": 0.18,
+   "cicatrizar": 0.45,
+   "imunidade": 0.3
+  },
+  "sem_vitamina": {
+   "imunidade": 0.45,
+   "cicatrizar": 0.35,
+   "recuperar": 0.16,
+   "percepcao": 0.08,
+   "aprender": 0.15
+  },
+  "sem_fibra": {
+   "recuperar": 0.05,
+   "acao": 0.03
+  }
+ },
+ "minimo_fator": 0.3,
+ "piso_total": 0.12,
+ "cafeina_acao": 0.04,
+ "recalcula_s": 0.25,
+ "intensidade": {
+  "fome": [0.42,1],
+  "sede": [
+   0.55,
+   6
+  ],
+  "sono_leve": [
+   58,
+   72
+  ],
+  "sono": [
+   64,
+   97
+  ],
+  "sono_grave": [
+   82,
+   99
+  ],
+  "carga": [
+   0.55,
+   1.35
+  ],
+  "frio_sente": [
+   0.25,
+   1,
+   0.4
+  ],
+  "frio": [
+   36.1,
+   34.4
+  ],
+  "frio_grave": [
+   35.2,
+   32
+  ],
+  "calor_sente": [
+   0.3,
+   1,
+   0.4
+  ],
+  "calor": [
+   37.7,
+   39.4
+  ],
+  "calor_grave": [
+   38.8,
+   41
+  ],
+  "folego": [
+   0.4,
+   1
+  ],
+  "molhado": [
+   0.2,
+   0.9
+  ],
+  "sujeira": [
+   0.35,
+   1
+  ],
+  "estufado": [
+   1.25,
+   1.75
+  ],
+  "aperto": [
+   0.6,
+   1.1
+  ],
+  "fumaca": [
+   0.1,
+   0.9
+  ],
+  "correr_carga": 1.32,
+  "correr_frio": 34.4,
+  "corre_bebado": 0.75
+ },
+ "vicio": {
+  "cafeina": {
+   "meia_vida_h": 5,
+   "tira_sono": 16,
+   "tolerancia": 0.6,
+   "treme_de": 1.5,
+   "dep_dose": 0.09,
+   "dep_dia": 0.93,
+   "falta_h": [
+    13,
+    34,
+    110
+   ],
+   "forca": 0.8,
+   "estresse_h": 0.012
+  },
+  "tabaco": {
+   "meia_vida_h": 1.7,
+   "dose": 0.5,
+   "dep_dose": 0.05,
+   "dep_dia": 0.955,
+   "falta_h": [
+    5,
+    50,
+    330
+   ],
+   "forca": 1,
+   "estresse_h": 0.03,
+   "alivio": 0.09,
+   "alivio_novo": 0.03,
+   "pulmao_dose": 0.012,
+   "pulmao_dia": 0.985,
+   "pulmao_folego": 0.35,
+   "segundos": 9
+  },
+  "alcool": {
+   "some_h": 0.16,
+   "sente": [
+    0.25,
+    2.4
+   ],
+   "dep_dose": 0.03,
+   "dep_dia": 0.965,
+   "falta_h": [
+    9,
+    40,
+    130
+   ],
+   "forca": 1,
+   "estresse_h": 0.03,
+   "ressaca_de": 0.9,
+   "ressaca_h": 11,
+   "vomita_de": 2.6,
+   "desmaia_de": 3.4,
+   "alivio": 0.12,
+   "seca_l": 0.18
+  },
+  "sente_falta": 0.22,
+  "comeca_dependente": 0.7,
+  "cafe_comum": 0.55,
+  "cafe_comum_dep": [
+   0.15,
+   0.45
+  ]
+ },
+ "higiene": {
+  "suja_min": 0.00013,
+  "suor_por_l": 0.55,
+  "suor_some_min": 0.0006,
+  "niveis": [
+   0.22,
+   0.42,
+   0.65,
+   0.85
+  ],
+  "roupa_suja_min": 0.00012,
+  "roupa_suor_l": 0.35,
+  "banho": {
+   "segundos": 14,
+   "litros": 25,
+   "litros_min": 6,
+   "tira": 0.92,
+   "sem_sabao": 0.6,
+   "esfria_w": 0.35,
+   "estresse": 0.08,
+   "tristeza": 0.04,
+   "molha": 0.5
+  },
+  "caneca": {
+   "segundos": 16,
+   "litros": 6,
+   "litros_min": 3,
+   "tira": 0.8,
+   "estresse": 0.05,
+   "tristeza": 0.025,
+   "molha": 0.45
+  },
+  "rosto": {
+   "segundos": 4,
+   "litros": 1,
+   "tira": 0.22,
+   "acorda_min": 6
+  },
+  "dentes": {
+   "segundos": 6,
+   "por_dia": 0.34,
+   "dor_dias": 13,
+   "dor_chance_dia": 0.1
+  },
+  "roupa": {
+   "segundos": 9,
+   "litros": 8,
+   "sabao": 1,
+   "sem_sabao": 0.55,
+   "umida": 0.95,
+   "mancha": 0.12,
+   "som_cada": 3
+  },
+  "varal": {
+   "cabe": 6,
+   "segundos": 3,
+   "cada_min": 10,
+   "seca_min": 0.0062,
+   "coberto": 0.55,
+   "molha_min": 0.03,
+   "seco": 0.08,
+   "mofa_h": 60
+  },
+  "odor": {
+   "suor": 0.5,
+   "sujeira": 0.35,
+   "sangue": 0.35,
+   "roupa": 0.25,
+   "molhado": 0.1,
+   "fumo": 0.12,
+   "vazou": 0.3
+  },
+  "nojo_h": 0.02
+ },
+ "mosquito": {
+  "temp": [
+   17,
+   25
+  ],
+  "umidade": [
+   0.35,
+   0.68
+  ],
+  "dia": 0.25,
+  "horas": [
+   17.5,
+   7
+  ],
+  "vento": 0.8,
+  "fechado": 0.6,
+  "agua_parada": 0.3,
+  "agua_m": 12,
+  "fumaca": 0.6
+ },
+ "banheiro": {
+  "bexiga_l": 0.7,
+  "agua_vira": 0.7,
+  "acidente": 1.25,
+  "rim_l_min": 0.0007,
+  "intestino_por_l": 0.5,
+  "fibra_ajuda": 0.4,
+  "segundos": [
+   5,
+   11
+  ],
+  "sem_papel": 0.16,
+  "balde": 0.05,
+  "mato": 0.04,
+  "descarga_l": 6,
+  "estresse": 0.16,
+  "agua_vira_seco": 0.24,
+  "sobra_de": 0.05,
+  "rim_dormindo": 0.45,
+  "rim_demora_min": 100
+ },
+ "ciclo": {
+  "dias": 28,
+  "sangra_dias": 5,
+  "idade": [
+   12,
+   50
+  ],
+  "absorvente_h": 6.5,
+  "coletor_h": 11,
+  "colica": 0.32,
+  "colica_dias": 2,
+  "suja_h": 0.03,
+  "calor_alivia": 0.6,
+  "segundos": 6
+ },
+ "ar": {
+  "avisa": [
+   0.16,
+   0.34,
+   0.56,
+   0.8
+  ],
+  "acorda_por_min": 0.012,
+  "nao_acorda": 0.55,
+  "vigia_acorda": 0.3
+ },
+ "frases": {
+  "espera_min": 7,
+  "repete_min": 95,
+  "fila": 4,
+  "vale_min": 40,
+  "volta_min": 50,
+  "lembra_min": 300,
+  "lembra": [
+   "fome",
+   "sede",
+   "sono",
+   "temperatura",
+   "dente",
+   "vicio"
+  ],
+  "vezes": {
+   "higiene": 8,
+   "pernas": 6,
+   "bracos": 6,
+   "costas": 6,
+   "pescoco": 5,
+   "dente": 4,
+   "colica": 3,
+   "nutricao": 14,
+   "peso": 14,
+   "vicio": 3,
+   "carga": 2,
+   "molhado": 2,
+   "falta_cafeina": 4,
+   "falta_tabaco": 3,
+   "falta_alcool": 3,
+   "vulto": 3
+  }
+ },
+ "porque": {
+  "meia_vida_h": 7,
+  "minimo": 0.12,
+  "maximo": 3
+ },
+ "bocejo": {
+  "por_min": 0.02,
+  "alcance": 3,
+  "segundos": 1.6,
+  "espera_min": 12
+ },
+ "tendencia": {
+  "meia_vida_min": 35,
+  "folga": 0.012
+ },
+ "molhado_niveis": [
+  0.18,
+  0.4,
+  0.65,
+  0.88
+ ],
+ "dor_niveis": [
+  0.1,
+  0.28,
+  0.5,
+  0.72
+ ],
+ "vicio_niveis": [
+  0.08,
+  0.28,
+  0.5,
+  0.75
+ ],
+ "aperto_niveis": [
+  0.6,
+  0.85,
+  1,
+  1.15
+ ],
+ "nutricao_niveis": [
+  0.3,
+  0.55,
+  0.75,
+  0.92
+ ],
+ "magreza_niveis": [
+  0.12,
+  0.35,
+  0.6,
+  0.85
+ ],
+ "dejeto": {
+  "raio_m": 9,
+  "dura_h": 96,
+  "guarda": 14,
+  "chance": 0.35,
+  "fossa": 0.35,
+  "balde": 0.6,
+  "balde_risco_h": 0.012,
+  "balde_cheio": 4
+ }
+}

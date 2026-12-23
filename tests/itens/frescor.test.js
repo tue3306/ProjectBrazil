@@ -1,0 +1,32 @@
+// O tempo passa para tudo: comida, papel, ferro. Também onde ninguém está olhando.
+import test from 'node:test';
+import { assert, cena, nu, movel, chegar, rodarMinutos, semFalhas, dados, porMovel, fazer, contar } from './ajuda.js';
+/** Vida da comida num ar fixo por tantos dias. */
+const vida = (sim, tipo, dias, ar, extra) => { const i = sim.itens.criar(tipo, extra); sim.itens.T.marcar(i, ar); const m = sim.tempo.minutos; sim.tempo.minutos = m + dias * 1440; const f = i.tipo === tipo ? sim.itens.frescor(i) : 0; sim.tempo.minutos = m; return f; };
+const T24 = { temp: 24, um: 0.6 }, GELA = { temp: 4, um: 0.45, frio: true };
+
+test('calor estraga mais depressa, geladeira segura, congelador segura mais', async () => {
+  const sim = await cena(); const a = vida(sim, 'carne_crua', 1, { temp: 34, um: 0.6 }), b = vida(sim, 'carne_crua', 1, T24), c = vida(sim, 'carne_crua', 1, GELA), d = vida(sim, 'carne_crua', 1, { temp: -14, um: 0.4 }); assert.ok(a < b && b < c && c < d, [a, b, c, d].join(' ')); assert.ok(c > 0.85 && d > 0.97); assert.ok(vida(sim, 'arroz_1kg', 60, T24) > 0.85, 'arroz seco não dura dois meses');
+});
+test('umidade: feijão, arroz, farinha e carne seca mofam pelo menos 3 vezes mais rápido a 0,9 do que a 0,4', async () => {
+  const sim = await cena(); for (const t of ['feijao_cru_1kg', 'arroz_1kg', 'farinha_mandioca', 'carne_seca']) { assert.ok(dados.itens[t].umidade_critica > 0, `${t} sem umidade crítica`); const seco = 1 - vida(sim, t, 60, { temp: 26, um: 0.4 }), umido = 1 - vida(sim, t, 60, { temp: 26, um: 0.9 }); assert.ok(umido > seco * 3 || umido === 1, `${t}: perdeu ${seco.toFixed(3)} seco e ${umido.toFixed(3)} úmido`); let dias = 0; while (dias < dados.itens[t].validade_dias && vida(sim, t, dias, { temp: 26, um: 0.9 }) > 0.05) dias += 5; assert.ok(dias < dados.itens[t].validade_dias, `${t} no úmido durou o prazo todo`); }
+});
+test('pote de sílica junto corta pelo menos metade da perda no úmido, e um dia enche', async () => {
+  const sim = await cena(); const a = porMovel(sim, 'caixote', 11, 36, { revistado: true }), b = porMovel(sim, 'caixote', 13, 36, { revistado: true }); const pote = sim.itens.criar('silica_pote'), dentro = sim.itens.criar('feijao_cru_1kg'), fora = sim.itens.criar('feijao_cru_1kg'); sim.mundo.mudar(a, { itens: [pote, dentro] }); sim.mundo.mudar(b, { itens: [fora] }); const orig = sim.itens.T.ar.bind(sim.itens.T); sim.itens.T.ar = (...q) => ({ ...orig(...q), temp: 26, um: 0.9 });
+  sim.itens.T.doMovel(a); sim.itens.T.doMovel(b); for (let d = 0; d < 12; d++) { sim.tempo.minutos += 1440; sim.itens.T.doMovel(a); sim.itens.T.doMovel(b); } const pd = 1 - sim.itens.frescor(dentro), pf = 1 - sim.itens.frescor(fora); assert.ok(pf > 0.05, `fora perdeu ${pf}`); assert.ok(pd < pf * 0.5, `com sílica perdeu ${pd.toFixed(3)}, sem ${pf.toFixed(3)}`); assert.ok(pote.cheia > 0.2 && pote.cheia < 1); for (let d = 0; d < 40; d++) { sim.tempo.minutos += 1440; sim.itens.T.doMovel(a); } assert.equal(pote.cheia, 1, 'sílica que nunca enche');
+});
+test('a comida que ninguém visita estraga igual: dez dias longe dão o mesmo que dez dias perto', async () => {
+  const sim = await cena(); const g = movel(sim, 'geladeira'); sim.mundo.mudar(g, { itens: ['carne_crua', 'leite_fresco', 'arroz_1kg', 'milho_lata'].map((t) => sim.itens.criar(t)), revistado: true }); sim.itens.T.doMovel(g); const i = [...g.itens]; sim.mundo.mudar(g, { quebrada: true }); sim.itens.T.doMovel(g); sim.tempo.minutos += 10 * 1440; sim.itens.T.doMovel(g); for (const q of [i[0], i[1]]) assert.equal(sim.itens.frescor(q), 0, `${q.tipo} ainda presta`); assert.ok(sim.itens.frescor(i[2]) > 0.9 && sim.itens.frescor(i[3]) > 0.98); sim.tempo.minutos += 20 * 1440; sim.itens.T.doMovel(g); assert.equal(i[0].tipo, 'comida_podre'); assert.equal(i[0].era, 'carne_crua'); assert.match(sim.itens.descricao(i[0]).frases.join(' '), /carne/i);
+});
+test('geladeira ligada conserva; no apagão a comida esquenta e a conta continua de onde parou', async () => {
+  const sim = await cena({ opcoes: { minutosPorDia: 24 } }); const g = movel(sim, 'geladeira'); const frio = sim.energia.frio.bind(sim.energia); let ligada = true; sim.energia.frio = (o) => (o === g ? (ligada ? 1 : 0) : frio(o)); const c = sim.itens.criar('carne_crua'); sim.mundo.mudar(g, { itens: [c], revistado: true }); sim.itens.abertos.add(g.id); sim.itens.T.doMovel(g); rodarMinutos(sim, 1440, 0.5); const a = sim.itens.frescor(c); assert.ok(a > 0.8, `um dia ligada: ${a}`); ligada = false; sim.itens.T.doMovel(g); rodarMinutos(sim, 1440, 0.5); const b = c.tipo === 'carne_crua' ? sim.itens.frescor(c) : 0; assert.ok(a - b > (1 - a) * 2.5, `perdeu ${(1 - a).toFixed(2)} ligada e ${(a - b).toFixed(2)} desligada`); semFalhas(sim, 'itens');
+});
+test('isopor segura o frio mais que o ar livre, menos que a geladeira', async () => {
+  const sim = await cena(); const c = porMovel(sim, 'isopor', 11, 36, { itens: [], revistado: true }), x = porMovel(sim, 'caixote', 13, 36, { itens: [], revistado: true }); const a = sim.itens.T.ar(c), b = sim.itens.T.ar(x); const fa = sim.itens.T.fator(sim.itens.criar('carne_crua'), a), fb = sim.itens.T.fator(sim.itens.criar('carne_crua'), b), fg = sim.itens.T.fator(sim.itens.criar('carne_crua'), GELA); assert.ok(fg < fa && fa < fb, `geladeira ${fg}, isopor ${fa}, caixote ${fb}`);
+});
+test('ferro na chuva enferruja e perde fio; guardado no seco, não', async () => {
+  const sim = await cena(); const a = sim.itens.criar('facao'), b = sim.itens.criar('facao'); const [x, z] = [30.5, 60.5]; assert.ok(!sim.mundo.coberto(Math.floor(x), Math.floor(z), 0)); sim.itens.largar(a, x, z, 0); sim.itens.largar(b, 12.5, 35.5, 0); for (let h = 0; h < 24 * 12; h++) { a.umid = 1; b.umid = 0; sim.itens.hora(); } assert.ok(a.ferrugem > 0.1, `ferrugem ${a.ferrugem}`); assert.ok(!(b.ferrugem > 0.05)); assert.ok(a.cond < b.cond); assert.match(sim.itens.descricao(a).frases.join(' '), /ferrug|enferruj|casca/i);
+});
+test('lata estufada: a descrição avisa, e abrir espirra e não vira comida', async () => {
+  const sim = nu(await cena()); const l = sim.itens.criar('sardinha_lata', { estufada: true }); sim.jogador.maos.dir = l; sim.jogador.maos.esq = sim.itens.criar('abridor_lata'); assert.match(sim.itens.descricao(l).frases.join(' '), /estufad|inchad/i); fazer(sim, 'AbrirItem', { item: l }); const p = sim.jogador.maos.dir; assert.equal(p.tipo, 'comida_podre'); assert.equal(p.era, 'sardinha_lata'); fazer(sim, 'ComerItem', { item: p }); assert.equal(contar(sim).lata_vazia, 1, 'a lata da sardinha estufada sumiu');
+});

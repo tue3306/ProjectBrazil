@@ -1,0 +1,2386 @@
+{
+ "historia.radio.vigilia.nome": "Vigília",
+ "historia.radio.vigilia.abre": [
+  "Vinte horas. Aqui é a Neide, da Vigília. Apague a luz primeiro, escute depois.",
+  "Vigília no ar. Abaixe o volume. Eles não entendem o que eu falo, mas vêm do mesmo jeito.",
+  "Aqui é a Neide. Hoje é dia {dia}. Se você perdeu a conta, tudo bem, eu conto por nós.",
+  "Vigília. Encoste o rádio no travesseiro. Eu falo baixo, você escuta baixo.",
+  "Noite. Aqui é a Vigília. Sente longe da janela que eu vou começar."
+ ],
+ "historia.radio.vigilia.cedo": [
+  "Eu era telefonista. Trinta anos ligando uma pessoa na outra. Agora faço o que dá.",
+  "Me perguntaram se isso aqui é oficial. Não é. Oficial é o silêncio.",
+  "Quem achar alguém da lista, me avise. Vivo ou não. Família prefere saber.",
+  "Hoje bateram na porta do prédio e chamaram pelo meu nome. Eu não moro com ninguém que saiba o meu nome.",
+  "Se você está com criança, faça da reza ou do silêncio uma brincadeira. Funciona até uns nove anos.",
+  "Pediram para eu tocar uma música. Eu não toco. Música faz a gente chorar alto.",
+  "Um rapaz mandou dizer que a Jussara pode parar de esperar na rodoviária. Jussara, ele não vai. Vá para casa.",
+  "Tem gente que me ouve só para conferir que o próprio nome não está aqui. Eu entendo.",
+  "Encha as panelas enquanto sai água da torneira. Não é conselho, é o que a minha irmã não fez.",
+  "A lista de hoje tem quarenta e um nomes. A de ontem tinha trinta. Eu não errei a conta.",
+  "Não leio endereço de quem está vivo. Já aprendi.",
+  "O vizinho de cima anda de um lado para o outro a noite inteira. Ele morreu na terça.",
+  "Se alguém da sua casa está com febre e pede água o tempo todo, você já sabe. Eu também sabia.",
+  "Alguém me escreveu que ouve a Vigília de dentro de um carro, na garagem, há seis dias. Saia daí. Garagem é úmida."
+ ],
+ "historia.radio.vigilia.meio": [
+  "Hoje a lista está mais curta. Não é que acharam. É que acabou quem procure.",
+  "O gerador está no fim do tambor. Se eu sumir no meio de um nome, repita você.",
+  "Choveu o dia todo aqui. Li a lista ontem com um deles encostado na porta. Não parei. Você também não pare.",
+  "Uma senhora mandou tirar o nome do marido. Disse que ele voltou. Não disse como ele voltou.",
+  "Lembra de barulho de geladeira? Eu durmo pensando em barulho de geladeira.",
+  "Não use mais o nome da pessoa depois que ela virou. Dói menos. Não resolve, mas dói menos.",
+  "Me contaram que lá no morro ainda fazem café e dividem. Fiquei com raiva e depois fiquei feliz.",
+  "Hoje faz um mês que ninguém corrige o que eu falo. Posso estar errando tudo.",
+  "Li o nome da minha irmã ontem. Não avisei antes porque a voz ia falhar.",
+  "O telefone daqui tocou uma vez. Uma vez só. Fiquei com a mão em cima até amanhecer.",
+  "Se passar por um corpo com documento, leia o nome em voz alta. Já é um enterro.",
+  "Eu tinha uma planta na janela. Está maior que eu. Tem coisa que gostou disso tudo.",
+  "Quem está em quatro ou mais, faça turno. Quem está sozinho, faça barulho de quatro.",
+  "Um homem me agradeceu porque leio devagar. Meu senhor, eu leio devagar para durar."
+ ],
+ "historia.radio.vigilia.fim": [
+  "São onze nomes. Li os mesmos onze ontem.",
+  "A bateria é de um caminhão. O dono do caminhão está na lista.",
+  "Não tenho mais lista nova. Vou ler a primeira, do dia um, inteira.",
+  "Acho que sou eu e você. Se for só eu, desculpe a conversa.",
+  "Tossi de manhã. Deve ser poeira. Estou no seco, é poeira.",
+  "Parei de subir na laje. Dá para ver longe demais.",
+  "Quando isso acabar alguém vai perguntar os nomes. Estão num caderno azul, no forno. Forno não pega chuva.",
+  "Hoje eu quase falei boa noite de verdade.",
+  "Se ouvir outra voz neste lugar amanhã, não acredite que é a Vigília.",
+  "Eu já sei a lista de cor. É o jeito ruim de saber uma coisa."
+ ],
+ "historia.radio.vigilia.ultimo": [
+  "Aqui é a Neide. Hoje a lista tem um nome só. É o meu. Neide Aparecida Fontoura, sessenta e um anos, telefonista. Pronto. Agora alguém leu.",
+  "Vigília. A porta de baixo cedeu. Vou deixar o microfone aberto para vocês ouvirem a chuva, que hoje está bonita. O caderno está no forno. Fechem a porta quando saírem."
+ ],
+ "historia.radio.vigilia.fecha": [
+  "Acabou a lista. Até amanhã, quem tiver amanhã.",
+  "É isso. Desligue para poupar pilha. Eu também vou.",
+  "Fim da lista. Durma de sapato.",
+  "Boa vigília. Amanhã no mesmo lugar, se o lugar deixar."
+ ],
+ "historia.radio.vigilia.lista": [
+  "Agora os nomes. Eu leio uma vez só.",
+  "A lista de hoje. Pegue um lápis.",
+  "Os que continuam sem notícia."
+ ],
+ "historia.radio.vigilia.nome_linha": [
+  "{nome}, {idade} anos. {detalhe}",
+  "{nome}. {idade} anos. {detalhe}",
+  "{nome}, {idade}. {detalhe}"
+ ],
+ "historia.radio.vigilia.obrigada": [
+  "Uma notícia, antes. {nome} foi encontrad{o}. Não viv{o}. Encontrad{o}. É mais do que muita família tem. Quem avisou, obrigada.",
+  "Risquei um nome hoje. {nome}. Alguém achou, alguém leu o documento, alguém ligou o rádio para avisar. Três coisas que não precisava ter feito. Obrigada.",
+  "Para a família de {nome}: podem parar de deixar a luz acesa. Encontraram. Quem me disse falou com respeito."
+ ],
+ "historia.radio.vigilia.trem": [
+  "{nome}, {idade} anos. Estava no trem das dezoito e quarenta.",
+  "{nome}, {idade}. Trem das dezoito e quarenta, segundo vagão, disse a filha.",
+  "{nome}. Embarcou às dezoito e quarenta e ligou da estação dizendo que já estava indo. {idade} anos."
+ ],
+ "historia.detalhe": [
+  "Saiu para buscar água em {bairro} e deixou a porta só encostada.",
+  "Estava de chinelo trocado, um de cada cor.",
+  "Tem uma cicatriz no queixo, de tombo de bicicleta.",
+  "Foi buscar remédio para a sogra. A sogra continua esperando sentada.",
+  "Leva um rádio igual a este. Se estiver ouvindo, diga qualquer coisa.",
+  "Vist{o} pela última vez em {bairro}, empurrando um carrinho de feira com um cachorro dentro.",
+  "Não atende pelo nome, atende por Tico.",
+  "Trabalhava de noite no hospital. Disse que era só mais um plantão.",
+  "Estava com a mochila escolar da filha. A filha está bem.",
+  "Tinha medo de escuro e foi assim mesmo.",
+  "Prometeu voltar antes do sereno.",
+  "Voltou para pegar os documentos. Ninguém pediu documento a ninguém desde então.",
+  "Deixou o arroz no fogo.",
+  "Foi abrir o portão para um vizinho.",
+  "Estava com aliança no cordão, no pescoço.",
+  "Ia a pé para {bairro}. Dizia que eram duas horas de caminhada.",
+  "Usa aparelho no ouvido esquerdo. Fale pela direita, e de frente.",
+  "Saiu com capa de chuva amarela. Não estava chovendo.",
+  "Disse no bilhete que não era para ninguém ir atrás. Estão indo atrás.",
+  "Canta quando fica nervos{o}. Se ouvir, mande calar com carinho.",
+  "Última ligação de {bairro}. Durou onze segundos e não teve palavra.",
+  "Foi levar a mãe ao posto de saúde. A mãe voltou sozinha.",
+  "Tem dentes de ouro. A família pede que, se acharem, não mexam.",
+  "Dormia de luz acesa. Se acharem, deixem uma vela."
+ ],
+ "historia.detalhe_f": [
+  "Estava grávida de sete meses e andava mais rápido que o marido.",
+  "Levou a máquina de costura nas costas. Ninguém conseguiu convencer.",
+  "Saiu de vestido de festa. Era o mais grosso que tinha."
+ ],
+ "historia.detalhe_m": [
+  "Foi de bermuda, porque ia ser rápido.",
+  "Saiu dizendo que era homem e que voltava em uma hora. É teimoso, procurem longe.",
+  "Está com a camisa do time de várzea, número cinco."
+ ],
+ "historia.radio.tempo.nome": "Boletim do Aristeu",
+ "historia.radio.tempo.abre": [
+  "Boletim do tempo. Fala o Aristeu, meteorologista aposentado, com dois termômetros e nenhum satélite.",
+  "Aqui é o Aristeu. Olhei o céu, olhei o barômetro, olhei o joelho. Vamos ao que interessa.",
+  "Bom. Tempo. Aqui é o Aristeu, do terraço. Dia {dia} do meu caderno.",
+  "Boletim do Aristeu. Quem puder, anote. Quem não puder, decore a hora da chuva."
+ ],
+ "historia.radio.tempo.cedo": [
+  "Lembrando: abaixo de quarenta por cento eles quase não levantam. Acima de sessenta, não conte com isso.",
+  "Previsão é palpite com caderno. Eu acerto mais do que erro. Não aposte a vida na diferença.",
+  "Me chamam de velho do tempo. Fui funcionário público trinta e quatro anos e ninguém nunca me ouviu tanto.",
+  "O higrômetro do vizinho dava oitenta dentro do banheiro. O vizinho não ventilava. Era um bom vizinho.",
+  "Se a sua parede sua, saia do cômodo. Parede suada é porta aberta.",
+  "Formiga subindo na parede ainda é o melhor aparelho que existe.",
+  "Cheiro de terra molhada sem chuva por perto quer dizer vento trazendo. Você tem uma hora, às vezes menos.",
+  "Não saia de manhã cedo só porque clareou. O sereno seca lá pelas nove.",
+  "Quem mora em térreo, suba. A umidade é preguiçosa, fica no chão."
+ ],
+ "historia.radio.tempo.meio": [
+  "Quebrou um termômetro. O outro é o de medir febre. Vai servir.",
+  "Perdi a folha de ontem no vento. Se eu disse a mesma coisa de anteontem, me perdoe.",
+  "Subi ao terraço com um cabo de vassoura. Medir chuva virou trabalho de risco.",
+  "A chuva não faz mal a ninguém. O problema é quem ela acorda.",
+  "Um ouvinte reclamou que eu errei a pancada de terça. Fico contente que ele esteja aí para reclamar.",
+  "Neblina na serra não é tempo ruim. É tempo que não deixa ver o tempo ruim.",
+  "Sinto falta de errar previsão e o sujeito só se molhar.",
+  "Sequei as meias no forno. É assim que a gente mede civilização, por meia seca.",
+  "Se dormir com pano úmido no rosto, pense de novo."
+ ],
+ "historia.radio.tempo.fim": [
+  "O lápis acabou. Estou riscando com prego.",
+  "Hoje eu não subi. Olhei pela fresta. Tem céu, é o que posso dizer.",
+  "Meu joelho agora dói com qualquer tempo. Perdi o instrumento.",
+  "Não sei mais se o barulho no terraço é vento.",
+  "A previsão é a de ontem. Eu também sou o de ontem.",
+  "Quem herdar o meu caderno: a página de julho está certa, não rasgue."
+ ],
+ "historia.radio.tempo.ultimo": [
+  "Aristeu. Último boletim. Pressão caindo, umidade subindo, e a porta do terraço que eu tranquei está aberta. Não é previsão. É observação.",
+  "Aqui é o Aristeu. Vai chover. Pela primeira vez na vida eu queria muito estar errado. Guardem a roupa do varal."
+ ],
+ "historia.radio.tempo.fecha": [
+  "Era o Aristeu. Seco, se Deus quiser. Seco, se não quiser também.",
+  "Fim do boletim. Ventilem a casa enquanto é dia.",
+  "É o que eu tenho. Olhe para cima de vez em quando."
+ ],
+ "historia.radio.tempo.agora": [
+  "Neste momento, aqui: {temp} graus e umidade em {umid} por cento.",
+  "Agora: {umid} por cento de umidade. {temp} graus na sombra.",
+  "Leitura das {hora}: {temp} graus, umidade {umid}."
+ ],
+ "historia.radio.tempo.regiao.planalto": "Para o Planalto:",
+ "historia.radio.tempo.regiao.serra": "Para a serra:",
+ "historia.radio.tempo.regiao.litoral": "Para o litoral:",
+ "historia.radio.tempo.prev.seco": [
+  "{regiao} {quando}, tempo seco. {certeza}",
+  "{regiao} {quando}, céu aberto e ar seco. {certeza}",
+  "{regiao} {quando} não cai uma gota. {certeza}"
+ ],
+ "historia.radio.tempo.prev.nublado": [
+  "{regiao} {quando}, céu fechado sem decidir nada. {certeza}",
+  "{regiao} {quando}, nuvem. {certeza}"
+ ],
+ "historia.radio.tempo.prev.neblina": [
+  "{regiao} {quando}, neblina baixa. Quem está na estrada, pare. {certeza}",
+  "{regiao} {quando}, neblina. Eles enxergam mal também, mas não precisam enxergar. {certeza}"
+ ],
+ "historia.radio.tempo.prev.garoa": [
+  "{regiao} {quando}, garoa fina, daquela que não molha a gente e acorda todo mundo. {certeza}",
+  "{regiao} {quando}, chuvisco. {certeza}"
+ ],
+ "historia.radio.tempo.prev.chuva": [
+  "{regiao} {quando}, chuva. Resolva a rua antes. {certeza}",
+  "{regiao} {quando} chove. Feche tudo e fique quieto. {certeza}"
+ ],
+ "historia.radio.tempo.prev.temporal": [
+  "{regiao} {quando}, temporal, com vento. Saia de baixo de telha e de encosta. {certeza}",
+  "{regiao} {quando}, chuva grossa com raio. Não esteja na rua. {certeza}"
+ ],
+ "historia.radio.tempo.certeza.alta": [
+  "Disso eu tenho quase certeza.",
+  "Pode se organizar por isso.",
+  "Aposto o meu almoço."
+ ],
+ "historia.radio.tempo.certeza.media": [
+  "Acho.",
+  "É o que parece.",
+  "Mais provável que sim."
+ ],
+ "historia.radio.tempo.certeza.baixa": [
+  "Isso é palpite.",
+  "Não ponha a mão no fogo por mim.",
+  "Pode ser que eu esteja vendo coisa."
+ ],
+ "historia.radio.tempo.quando.ja": "nas próximas horas",
+ "historia.radio.tempo.quando.hoje": "mais para o fim do dia",
+ "historia.radio.tempo.quando.noite": "de madrugada",
+ "historia.radio.tempo.quando.amanha": "amanhã",
+ "historia.radio.tempo.quando.depois": "depois de amanhã",
+ "historia.radio.reza.nome": "Dona Benta",
+ "historia.radio.reza.abre": [
+  "Seis da tarde. Quem é de rezar, reza. Quem não é, faz companhia.",
+  "Aqui é a Benta. Eu falo com quem quiser ouvir, do lado de cá ou do lado de lá.",
+  "Acendi a vela. Se a sua acabou, use a minha."
+ ],
+ "historia.radio.reza.cedo": [
+  "Pelos que saíram e pelos que ficaram segurando a porta.",
+  "Que a noite passe seca. Que o telhado aguente. Que o portão não cante quando abrir.",
+  "Pelo menino do 302, que parou de chorar ontem. Que ele esteja dormindo.",
+  "Pelos que eu benzi e pelos que não deu tempo.",
+  "Peço por quem precisou bater no próprio pai. Peço que consiga comer amanhã.",
+  "Que o cachorro que late na rua de baixo cale a boca, coitado, antes que alguém cale.",
+  "Pelas mãos de quem enterra. São poucas e estão cansadas.",
+  "Minha Senhora, afasta a gota da testa de quem dorme."
+ ],
+ "historia.radio.reza.meio": [
+  "Hoje eu rezei com raiva. Também vale.",
+  "Pelos que respondem amém do outro lado da parede. Eu moro sozinha.",
+  "Que quem está sozinho não atenda quando chamarem com voz de casa.",
+  "Pela água da chuva, que sempre foi bênção e ficou assim.",
+  "Benzi a porta com o último galho de arruda. Depois arrastei o guarda-roupa. As duas coisas.",
+  "Pelos que matei. Eram da minha rua. Eu fazia bolo para eles.",
+  "Que ninguém precise escolher hoje. Que a escolha fique para outro dia.",
+  "Peço paciência. Fé eu ainda tenho, é paciência que acabou."
+ ],
+ "historia.radio.reza.fim": [
+  "Hoje rezei no escuro. A vela eu guardei para amanhã. Isso é fé, se me perguntarem.",
+  "Só me lembro do começo da reza. Vou repetir o começo.",
+  "Quando eu paro, alguém continua. Baixinho. Não é ruim. Só não olho.",
+  "Pelo último de nós. Que alguém reze por ele, porque ele não vai ter quem."
+ ],
+ "historia.radio.reza.ultimo": [
+  "Acabou a vela. Não acabou o resto. Fiquem com quem tiver e, se não tiver ninguém, fiquem com o meu nome: Benta."
+ ],
+ "historia.radio.reza.fecha": [
+  "Amém. Tranque a porta.",
+  "É isso. Deus lhe pague, eu não tenho como.",
+  "Amém. Agora silêncio, que eles também escutam."
+ ],
+ "historia.radio.numeros.nome": "Sinal dos números",
+ "historia.radio.numeros.abre": [
+  "(três toques. uma voz de mulher, gravada, sem ar entre as palavras)",
+  "(três toques. a mesma voz)",
+  "(o tom de ocupado, depois três toques)"
+ ],
+ "historia.radio.numeros.bloco": [
+  "Quadra. {x}. Lote. {z}. Repito.",
+  "Quadra {x}. Lote {z}.",
+  "{x}. Traço. {z}. Confirme."
+ ],
+ "historia.radio.numeros.cedo": [
+  "Atenção, postos. Mensagem de rotina.",
+  "Posto que não confirmar será considerado fechado.",
+  "Turno A, silêncio de rádio. Turno B, silêncio de rádio.",
+  "Manter o paciente seco. Repito. Manter o paciente seco."
+ ],
+ "historia.radio.numeros.meio": [
+  "Posto três, confirme. Posto três, confirme. Posto três.",
+  "A mensagem anterior continua válida. Todas as anteriores continuam válidas.",
+  "Não atender batidas na lona. Repito. Não atender batidas na lona.",
+  "(a gravação repete um pedaço da voz: não, não, não, não)"
+ ],
+ "historia.radio.numeros.fim": [
+  "(a fita está gasta. os números saem arrastados, uma oitava abaixo)",
+  "Posto. Posto. Posto.",
+  "(os três toques, e ninguém depois)"
+ ],
+ "historia.radio.numeros.ultimo": [
+  "Encerrar. Encerrar. Quem estiver ouvindo, encerrar."
+ ],
+ "historia.radio.numeros.fecha": [
+  "Fim da mensagem.",
+  "(três toques)",
+  "Fim da mensagem. Próxima na hora cheia."
+ ],
+ "historia.radio.nada.nome": "Música sem dono",
+ "historia.radio.nada.abre": [
+  "(entra no meio de uma viola, como se já estivesse tocando antes de você ligar)",
+  "(um disco. dá para ouvir a agulha)",
+  "(violão, devagar. quem toca erra e volta)"
+ ],
+ "historia.radio.nada.cedo": [
+  "(um choro antigo, flauta e violão. alguém ri lá no fundo da gravação)",
+  "(pandeiro sozinho, muito tempo)",
+  "(uma valsa. você quase sabe o nome)",
+  "(cavaquinho, longe, como na casa de um vizinho em dia de domingo)",
+  "(um coral de criança. a letra não é em nenhuma língua que você conheça)",
+  "(sanfona, uma nota segurada até faltar fole)",
+  "(a música para, alguém vira o disco, a música volta)"
+ ],
+ "historia.radio.nada.meio": [
+  "(a mesma valsa de ontem, um pouco mais lenta)",
+  "(viola. entre um acorde e outro, água pingando)",
+  "(batuque de mão em mesa. são três pessoas. depois duas)",
+  "(assobio. afinado. perto demais do microfone)",
+  "(o disco pula sempre na mesma palavra: volta, volta, volta)",
+  "(ninguém toca. dá para ouvir a sala)",
+  "(uma cadeira arrasta. o violão recomeça de onde parou)"
+ ],
+ "historia.radio.nada.fim": [
+  "(só a agulha no fim do disco, rodando)",
+  "(uma corda solta, tocada com a unha, de minuto em minuto)",
+  "(a valsa, de trás para a frente)",
+  "(alguém respira, afina uma corda, desiste)"
+ ],
+ "historia.radio.nada.ultimo": [
+  "(o disco acaba. passos. a agulha levanta. um clique, e a sala some)"
+ ],
+ "historia.radio.nada.fecha": [
+  "(a música segue sem você)",
+  "(some devagar, como carro indo embora)"
+ ],
+ "historia.radio.chiado.nome": "Entre estações",
+ "historia.radio.chiado.abre": [
+  "(estática)",
+  "(chiado. sobe. desce)",
+  "(nada. nada no ritmo certo)"
+ ],
+ "historia.radio.chiado.cedo": [
+  "(chiado que enche e esvazia. deve ser a antena no vento)",
+  "(a estática para quando você prende a respiração. volta junto com você)",
+  "(um estalo úmido, como boca abrindo)",
+  "(chiado. no fundo, três toques, bem mais lentos que os outros)",
+  "(a estática conta alguma coisa. não dá para saber até quanto)"
+ ],
+ "historia.radio.chiado.meio": [
+  "...a lista de hoje... a lista de hoje... a lista de...",
+  "(a voz da Neide, sem as consoantes)",
+  "(respiração. não é defeito. defeito não engole)",
+  "...encoste o rádio... encoste... encoste...",
+  "(alguém repete o que a Benta disse às seis, com o fôlego nos lugares errados)",
+  "(muita gente respirando na mesma sala, todos juntos, de propósito)",
+  "...abra a janela que eu já estou indo... abra... abra...",
+  "(o chiado diz uma palavra. parece um nome. parece o seu, dito por quem nunca disse)"
+ ],
+ "historia.radio.chiado.fim": [
+  "(respiração. respiração. respiração)",
+  "{apelido}. {apelido}. {apelido}.",
+  "...é aqui que está chovendo?... é aqui que está chovendo?...",
+  "(o rádio está desligado há dez minutos? não. está ligado. confira)",
+  "(todas as estações que morreram, ao mesmo tempo, muito baixinho)"
+ ],
+ "historia.radio.chiado.ultimo": [
+  "(silêncio. o primeiro silêncio de verdade em semanas. é pior)"
+ ],
+ "historia.radio.chiado.fecha": [
+  "(estática)",
+  "(continua)"
+ ],
+ "historia.radio.aberta.nome": "Faixa aberta",
+ "historia.radio.aberta.abre": [
+  "(chiado, um clique de quem aperta o botão)",
+  "(alguém sopra no microfone)",
+  "(duas vozes ao mesmo tempo, uma desiste)"
+ ],
+ "historia.radio.aberta.cedo": [
+  "Alguém? Alguém no canal? Eu tenho feijão. Tenho muito feijão. Não tenho mais nada.",
+  "Pai, é o Vinícius. Eu fui para a escola que nem você mandou. Não tem ninguém na escola.",
+  "Quem estiver no viaduto com o farol aceso, apague. Está vindo todo mundo na sua direção.",
+  "Troco dois botijões por antibiótico. Não venha armado. Eu também não vou. Mentira, vou.",
+  "Aqui na Vila Candanga dá para ouvir o portão da igreja batendo. Alguém amarre aquilo, pelo amor de Deus.",
+  "Se você tem um cachorro caramelo com a orelha rasgada, ele está comigo. Ele escolheu.",
+  "Oi. Eu só queria ouvir alguém. Não precisa responder. Eu sei que gasta pilha.",
+  "Moça que pediu insulina ontem: deixei na caixa de correio do prédio azul. Suba pela escada da direita. A da esquerda, não.",
+  "Tem água na bica atrás do posto. Ferva. Eu não fervi.",
+  "Para quem levou a minha bicicleta: a chave do cadeado está debaixo do tijolo. Fique com ela. Boa sorte.",
+  "Não é helicóptero de resgate. Eu vi por baixo. A porta estava aberta e não tinha ninguém sentado.",
+  "Alguém sabe se quem levou mordida no gesso conta como mordida? Por favor.",
+  "Mercadinho da rua de trás está vazio. Não falta nada, está vazio de gente. Peguei o que deu e fiquei com vergonha.",
+  "São seis e meia. Estou batendo panela na janela. Se escutar, bata de volta."
+ ],
+ "historia.radio.aberta.meio": [
+  "Paguei com a aliança. Valeu um quilo de arroz. Ele me deu troco em fósforo.",
+  "Eles não estão batendo na porta. Estão encostados. É diferente. É pior.",
+  "A minha mãe está no quarto. Eu escuto ela andar. Eu tranquei por fora. Não sei o que faço amanhã.",
+  "Aqui é do terraço do bloco C. São nove pessoas e um bebê. Temos corda. Alguém tem escada?",
+  "Bloco C, aqui é o posto. Escutei vocês. Acendam só uma vela. Uma.",
+  "Bloco C? Bloco C, responda.",
+  "Achei um carro com a chave no contato e a criança no banco. Está viva. Não fala. Alguém perdeu uma menina de vestido verde?",
+  "Não comprem carne da carroça. É só isso que eu vou dizer.",
+  "Quem mora em prédio: a água da caixa está com gosto. Abra a tampa antes de beber. Leve alguém junto para olhar.",
+  "Eu aprendi a dormir em pé. Não recomendo e não paro.",
+  "Tem um deles aqui que era o carteiro. Ele passa em todas as casas. Todo dia. Na ordem.",
+  "Alguém tem notícia do Vinícius, nove anos, da escola? É o pai. Eu cheguei. Eu cheguei na escola.",
+  "Se ouvir criança chorando na garagem, não desça. Não é criança. Eu desci.",
+  "Fiz um bolo sem ovo, sem leite e sem açúcar. Ficou uma telha. Comemos cantando parabéns baixinho."
+ ],
+ "historia.radio.aberta.fim": [
+  "Tem alguém? Pode ser qualquer um. Pode ser gente ruim.",
+  "Hoje eu ouvi um avião. Depois não ouvi. Não vou contar para os outros.",
+  "(só o botão sendo apertado: longo, curto, curto. ninguém lembra mais o que é)",
+  "Aqui é o pai do Vinícius. Vou continuar vindo aqui às sete. Todo dia às sete, filho.",
+  "Acabou o arroz, acabou a vela, acabou o assunto. Amanhã eu ligo de novo.",
+  "Parem de responder para ela. Aquilo aprendeu a apertar o botão.",
+  "(alguém deixou o microfone aberto numa casa vazia. dá para ouvir o relógio)"
+ ],
+ "historia.radio.aberta.ultimo": [
+  "São sete horas, filho. A pilha é a última. Eu vou ficar aqui na escola mesmo. Sala quatro, como a professora mandou."
+ ],
+ "historia.radio.aberta.fecha": [
+  "(clique)",
+  "(chiado)",
+  "(a faixa fica vazia)"
+ ],
+ "historia.radio.reparticao.nome": "Voz da Repartição",
+ "historia.radio.reparticao.abre": [
+  "Atenção, cidadão. Comunicado {num}, série B. Esta transmissão é oficial.",
+  "A Repartição informa. Comunicado {num}. Tenha papel e caneta ou, na falta, memória.",
+  "Voz da Repartição, boletim {num}. A situação está sob acompanhamento."
+ ],
+ "historia.radio.reparticao.cedo": [
+  "O sereno é um fenômeno administrável. Permaneça em ambiente seco e aguarde orientação.",
+  "O recadastramento de moradores está prorrogado até o dia quinze. Compareça com foto recente e sem febre.",
+  "É vedado o sepultamento em praça, canteiro, jardim e campo de futebol sem o formulário nove.",
+  "Cidadãos com gotas visíveis na pele não devem formar fila.",
+  "O abastecimento de água será normalizado. O abastecimento de energia será normalizado. O setor de normalização está sem titular.",
+  "Pontos de triagem foram montados na Esplanada. Não se dirija aos pontos de triagem.",
+  "Corpos devem ser etiquetados no pulso esquerdo. Na ausência do pulso esquerdo, use o direito.",
+  "A Repartição desmente a existência de caminhões noturnos. Os caminhões noturnos circulam das vinte e duas às quatro.",
+  "Protocolos abertos antes do dia primeiro continuam valendo. Guarde o número."
+ ],
+ "historia.radio.reparticao.meio": [
+  "O expediente passa a ser de uma pessoa. Esta.",
+  "Errata do comunicado anterior: onde se lê população, leia-se remanescentes.",
+  "Solicitamos ao servidor da portaria que, se estiver ouvindo, volte. O ponto não será descontado.",
+  "O gabinete não responde. O andar de cima não responde. A escada, hoje, respondeu.",
+  "Carimbo úmido está proibido. A tinta leva água. Fomos os últimos a perceber.",
+  "Foram deferidos todos os pedidos de férias pendentes.",
+  "Fica instituída a hora do silêncio, das dezoito às dezoito.",
+  "O Estado é composto, nesta data, por mim, pela dona Irene da copa e por dois extintores.",
+  "A dona Irene pede para avisar que ainda tem café. Venham com caneca própria."
+ ],
+ "historia.radio.reparticao.fim": [
+  "Comunicado sem número. Perdi a sequência. Perdi a dona Irene.",
+  "Por ausência de quórum, a ata de hoje registra que eu almocei.",
+  "Se o Estado é quem fica por último para apagar a luz, informo que a luz já apagou sozinha.",
+  "Protocolo encerrado por falta de requerente.",
+  "Senhores, revoguei a morte por decreto. Não houve publicação.",
+  "Este servidor assina, carimba e pede que alguém confira."
+ ],
+ "historia.radio.reparticao.ultimo": [
+  "Comunicado final. A partir das zero horas o atendimento ao público será feito pelo próprio público. Foi uma honra. O carimbo está na gaveta de cima. Não precisa de chave."
+ ],
+ "historia.radio.reparticao.fecha": [
+  "Cumpra-se.",
+  "Publique-se, onde houver parede.",
+  "Esta mensagem será repetida até ordem em contrário. Não há quem dê a ordem."
+ ],
+ "historia.radio.turno.nome": "Turno da Noite",
+ "historia.radio.turno.abre": [
+  "Hospital do Planalto, Turno da Noite. Fala a Ivone, enfermagem.",
+  "Aqui é a Ivone. Tenho quatro minutos entre um leito e outro.",
+  "Turno da Noite no ar. Se ouvir grito atrás de mim, é curativo."
+ ],
+ "historia.radio.turno.cedo": [
+  "Atendemos quem chegar. Arma fica do lado de fora, no balde. O balde tem seu nome quando você sair.",
+  "Febre não é sentença. Febre de água ruim passa. A outra não. Nas primeiras horas nem eu sei qual é.",
+  "Lave a ferida com água limpa e sabão e cubra com pano seco. É pouco. É o que mais salvou gente aqui.",
+  "Precisamos de lençol. Limpo, sujo, de noiva, tanto faz. Lençol.",
+  "Não arranque a gota da pele do seu parente. Você se molha e ele não melhora.",
+  "Quem trouxe o senhor do carrinho de mão: ele passou a noite. Perguntou o seu nome."
+ ],
+ "historia.radio.turno.meio": [
+  "Estamos fazendo a visita com lanterna de cabeça e meia grossa. Sem barulho dá para passar em todos os leitos.",
+  "Perdemos a ala do térreo. Subimos os que podiam subir. Eu ainda escuto o interfone do térreo chamando.",
+  "Troquei plantão com uma médica em março. Ela ainda está me devendo.",
+  "Um dos residentes fez vinte e quatro anos hoje. Cantamos com luva na boca.",
+  "Obrigada pela água sanitária. Seja você quem for, deixou na porta e não esperou agradecimento.",
+  "Se vier de noite, bata duas vezes, pare, e uma. Se bater três seguidas a gente não abre. Eles às vezes batem três."
+ ],
+ "historia.radio.turno.fim": [
+  "Somos cinco para trinta e um. Eu fico com os números ímpares.",
+  "Acabou a gaze. Cortamos as cortinas. Combinam com ninguém.",
+  "Dormi doze minutos no arquivo. Sonhei com fila.",
+  "Se alguém tiver força para carregar maca, eu não pergunto mais nada sobre a pessoa."
+ ],
+ "historia.radio.turno.ultimo": [
+  "Aqui é a Ivone. O turno acabou. Não é figura de linguagem, eu olhei no relógio, são sete da manhã e não veio ninguém para render. Vou passar o plantão para quem estiver ouvindo."
+ ],
+ "historia.radio.turno.fecha": [
+  "Voltei para o corredor. Cuide-se, que daqui eu não alcanço.",
+  "Desligando. Leito nove.",
+  "É isso. Beba água. Fervida."
+ ],
+ "historia.radio.comboio.nome": "Comboio",
+ "historia.radio.comboio.abre": [
+  "Comboio na escuta. Aqui é o Tonhão, cabine da frente.",
+  "Bom dia para quem dirige e boa sorte para quem anda. Aqui é o Tonhão.",
+  "Tonhão, do Comboio. Estrada como ela está, não como você queria."
+ ],
+ "historia.radio.comboio.cedo": [
+  "Rodovia da Serra com fila de carro parado dos dois lados. Tem porta aberta em todos. Não pare para olhar.",
+  "Túnel do Breu: ninguém entra a pé. Se entrar de carro, vidro fechado e não buzine. Não buzine.",
+  "Pagamos frete em óleo, sal e pilha. Dinheiro a gente aceita para acender fogo.",
+  "Quem deixou o cavalo amarrado no pedágio, volte. Ele está olhando para a estrada.",
+  "Se vir luz de freio acesa na neblina, não encoste atrás. Está acesa há três dias.",
+  "O posto da serra tem diesel no fundo do tanque e tem gente no telhado. Fale com a gente do telhado antes."
+ ],
+ "historia.radio.comboio.meio": [
+  "Perdemos o segundo caminhão na descida. Freio. O Marquinho avisou no rádio que estava descendo rápido demais e pediu para a gente não assistir.",
+  "Todo cruzeiro na beira da estrada eu buzinava. Parei. Tem cruzeiro demais, e a buzina chama.",
+  "Pneu bom vale mais do que o carro. Pedal de bicicleta vale mais do que pneu. Estamos chegando no cavalo.",
+  "Choveu, a Estrada Velha vira sabão. Desça antes ou desça nunca.",
+  "Gasolina velha: passa no pano, mistura com álcool, reza. Nessa ordem.",
+  "Uma família pediu carona até a praia. Disseram que era só para ver. Deixei lá. Não busquei."
+ ],
+ "historia.radio.comboio.fim": [
+  "O Comboio agora é um caminhão. Um caminhão não é comboio, eu sei.",
+  "Dirigi seis horas hoje e não vi rastro novo. Só o meu, da ida.",
+  "Eu falo sozinho na cabine, mas deixo o botão apertado. Assim não é sozinho.",
+  "Combustível para uma viagem. Estou escolhendo para onde."
+ ],
+ "historia.radio.comboio.ultimo": [
+  "Aqui é o Tonhão. O diesel acabou no alto da serra. Sigo a pé, com o rádio de pilha e o cobertor. A chave ficou no contato, para quem tiver com que andar. Foi bom falar com vocês. Desligo."
+ ],
+ "historia.radio.comboio.fecha": [
+  "Comboio desliga. Olho na encosta.",
+  "Tonhão, na escuta quando der.",
+  "Fico por aqui. Quem é de estrada, estrada."
+ ],
+ "historia.radio.comboio.fechada": [
+  "Atenção para a {via}: caiu barreira perto de {bairro}. Passa gente, não passa carro.",
+  "{via} fechada por terra e árvore na altura de {bairro}. Dê a volta ou leve pá."
+ ],
+ "historia.radio.comboio.aberta": [
+  "Confirmo: a serra está aberta. Abriram na mão. Não sei quem foi, mas passei com o caminhão e buzinei uma vez, só uma, porque precisava."
+ ],
+ "historia.ev.alarme_carro.ouve": [
+  "Um alarme de carro. Logo hoje. Vai tocar até a bateria morrer ou até alguém matar.",
+  "Alarme disparado {direcao}. Conto quantos vão passar por aqui para chegar lá.",
+  "Aquele alarme. Antes dava raiva. Agora dá conta de cabeça: distância, tempo, quantos."
+ ],
+ "historia.ev.alarme_carro.cala": [
+  "Arranquei o fio com a mão. O silêncio que ficou parece que também tem alarme.",
+  "Calou. Agora é sair daqui antes que cheguem para ver quem calou."
+ ],
+ "historia.ev.alarme_carro.morre": [
+  "A bateria acabou no meio de um toque.",
+  "Parou. Não sei se foi a bateria."
+ ],
+ "historia.ev.telefone.toca": [
+  "Um telefone. Um telefone de verdade, tocando.",
+  "O orelhão tocou. Um toque. Não tem linha há semanas.",
+  "Tocou. Uma vez. Eu ouvi, eu não estou inventando."
+ ],
+ "historia.ev.telefone.perdeu": [
+  "Parou. Nunca vou saber quem era.",
+  "Um toque só. A mão ainda está no ar."
+ ],
+ "historia.ev.telefone.voz": [
+  "\"Mãe? ... Ah. Desculpe. Fique na linha um pouquinho. Não precisa falar.\"",
+  "\"...ligação a cobrar. Diga o seu nome após o sinal.\" E o sinal não vem.",
+  "\"Não desliga. Eles estão ouvindo pela parede e se você desligar eu vou ter que falar mais alto.\"",
+  "\"É do sessenta e um? Não é? Eu estou discando todos. Falta muito.\"",
+  "Ninguém fala. No fundo tem chuva. Aqui não está chovendo.",
+  "\"Se alguém atender, é para dizer que a Rosa desceu. Que ela desceu sozinha. Que não é para vir atrás.\"",
+  "\"A gente ainda está parado aqui. Falaram que era rápido. A luz do vagão apagou agora há pouco.\""
+ ],
+ "historia.ev.ferido.bate": [
+  "Bateram. Devagar. Três vezes. Eles não contam até três.",
+  "Tem alguém na porta. Alguém que sabe bater em porta.",
+  "Batida na madeira, na altura da mão. Mão de gente."
+ ],
+ "historia.ev.ferido.pede": [
+  "\"Por favor. Eu vi a luz.\"",
+  "\"Não precisa abrir tudo. Só uma água.\"",
+  "\"Eu não fui mordida. Eu juro pela minha filha. Eu caí numa grade.\"",
+  "\"Eles não me seguiram. Eu dei a volta. Eu dei a volta três vezes.\"",
+  "\"Me diga pelo menos se tem alguém. Só isso.\""
+ ],
+ "historia.ev.ferido.pede_m": [
+  "\"Por favor. Eu vi a luz.\"",
+  "\"Não precisa abrir tudo. Só uma água.\"",
+  "\"Eu não fui mordido. Eu juro. Foi arame. Eu mostro.\"",
+  "\"Eles não me seguiram. Eu dei a volta. Eu dei a volta três vezes.\"",
+  "\"Moro aqui na rua de trás. Morava. Me diga se tem alguém aí.\""
+ ],
+ "historia.ev.ferido.quem": [
+  "\"{nome}. De {bairro}. Eu trabalhava com gente. Faz diferença?\"",
+  "\"Meu nome é {nome}. Tinha mais dois comigo.\"",
+  "\"{nome}. Pode anotar. Se der errado, pelo menos você anotou.\""
+ ],
+ "historia.ev.ferido.ouvir_bem": [
+  "Encostei o ouvido. Respira curto, com dor. Seco. Está batendo os dentes.",
+  "Do outro lado, alguém chora baixo e pede desculpa para ninguém.",
+  "O coração dele ou o meu, não sei. O pigarro é seco."
+ ],
+ "historia.ev.ferido.ouvir_mal": [
+  "Encostei o ouvido. Tem um estalo molhado no fim de cada respiração.",
+  "Ouvi pingar. Não está chovendo.",
+  "Respira fundo demais para quem está ferido. E tem água nesse fundo."
+ ],
+ "historia.ev.ferido.recebe": [
+  "\"Obrigada. Obrigado. Já não sei falar direito.\" Bebeu tudo de uma vez, dava para ouvir.",
+  "\"Deus lhe pague.\" Uma mão encostou na fresta e ficou ali um tempo.",
+  "Escutei o plástico, a tampa, o choro. Depois: \"Amanhã eu devolvo.\""
+ ],
+ "historia.ev.ferido.embora": [
+  "\"Está bem.\" Só isso. Os passos foram embora arrastando um pé.",
+  "\"Eu faria igual.\" Fez uma pausa. \"Não faria, não.\"",
+  "Não respondeu. Ficou um pouco e foi."
+ ],
+ "historia.ev.ferido.fraco": [
+  "\"...está ficando frio aqui, viu.\"",
+  "\"Acho que vou sentar. Só um pouco.\"",
+  "\"Se amanhecer, você abre?\""
+ ],
+ "historia.ev.ferido.silencio": [
+  "Parou de falar. O corpo escorregou pela porta devagar, até o chão.",
+  "Não respondeu mais. A luz por baixo da porta continua tampada."
+ ],
+ "historia.ev.ferido.abriu_ninguem": [
+  "Abri. A soleira está suja de sangue e a rua está vazia. Ele desistiu ou alguém desistiu dele.",
+  "Demorei a abrir. Só ficou a marca de uma mão, na altura do peito."
+ ],
+ "historia.ev.ferido.presente": [
+  "Na soleira, um saco amarrado com nó de feira. Devolveu a água. Devolveu a mais.",
+  "Tinha um embrulho na porta. Sem bilhete. Eu sei de quem é."
+ ],
+ "historia.ev.ferido.cronica_negou": [
+  "Não abri a porta para {nome}."
+ ],
+ "historia.ev.ferido.cronica_abriu": [
+  "Abri a porta para {nome}."
+ ],
+ "historia.ev.ferido.cronica_agua": [
+  "Passei água por baixo da porta para {nome}."
+ ],
+ "historia.ev.recado_porta.acha": [
+  "Tem um papel preso na porta. Não estava aí quando eu entrei.",
+  "Alguém escreveu na minha porta e foi embora sem bater."
+ ],
+ "historia.ev.recado_porta.texto.agua": [
+  "\"Sei que tem gente aí. Não quero entrar. Deixe água do lado de fora hoje à noite. Somos três e um é pequeno.\"",
+  "\"Vi a sua fumaça. Não conto para ninguém. Deixe água na soleira. Garrafa fechada, por favor.\""
+ ],
+ "historia.ev.recado_porta.texto.comida": [
+  "\"Boa tarde. Desculpe o incômodo. Se sobrar comida, ponha do lado de fora. A gente passa de noite e não faz barulho.\"",
+  "\"Moramos perto. A mais velha parou de levantar. Qualquer comida serve. Do lado de fora, hoje.\""
+ ],
+ "historia.ev.recado_porta.texto.remedio": [
+  "\"Tem febre aqui em casa. Da comum, tomara. Se tiver remédio, deixe na soleira. Eu troco pelo que você pedir.\"",
+  "\"Preciso de remédio para dor. Pode deixar na porta. Não é para mim.\""
+ ],
+ "historia.ev.recado_porta.levou": [
+  "Levaram o que eu deixei. Na poeira, três tamanhos de pé.",
+  "Sumiu da soleira. Ouvi um \"obrigado\" que pode ter sido vento."
+ ],
+ "historia.ev.recado_porta.nada": [
+  "Não deixei nada. O papel ainda está lá, e agora tem um risco grosso por cima do \"por favor\".",
+  "Passaram. Viram a soleira vazia. Ficaram um tempo do lado de fora, sem bater."
+ ],
+ "historia.ev.recado_porta.volta": [
+  "\"Ela levantou hoje. Pegue o que está na sacola. Não é troca, é obrigado.\"",
+  "\"Somos três ainda. É por sua causa. Fique com isto.\""
+ ],
+ "historia.ev.recado_porta.raiva": [
+  "Vidro quebrado, de fora para dentro. Eu sei quem foi e não posso dizer que não entendo.",
+  "Entraram. Não levaram tudo. Levaram o que eu disse que não tinha."
+ ],
+ "historia.ev.porta_aberta.ve": [
+  "Eu fechei essa porta. Eu lembro da mão no trinco.",
+  "A porta está aberta. Eu não deixo porta aberta. Ninguém mais deixa.",
+  "Aberta. Não arrombada. Aberta, com cuidado."
+ ],
+ "historia.ev.porta_aberta.sumiu": [
+  "Falta comida. Escolheram com calma. Deixaram o abridor.",
+  "Mexeram nas minhas coisas e arrumaram de volta quase igual."
+ ],
+ "historia.ev.porta_aberta.barro": [
+  "Pegada de barro entrando. Nenhuma saindo.",
+  "Tem barro no chão até a cama. O barro está fresco."
+ ],
+ "historia.ev.porta_aberta.bilhete": [
+  "\"Dormi aqui uma noite, no chão, para não usar a cama de ninguém. Dobrei o cobertor do jeito que estava.\"",
+  "\"Entrei porque estava chovendo. Tranquei a janela de trás que estava solta. De nada.\"",
+  "\"Procurei meu irmão aqui. Se ele aparecer, diga que eu passei. Ele parece comigo, só que mais cansado.\""
+ ],
+ "historia.ev.luz_predio.ve": [
+  "Tem uma luz acesa naquele prédio. Vela. Vela não acende sozinha.",
+  "Uma janela com luz {direcao}. Alguém está acordado e não liga para quem vê, ou quer que vejam.",
+  "Luz. Fiquei olhando até arder o olho. Ela mudou de cômodo."
+ ],
+ "historia.ev.luz_predio.apaga": [
+  "Apagou. Bem na hora em que eu cheguei perto. Me viram primeiro.",
+  "A janela escureceu. Agora sou eu que estou no claro."
+ ],
+ "historia.ev.luz_predio.acha": [
+  "O pavio ainda está mole. Quem estava aqui saiu enquanto eu subia.",
+  "Cobertor quente. A janela dá direitinho para onde eu durmo."
+ ],
+ "historia.ev.luz_predio.bilhete": [
+  "\"Eu também te vejo. Apaga a tua mais cedo.\"",
+  "\"Contei: você sai às sete e volta às quatro. Mude o horário. Se eu contei, outro conta.\"",
+  "\"Dia 3, luz. Dia 5, luz. Dia 6, luz e panela. Dia 9, nada. Dia 10, ainda bem.\""
+ ],
+ "historia.ev.panelas.ouve": [
+  "Oito horas. As panelas. Cada janela bate um pouco, para dizer que ainda tem gente. Contei {n}.",
+  "Começou o panelaço dos vivos. Hoje são {n}.",
+  "As panelas das oito. {n} casas. Ninguém grita, só bate."
+ ],
+ "historia.ev.panelas.menos": [
+  "Oito horas. Contei {n}. Ontem eram mais.",
+  "{n} panelas. Fiquei esperando a do terceiro andar. Não veio."
+ ],
+ "historia.ev.panelas.uma": [
+  "Oito horas. Uma panela só. Bate, para, escuta. Bate de novo.",
+  "Uma. Eu podia bater de volta. Eu devia bater de volta."
+ ],
+ "historia.ev.panelas.nenhuma": [
+  "Oito horas. Nenhuma panela.",
+  "Deu oito horas e ninguém bateu. Esperei até as nove, por educação."
+ ],
+ "historia.ev.panelas.bati": [
+  "Bati de volta. A outra parou. Depois bateu mais forte, feito quem ri.",
+  "Bati a minha. Do outro lado da rua alguém respondeu no mesmo ritmo. Conversamos assim uns dois minutos."
+ ],
+ "historia.ev.apagao.cai": [
+  "A luz piscou, pediu desculpa e foi embora. A do bairro todo.",
+  "Um estouro no poste e o escuro veio andando, casa por casa.",
+  "Apagou. Dá para ouvir as geladeiras parando uma por uma."
+ ],
+ "historia.ev.apagao.volta": [
+  "Voltou. Os aparelhos todos ao mesmo tempo, inclusive os que ninguém devia ter deixado ligados."
+ ],
+ "historia.ev.cano.ouve": [
+  "Água correndo dentro de uma parede {direcao}. Isso não era para existir mais.",
+  "Um cano cedeu aqui perto. Ouço jorrar. Quem está dormindo no seco também vai sentir."
+ ],
+ "historia.ev.coro.ouve": [
+  "Escute. É um som só, de muita gente. Estão mudando de lugar.",
+  "O coro, {direcao}. E não está parado.",
+  "Parece vento em garrafa. Não é vento. Está passando ao largo, por enquanto."
+ ],
+ "historia.ev.coro.passa": [
+  "O som foi sumindo para {para}. Ninguém correu, nem eles."
+ ],
+ "historia.ev.sirene.toca": [
+  "A sirene do morro. Quando toca, é para descer. Quem ainda sabe disso, desceu.",
+  "Sirene de encosta. A chuva encheu a terra.",
+  "Tocou a sirene do morro. Não tem mais ninguém lá para ligar. Ela liga sozinha, pela água."
+ ],
+ "historia.ev.sirene.alarme_falso": [
+  "A sirene parou e o morro ficou. Desta vez."
+ ],
+ "historia.ev.deslizamento.ouve": [
+  "O chão tremeu antes do barulho. Desceu terra em algum lugar.",
+  "Um ronco comprido. Não é trovão, trovão acaba."
+ ],
+ "historia.ev.deslizamento.mapa": "Barreira na {via}. Fechada para carro.",
+ "historia.ev.queimada.ve": [
+  "Fumaça {direcao}. O capim está seco há meses, só faltava um motivo.",
+  "Cheiro de mato queimado. Os bichos já sabem: estão vindo todos do mesmo lado."
+ ],
+ "historia.ev.queimada.vira": [
+  "O vento virou. O fogo também.",
+  "A fumaça mudou de lado. Agora vem na minha direção."
+ ],
+ "historia.ev.queimada.acaba": [
+  "Queimou o que tinha para queimar. Ficou o chão preto e os troncos em pé, fumegando."
+ ],
+ "historia.ev.helicoptero.ouve": [
+  "Helicóptero. Não acene. Da última vez que acenei, quem veio foram os outros.",
+  "Um helicóptero, baixo. Não procura ninguém. Passa. E tudo que anda anda atrás dele.",
+  "Ouço a hélice antes de ver. Toda a rua levantou a cabeça."
+ ],
+ "historia.ev.helicoptero.foi": [
+  "Foi embora. Levou o barulho e um rio de gente atrás.",
+  "Sumiu. A rua de cima ficou vazia e a debaixo ficou cheia."
+ ],
+ "historia.ev.helicoptero.cai": [
+  "A hélice engasgou. Depois ficou um segundo sem som nenhum. Depois caiu.",
+  "Caiu {direcao}. Tem fumaça preta. Alguém vai chegar lá primeiro, e não quero que seja só eu."
+ ],
+ "historia.ev.helicoptero.caixa": [
+  "Soltaram uma caixa com lona. Longe. Todo mundo viu.",
+  "Caiu um volume do helicóptero. Eles não ajudam, eles se aliviam de peso."
+ ],
+ "historia.ev.helicoptero.bilhete": [
+  "\"Não há onde pousar. Três bases, três pistas molhadas. Combustível para onze minutos. Digam que voamos até o fim da rota.\""
+ ],
+ "historia.ev.caminhao.ouve": [
+  "Freio de caminhão gritando na descida. Durou demais.",
+  "Uma buzina presa, descendo a serra. Parou de uma vez."
+ ],
+ "historia.ev.caminhao.ve": [
+  "O caminhão está deitado e a carga está em toda parte. O rádio da cabine ainda chia."
+ ],
+ "historia.ev.caminhao.bilhete": [
+  "\"Marquinho, se o freio falhar na curva do mirante, não pule. Encoste no barranco. Seu irmão pulou.\" Letra de mulher, colado no painel."
+ ],
+ "historia.ev.enterro.ve": [
+  "Terra mexida, em fila. Alguém enterrou gente aqui com régua.",
+  "Covas novas. Alguém parou para enterrar quem não conhecia."
+ ],
+ "historia.ev.enterro.bilhete": [
+  "\"Não sabíamos os nomes de todos. Pusemos o que estava no bolso de cada um. Os que sabíamos: {nomes}.\"",
+  "\"{nomes}. Os outros eram de {bairro}, pela conta de luz. Rezamos por todos do mesmo jeito.\""
+ ],
+ "historia.ev.cachorro.ve": [
+  "Tem um cachorro me seguindo. Para quando eu paro.",
+  "Um caramelo, magro, na outra calçada. Faz de conta que não está comigo."
+ ],
+ "historia.ev.fuga.ve": [
+  "Gente. Gente viva, andando depressa, sem falar. Ninguém olha para trás, e é isso que assusta.",
+  "Uma fila de gente com trouxa na cabeça. Uma moça me viu e só balançou a cabeça: não."
+ ],
+ "historia.ev.fuga.fala": [
+  "\"Não fique. É só isso que eu te digo, não fique.\"",
+  "\"Vem de lá. A gente saiu com vinte e dois.\"",
+  "\"Tem água no caminho? Não fale alto. Só aponte.\"",
+  "\"Se vir um menino de boné vermelho, diga que a gente foi pela linha do trem.\""
+ ],
+ "historia.ev.fuga.rastro": [
+  "Passou muita gente aqui, com pressa. Largaram as coisas na ordem em que pesaram.",
+  "Mala, panela, sapato de criança. Dá para saber o que cada um achou que ia precisar."
+ ],
+ "historia.ev.carro_bate.ouve": [
+  "Um motor. Vem rápido. Não vai fazer essa curva.",
+  "Farol na parede, pneu, e depois a pancada."
+ ],
+ "historia.ev.carro_bate.buzina": [
+  "A buzina ficou presa. O motorista está deitado em cima dela.",
+  "Buzina contínua. Cada segundo disso custa uma rua."
+ ],
+ "historia.ev.carro_bate.vazio": [
+  "Não tem ninguém no volante. O cinto está fechado.",
+  "O motorista ainda está com as mãos no lugar certo. Dez para as duas, como ensinam."
+ ],
+ "historia.ev.tiros.ouve": [
+  "Tiros. Quatro, contados. Depois um, sozinho.",
+  "Tiro, longe, {direcao}. Alguém está perdendo.",
+  "Tiroteio curto. Não acaba com o barulho, acaba com o silêncio depois."
+ ],
+ "historia.ev.tiros.acha": [
+  "Foi aqui. Os cartuchos ainda estão no chão, em roda. Ficaram de costas um para o outro até o fim."
+ ],
+ "historia.ev.rojoes.ouve": [
+  "Rojão. Não é festa. É alguém puxando todo mundo para lá, para sair por cá.",
+  "Três rojões no mesmo lugar. Alguém está limpando uma rua do jeito barulhento."
+ ],
+ "historia.ev.rojoes.acha": [
+  "Levaram tudo daqui enquanto os rojões estouravam do outro lado. Bom plano. Não era o meu."
+ ],
+ "historia.ev.arvore.ouve": [
+  "Um estalo comprido e depois a queda. Árvore, das grandes.",
+  "O vento derrubou alguma coisa {direcao}. Madeira. Vidro também."
+ ],
+ "historia.ev.botijao.ouve": [
+  "Explosão. O vidro da janela cantou. Botijão, aposto.",
+  "Um estrondo e um clarão atrás das casas. Alguém tentou esquentar comida."
+ ],
+ "historia.ev.botijao.ve": [
+  "A casa ainda queima por dentro, sem pressa. O fogão foi parar na rua."
+ ],
+ "historia.ev.saque_alheio.acha": [
+  "Já passaram aqui. Gavetas no chão, só o que não presta. Eu tinha contado com este lugar.",
+  "Alguém chegou primeiro. Marcaram a parede com um risco para não voltarem à toa."
+ ],
+ "historia.ev.acampamento.acha": [
+  "A brasa ainda está morna. Latas abertas a faca. Dormiram aqui, dois, talvez três.",
+  "Papelão no chão, lata lambida, um fogo pequeno. Gente cuidadosa. Foi embora há pouco."
+ ],
+ "historia.ev.acampamento.bilhete": [
+  "\"Turno: 22h Cida, 0h Beto, 2h Cida, 4h Cida.\" O nome do Beto está riscado depois da segunda noite.",
+  "\"Hoje: 2 sardinha, 1 bolacha, meio litro. Amanhã: igual, sem a sardinha.\""
+ ],
+ "historia.ev.caixa_dagua.barulho": [
+  "Alguma coisa bateu dentro da caixa d'água, lá em cima. Pesada. Duas vezes.",
+  "Ouvi água mexer em cima do telhado. Não choveu."
+ ],
+ "historia.ev.caixa_dagua.limpou": [
+  "Tirei com um pano na cara. Esvaziei, esfreguei, esvaziei de novo. Não sei se um dia vou beber daí sem pensar."
+ ],
+ "historia.ev.barco.ve": [
+  "Um barco encostou sozinho. Veio de costas.",
+  "O mar devolveu um barco. Tem gente deitada dentro. Não é de dormir."
+ ],
+ "historia.ev.barco.bilhete": [
+  "\"Dia 9. Vimos a costa e a costa estava cheia. Voltamos. Dia 11. Voltamos de novo. Dia 14. Não temos mais para onde voltar.\""
+ ],
+ "historia.ev.gado.ouve": [
+  "Casco no asfalto. Muito casco.",
+  "Os bichos soltaram. Estão correndo de alguma coisa, e bicho não corre à toa."
+ ],
+ "historia.ev.urubus.ve": [
+  "Urubus rodando {direcao}. Baixo. Tem mesa posta ali.",
+  "Os urubus acharam alguém antes de mim."
+ ],
+ "historia.ev.laje.ouve": [
+  "Tem alguém andando em cima. Calcanhar, ponta. Calcanhar, ponta. Descalço.",
+  "Passos na laje. Param quando eu paro de respirar.",
+  "Alguém está andando lá em cima. Não tropeça. Conhece a casa."
+ ],
+ "historia.ev.laje.manha": [
+  "Na laje, uma cadeira virada para a rua e uma guimba. Passou a noite de guarda ou passou a noite olhando.",
+  "Sumiu roupa do varal. A menor de todas."
+ ],
+ "historia.ev.radio_liga.ouve": [
+  "Um rádio ligou {direcao}. Alto. Numa casa que eu sei que está vazia.",
+  "Voz de rádio saindo de uma janela. Alguém deixou ligado e a luz voltou, ou alguém ligou."
+ ],
+ "historia.ev.choro.ouve": [
+  "Tem criança chorando lá embaixo. Na garagem. O choro repete sempre igual.",
+  "Um choro fino, de baixo do prédio. Para. Começa do mesmo ponto."
+ ],
+ "historia.ev.choro.acha": [
+  "Não era criança. Era só o jeito que o ar faz para sair dele. O brinquedo, esse sim, era de criança.",
+  "O brinquedo está de pé, no seco, como se alguém tivesse posto ali para eu ver."
+ ],
+ "historia.ev.gerador.ouve": [
+  "Um gerador pegou {direcao}. Tem gente com luz, e gente com luz tem comida, e gente com comida faz barulho.",
+  "Gerador ligado, com a rua desse jeito. Estão com medo do escuro errado."
+ ],
+ "historia.ev.gerador.para": [
+  "O gerador parou. Ouvi vidro antes e nada depois.",
+  "Silêncio onde estava o gerador. Não foi falta de gasolina."
+ ],
+ "historia.ev.gerador.acha": [
+  "Mesa posta para quatro. A lâmpada ainda está quente. Eles tinham velas novas na gaveta."
+ ],
+ "historia.ev.socorro.pede": [
+  "Alguém na escuta? Estamos em {lugar}, em {bairro}. São duas pessoas. A perna dela está ruim. Temos comida para dividir. Por favor, venham de dia.",
+  "Atenção, qualquer um. {lugar}, perto de {bairro}. Tem um homem ferido aqui e eu não sei fazer curativo. Eu era caixa de banco. Venham.",
+  "Socorro. {lugar}, {bairro}. A porta segura até amanhã, talvez. Eu pago com o que tiver."
+ ],
+ "historia.ev.socorro.armadilha": [
+  "Alguém? Estamos em {lugar}, em {bairro}. Temos muita comida, muito remédio, e só uma moça ferida. Pode vir sozinho. É melhor vir sozinho.",
+  "{lugar}, {bairro}. Precisamos de ajuda. Traga o que tiver de valor para não perder no caminho. A porta está aberta."
+ ],
+ "historia.ev.socorro.repete": [
+  "Aqui é de {lugar} de novo. Ela dormiu. Acho que dormiu. Ainda dá tempo.",
+  "{lugar}. Eles acharam a janela. Se tiver alguém vindo, corra um pouco."
+ ],
+ "historia.ev.socorro.cala": [
+  "(o canal abre. alguém respira. ninguém pede nada)",
+  "Não precisa mais vir. Obrigado a quem ouviu."
+ ],
+ "historia.ev.socorro.nota": "Pedido de socorro no rádio: {lugar}, {bairro}. Dia {dia}.",
+ "historia.ev.socorro.chegou": [
+  "\"Você ouviu. Eu falei para ela que alguém tinha ouvido.\"",
+  "\"Eu já estava ensaiando o que dizer se ninguém viesse.\""
+ ],
+ "historia.ev.socorro.tarde": [
+  "Cheguei. O rádio ainda está ligado na mão dela.",
+  "Tarde. Um dia, pela cor. Eu parei para dormir no caminho."
+ ],
+ "historia.ev.socorro.cilada": [
+  "A porta estava aberta demais. Tem um fio no chão. Eu já pisei.",
+  "Não tem ferido nenhum. Tem muita mochila, e nenhum dono."
+ ],
+ "historia.ev.socorro.bilhete_tarde": [
+  "\"Dia 2: falei no rádio. Dia 3: falei no rádio. Dia 4: ela pediu para eu parar de falar e segurar a mão dela. Tinha razão.\"",
+  "\"Se você ouviu e veio, o arroz está atrás da geladeira. Não foi culpa sua. Era longe.\""
+ ],
+ "historia.ev.socorro.bilhete_cilada": [
+  "\"Regra 1: a moça do rádio nunca aparece. Regra 2: só quem vem sozinho. Regra 3: o barulho faz o serviço.\"",
+  "\"Quinta: um casal, dois relógios. Sábado: um rapaz, nada. Domingo: ninguém. A Nanda disse que não grava mais a voz.\""
+ ],
+ "historia.acao.ler": "Ler",
+ "historia.acao.reler": "Ler de novo",
+ "historia.acao.atender": "Atender",
+ "historia.acao.calar_alarme": "Arrancar o fio do alarme",
+ "historia.acao.porta_quem": "Perguntar quem é",
+ "historia.acao.porta_ouvir": "Encostar o ouvido na porta",
+ "historia.acao.porta_embora": "Mandar embora",
+ "historia.acao.porta_passar": "Passar {item} pela fresta",
+ "historia.acao.bater_panela": "Bater panela na janela",
+ "historia.acao.abrir_mapa": "Abrir o mapa",
+ "historia.acao.rever_mapa": "Olhar o mapa de novo",
+ "historia.acao.estudando_mapa": "Abrindo o mapa",
+ "historia.acao.calando": "Arrancando o fio",
+ "historia.verso": [
+  "No verso, com outra letra: {texto}",
+  "Embaixo, riscado com força: {texto}",
+  "Tem mais, atrás: {texto}"
+ ],
+ "historia.voz.porta": "Voz na porta",
+ "historia.voz.telefone": "Voz no telefone",
+ "historia.obj.navio.titulo": "O navio com a luz acesa",
+ "historia.obj.navio.texto": "Um cargueiro pequeno, a Dona Zulmira, pediu para atracar e ninguém deixou. Dizem que encalhou. Dizem que ainda tem luz.",
+ "historia.obj.navio.etapas": [
+  "Ouvir falar de um navio que não atracou",
+  "Descobrir em que parte da costa ele parou",
+  "Saber o ponto certo",
+  "Achar a Dona Zulmira",
+  "Abrir o contêiner"
+ ],
+ "historia.pista.navio.1": [
+  "\"Navio não fica torto no mar. Aquele está torto. E de noite tem uma luz só, no mesmo lugar, há uma semana.\"",
+  "\"Meu cunhado é do porto. Diz que tinha um cargueiro pedindo entrada toda noite, educado, por favor, e o rádio do porto respondendo não.\"",
+  "\"Você viu a luz no mar? Eu vi. Depois não vi mais o mar, que mudei para o fundo da casa.\""
+ ],
+ "historia.pista.navio.2": [
+  "\"A Dona Zulmira pediu para atracar três vezes. Três vezes nós dissemos não. Ela disse obrigado três vezes. Se alguém for lá um dia, ela foi parar {setor}. Eu não vou.\"",
+  "\"Carga: sílica. Quarenta toneladas de coisa seca, e nós mandamos embora. {setor_m}, foi onde ela bateu.\"",
+  "\"Recusada por suspeita a bordo. Rumo ignorado. (a lápis:) ignorado nada, está {setor}, dá para ver da laje.\""
+ ],
+ "historia.pista.navio.3": [
+  "Alguém riscou um casco de navio na beira da água, neste pedaço do mapa. Do lado: \"ELES DORMEM LÁ DENTRO\".",
+  "Um círculo de caneta na costa, apertado até quase furar o papel. Dentro, \"D. Zulmira\" e um ponto de interrogação."
+ ],
+ "historia.pista.navio.4": [
+  "Aqui é a Dona Zulmira, cargueiro, bandeira daqui mesmo. Encalhamos {ref}. A proa está em terra. Temos seis a bordo e um contêiner que não se abre. Esta mensagem é gravada. Repito.",
+  "Dona Zulmira, mensagem gravada. Posição: {ref}. Quem vier pelo sal, pelo óleo e pela carga, leve. Quem vier pelo contêiner do meio, leia o papel da porta antes."
+ ],
+ "historia.cena.navio.1": "\"Diário de bordo, dia 4. O cozinheiro amanheceu com gota na testa. Fechamos ele no contêiner da sílica, não por maldade, era o único com tranca por fora. De noite ele parou de bater. De manhã abrimos: dormindo. Seco, em pé, dormindo.\"",
+ "historia.cena.navio.2": "\"Dia 7. São três no contêiner. Entram andando, calmos, quando ainda são eles. O Osmar pediu para levar o rádio de pilha. O ar lá dentro racha o lábio da gente em um minuto. Eles não acordam.\"",
+ "historia.cena.navio.3": "\"Dia 11. O porto disse não de novo. Falei que não temos doente solto. Falei a verdade. Encalhar foi escolha minha, na maré alta, de noite, de proa. Barco em terra ninguém manda embora.\"",
+ "historia.cena.navio.4": "\"NÃO ABRA NA CHUVA. NÃO ABRA NO SERENO. Se precisar abrir, abra ao meio-dia, em dia seco, tire o que é de saco azul e feche. Eles têm nome: Osmar, Edite, Nilton, o menino do convés. Não faça barulho. Eles não fizeram nada.\"",
+ "historia.cena.navio.5": "\"Para quem ficou com a carga: um saco por cômodo, trocado quando a pedrinha mudar de cor. A casa fica igual ao contêiner. Eu queria ter sabido disso em terra. Comandante Zulmira Prates.\"",
+ "historia.obj.navio.achou": [
+  "É ela. Dona Zulmira, escrito à mão por cima da ferrugem. A luz era um farolete ligado numa bateria. Ninguém apagou."
+ ],
+ "historia.obj.navio.fim": [
+  "Abri. O ar que saiu era de deserto. Estão em pé, encostados uns nos outros, dormindo. Peguei os sacos azuis e fechei com a mão, devagar, como se fecha quarto de criança."
+ ],
+ "historia.navio.1": "na costa do norte, onde o subúrbio acaba no mar",
+ "historia.navio.2": "na praia comprida do norte, sem pedra e sem quiosque",
+ "historia.navio.3": "na ponta de fora da barra, do lado norte",
+ "historia.navio.4": "por dentro da baía, na margem norte",
+ "historia.navio.5": "no canto da baía, onde a água fica marrom",
+ "historia.navio.6": "no fundo do mangue, no lado de dentro da baía",
+ "historia.navio.7": "na boca do porto, fora do cais",
+ "historia.navio.8": "na Praia do Farol, logo depois do túnel",
+ "historia.navio.9": "no meio da Praia do Farol, na frente dos prédios",
+ "historia.navio.10": "no fim da Praia do Farol, onde o calçadão acaba",
+ "historia.setor.norte": "na costa do norte",
+ "historia.setor.baia": "por dentro da baía",
+ "historia.setor.sul": "para os lados da Praia do Farol",
+ "historia.setor.planalto": "na Esplanada",
+ "historia.setor.linha_norte": "no trecho norte da linha",
+ "historia.setor.linha_centro": "na chegada do centro",
+ "historia.setor.linha_sul": "no trecho sul, depois do porto",
+ "historia.obj.laboratorio.titulo": "Posto Seco",
+ "historia.obj.laboratorio.texto": "A Repartição montou um laboratório de campanha na Esplanada e nunca disse onde. A rádio dos números repete a mesma mensagem todas as noites.",
+ "historia.obj.laboratorio.etapas": [
+  "Ouvir falar do Posto Seco",
+  "Ouvir a mensagem dos números",
+  "Achar a chave da conta",
+  "Fazer a conta",
+  "Entrar no Posto Seco",
+  "Ler o caderno da doutora"
+ ],
+ "historia.pista.laboratorio.1": [
+  "\"Convocação. Técnicos de enfermagem e de refrigeração. Levar roupa para dez dias. Não informar a família do endereço. Assunto: Posto Seco.\" Tem um telefone. O papel está assinado e ninguém assinou por baixo.",
+  "\"Montaram barraca do governo na Esplanada e puseram ventilador ligado dia e noite. Em maio. Com aquele frio. Quem é que põe ventilador em doente?\"",
+  "\"Meu marido foi contratado para consertar ar-condicionado e voltou com a mão tremendo. Só disse que lá dentro era seco que nem osso e que tinha gente em pé dormindo.\""
+ ],
+ "historia.pista.laboratorio.2": [
+  "A rádio dos números deu a mesma mensagem outra vez: {x}, {z}. Anotei. Ninguém repete número à toa."
+ ],
+ "historia.pista.laboratorio.3": [
+  "Um crachá da Repartição, com um papel dobrado dentro: \"Para ler o sinal: tirar {k} de cada algarismo. Se der menos que zero, começar do dez. Os dois números são metros, de dez em dez. Primeiro para leste, depois para sul. Não anotar.\"",
+  "\"Se perguntarem, não existe. Se existir, a senha é {k}: tira {k} de cada número do rádio. Dá dezenas de metros, leste e sul, contando do canto do mapa. Eu decorei e agora não consigo esquecer.\""
+ ],
+ "historia.pista.laboratorio.conta": [
+  "Fiz a conta no chão, com carvão. Tirando {k} de cada algarismo dá {x} e {z}. É {ref}."
+ ],
+ "historia.pista.laboratorio.4": [
+  "Um quadrado a caneta no gramado da Esplanada, sem legenda, com uma seta e a palavra \"ventilador\".",
+  "O mapa tem um ponto vermelho entre os ministérios. Do lado: \"não bater na lona\"."
+ ],
+ "historia.cena.laboratorio.1": "\"Protocolo de contenção seca, versão 6. Umidade abaixo de 22 por cento. O paciente entra em repouso em até quarenta minutos. Não é cura. Repito aos colegas: não é cura.\"",
+ "historia.cena.laboratorio.2": "\"Paciente 4, Almir, 51. Dia 40 em repouso. Hoje ventilamos a barraca com o ar de fora por engano, durante nove minutos. Ele abriu os olhos e disse o nome da filha. Depois os olhos ficaram brancos de novo. Eu ouvi. A Sandra ouviu. Não está no relatório.\"",
+ "historia.cena.laboratorio.3": "\"Pedido de gerador reserva: indeferido. Pedido de combustível: indeferido. Pedido de evacuação: em análise. Pedido de mais lona: deferido.\" Todos com carimbo. O carimbo borrou.",
+ "historia.cena.laboratorio.4": "\"Caderno da Dra. Lívia Couto. Quem pegar isto: a febre precisa de água para mandar no corpo. Nas primeiras horas ela ainda está pedindo, não mandando. Seque a pessoa. Seque o quarto. Não dê esse caderno para quem fala em cura, dê para quem tem parente em casa.\"",
+ "historia.cena.laboratorio.5": "\"Combustível até as 4h. A previsão é de chuva às 5h. A Sandra não quer ir embora. Eu também não. Vamos fechar a lona por dentro e ligar os ventiladores no máximo. Se alguém perguntar, nós ficamos.\"",
+ "historia.obj.laboratorio.achou": [
+  "Lona da Repartição. Sacos de areia. Ventiladores parados, todos virados para dentro. É aqui."
+ ],
+ "historia.obj.laboratorio.fim": [
+  "Li o caderno inteiro no chão, de costas para a porta. Não tem cura. Tem um jeito de ganhar tempo, e tempo era o que faltava para todo mundo."
+ ],
+ "historia.laboratorio.1": "na ponta norte da Esplanada, do lado do poente",
+ "historia.laboratorio.2": "na ponta norte da Esplanada, do lado do lago",
+ "historia.laboratorio.3": "no gramado ao norte dos ministérios",
+ "historia.laboratorio.4": "ao norte dos ministérios, perto do lago",
+ "historia.laboratorio.5": "na cabeceira oeste da Esplanada, no gramado",
+ "historia.laboratorio.6": "no gramado do meio, antes do Eixo",
+ "historia.laboratorio.7": "no gramado do meio, depois do Eixo",
+ "historia.laboratorio.8": "no gramado ao sul dos ministérios",
+ "historia.laboratorio.9": "ao sul dos ministérios, perto do lago",
+ "historia.laboratorio.10": "na ponta sul da Esplanada",
+ "historia.obj.trem.titulo": "O trem das 18h40",
+ "historia.obj.trem.texto": "O último trem saiu com gente demais e não chegou a lugar nenhum. Vários nomes da lista da Neide estavam nele.",
+ "historia.obj.trem.etapas": [
+  "Reparar que os nomes se repetem",
+  "Saber para que lado o trem foi",
+  "Descobrir onde ele parou",
+  "Achar o trem",
+  "Abrir os vagões",
+  "Dar notícia dos passageiros"
+ ],
+ "historia.pista.trem.1": [
+  "\"Todo mundo que eu procuro estava no mesmo trem. O das dezoito e quarenta. A Neide lê os nomes de noite e eu vou marcando. Já são catorze.\"",
+  "\"Segurei a porta do vagão para a tua mãe entrar. Fiquei tão contente de ter conseguido.\"",
+  "\"O das dezoito e quarenta saiu às sete e dez. Atrasou porque todo mundo queria ir. Não apitou quando saiu.\""
+ ],
+ "historia.pista.trem.2": [
+  "\"Mudaram a chave do desvio na mão. Mandaram o trem {setor}, para um trecho sem estação. Ordem por telefone. Eu perguntei de quem e desligaram.\"",
+  "\"Eu trabalho na linha há vinte anos. O das dezoito e quarenta foi {setor}. Ouvi ele parar. Trem parando no meio do nada tem um som que não engana.\""
+ ],
+ "historia.pista.trem.3": [
+  "Alguém seguiu a linha do trem com lápis vermelho e parou num xis. Escreveu do lado: \"daqui não passou\".",
+  "O mapa tem riscos atravessados na linha, um por dia de caminhada. O último risco é um círculo."
+ ],
+ "historia.pista.trem.4": [
+  "Atenção para o pessoal da linha: tem composição parada {ref}. Portas travadas por fora. Eu disse por fora. Aqui é o Tonhão e eu não parei. Eu devia ter parado.",
+  "\"...a gente ainda está parado aqui. {ref_m}, dá para ver pela janela de cima. Falaram que é rápido. As portas estão com corrente. Tem uma senhora cantando para as crianças.\""
+ ],
+ "historia.cena.trem.1": "\"Ordem de serviço 88. Reter a composição até triagem. Não abrir em trecho urbano. Manter passageiros informados.\" Ninguém informou.",
+ "historia.cena.trem.2": "\"Primeira noite. Pedimos pela janela. Um guarda disse que era por nossa causa. Perguntei se por nossa causa a favor ou contra. Ele não respondeu, mas chorou.\"",
+ "historia.cena.trem.3": "\"Terceiro vagão, lista de quem está aqui, para ninguém dizer que não sabia: {nomes}.\"",
+ "historia.cena.trem.4": "\"Choveu pela janela quebrada do segundo vagão. Passamos as crianças para o último e seguramos a porta do meio com os cintos. Os homens ficaram do lado de lá. Seguraram também, do lado deles, enquanto lembravam por quê.\"",
+ "historia.cena.trem.5": "\"As crianças saíram pela janela de cima, de noite, quando os guardas foram embora. Foram sete. A mais velha tem doze e sabe seguir trilho. Se elas chegaram, este trem chegou.\"",
+ "historia.obj.trem.achou": [
+  "O trem das dezoito e quarenta. Está inteiro. As correntes estão pelo lado de fora."
+ ],
+ "historia.obj.trem.fim": [
+  "Abri os vagões e li os nomes em voz alta, um por um, como a Neide faz. Na janela de cima do último, sete pares de marcas de mão pequena. Para fora."
+ ],
+ "historia.trem.1": "no extremo norte da linha, antes da primeira estação",
+ "historia.trem.2": "no trecho norte, entre os quintais do subúrbio",
+ "historia.trem.3": "ao norte do Morro da Alvorada",
+ "historia.trem.4": "no pé do Morro da Alvorada",
+ "historia.trem.5": "na baixada, entre o morro e o centro",
+ "historia.trem.6": "na entrada do centro, atrás dos galpões",
+ "historia.trem.7": "perto do viaduto da rodovia",
+ "historia.trem.8": "no subúrbio do sul, na subida",
+ "historia.trem.9": "no subúrbio do sul, longe das estações",
+ "historia.trem.10": "no fim da linha, ao sul",
+ "historia.obj.agua_do_morro.titulo": "Água no morro",
+ "historia.obj.agua_do_morro.texto": "Quem manda no reservatório de cima manda na sede de todo mundo embaixo. O do Morro da Alvorada parou, e ninguém subiu para ver por quê.",
+ "historia.obj.agua_do_morro.etapas": [
+  "Achar o reservatório no alto do morro",
+  "Tirar o que caiu lá dentro",
+  "Consertar a bomba",
+  "Dar energia para a bomba",
+  "Abrir as três bicas da descida"
+ ],
+ "historia.obj.agua_do_morro.achou": [
+  "O reservatório é este. A tampa está fora do lugar e o cheiro explica o resto."
+ ],
+ "historia.obj.agua_do_morro.passo": [
+  "O reservatório é este. Tem coisa lá dentro que não é água.",
+  "Tirei o que estava lá dentro. Eram dois. Um segurava a chave da bomba.",
+  "A bomba girou na mão. Falta força para ela girar sozinha.",
+  "A bomba pegou. O cano tossiu ferrugem e depois tossiu água.",
+  "A primeira bica cuspiu barro, depois água, depois gente apareceu na janela."
+ ],
+ "historia.obj.agua_do_morro.fim": [
+  "As três bicas correm. Alguém pôs um balde, depois outro alguém pôs outro. Ninguém disse nada, fizeram fila. Fila, sem ninguém mandar."
+ ],
+ "historia.cena.agua.1": "\"Escala da bomba. Seu Dito: seg, qua, sex. Nilce: ter, qui. Domingo é de quem tiver juízo. OBS: não deixar a tampa aberta, criança sobe.\"",
+ "historia.cena.agua.2": "\"Nilce, fui ver o barulho dentro da caixa. Se eu não descer, desligue a bomba antes de vir atrás. Não venha atrás. Dito.\"",
+ "historia.obj.rota_da_serra.titulo": "A serra aberta",
+ "historia.obj.rota_da_serra.texto": "A rodovia está fechada em três pontos. Enquanto estiver, o que o litoral tem de sobra apodrece lá e o que falta aqui continua faltando.",
+ "historia.obj.rota_da_serra.etapas": [
+  "Achar a barreira da subida",
+  "Achar a barreira do alto",
+  "Achar a barreira da descida",
+  "Abrir passagem nas três",
+  "Avisar que está aberta"
+ ],
+ "historia.obj.rota_da_serra.achou": [
+  "Barreira de verdade: barro, tronco e um caminhão por baixo. Com pá e paciência dá. Com barulho também dá, mas aí vem ajuda errada."
+ ],
+ "historia.obj.rota_da_serra.passo": [
+  "Uma faixa livre. Um carro passa, se o motorista prender a respiração."
+ ],
+ "historia.obj.rota_da_serra.fim": [
+  "Passou um caminhão. Buzinou uma vez só. Fiquei no acostamento feito bobo, com a pá na mão."
+ ],
+ "historia.acao.abrir_caminho": "Abrir passagem",
+ "historia.acao.abrindo_caminho": "Abrindo passagem",
+ "historia.obj.radio_no_ar.titulo": "Trinta dias no ar",
+ "historia.obj.radio_no_ar.texto": "As vozes estão morrendo uma por uma. Com um comunicador, pilha e uma antena no alto, dá para ser uma.",
+ "historia.obj.radio_no_ar.etapas": [
+  "Falar no rádio pela primeira vez",
+  "Receber uma resposta",
+  "Sete dias no ar",
+  "Trinta dias no ar"
+ ],
+ "historia.obj.radio_no_ar.primeira": [
+  "Apertei o botão e não saiu voz. Na segunda vez saiu: \"Aqui é {apelido}. Ainda.\" Foi só isso. Amanhã eu falo mais."
+ ],
+ "historia.obj.radio_no_ar.fim": [
+  "Trinta dias. Tem gente que acerta o relógio por mim. Eu, que nunca cheguei no horário."
+ ],
+ "historia.obj.radio_no_ar.parou": [
+  "Dois dias calado. Quando voltei, alguém tinha deixado gravado: \"Você morreu? Se morreu, avise.\""
+ ],
+ "historia.acao.transmitir_nomes": "Ler nomes no rádio",
+ "historia.acao.transmitir_aviso": "Avisar do tempo e das ruas",
+ "historia.acao.transmitir_companhia": "Falar para não ficar em silêncio",
+ "historia.acao.transmitindo": "No ar",
+ "historia.acao.noticia": "Dar notícia de {nome}",
+ "historia.radio.minha.nomes": [
+  "Li os nomes que eu sei. Demorei nos que conheci.",
+  "Repeti a lista da Neide, os mesmos onze. Alguém tem que repetir.",
+  "Li o nome de cada placa da rua. Foi o que eu tinha."
+ ],
+ "historia.radio.minha.aviso": [
+  "Falei do tempo, da rua de baixo e da porta que não segura mais. Falei devagar para dar tempo de anotar.",
+  "Avisei onde tem água, onde tinha, e onde é melhor nem perguntar.",
+  "Disse quantos vi hoje e para que lado iam. Boletim de quem anda."
+ ],
+ "historia.radio.minha.companhia": [
+  "Contei como a minha avó fazia café. Falei uns dez minutos. Ninguém interrompeu, o que já é estranho.",
+  "Fiquei no ar sem assunto. Descrevi a cozinha. Descrevi a janela.",
+  "Cantei baixo. Errei a letra. Não teve quem corrigisse."
+ ],
+ "historia.radio.minha.resposta": [
+  "(dois cliques. alguém do outro lado apertou o botão só para eu saber)",
+  "Te ouvi, {apelido}. Não pare.",
+  "Aqui é uma escola. Somos quatro. A gente almoça ouvindo você.",
+  "{apelido}, a rua que você falou, não vá mais. Eu fui.",
+  "Minha mãe dormiu a noite toda. Foi a primeira. O rádio ficou ligado.",
+  "Você errou a conta, hoje é dia {dia}. Mas continue contando.",
+  "Aqui é da ponte. Não fale o seu nome inteiro. Tem gente ruim com rádio também.",
+  "Eu ia parar de procurar o meu irmão hoje. Vou procurar amanhã também.",
+  "Fale de novo daquele café.",
+  "Estou andando para o lado da sua voz. Não prometo chegar.",
+  "Desliguei o meu gerador para economizar e liguei para te ouvir. Não faz sentido nenhum. Boa noite.",
+  "A Neide mandou dizer que você lê rápido demais."
+ ],
+ "historia.obj.levar_para_casa.titulo": "Levar Ismael para casa",
+ "historia.obj.levar_para_casa.texto": "Ismael morreu na estrada com o endereço da mãe no bolso. Falta {dist} até a porta dela.",
+ "historia.obj.levar_para_casa.etapas": [
+  "Achar a carta",
+  "Chegar à casa de dona Iraci",
+  "Entregar"
+ ],
+ "historia.obj.levar_para_casa.carta": "\"Se alguém me achar: meu nome é Ismael Bragança. Minha mãe é dona Iraci, mora em {bairro}, portão verde, {ref}. Ela deixa a luz da varanda acesa. Diga que eu vinha. Diga que faltava pouco. Pode ficar com o tênis, é novo.\"",
+ "historia.obj.levar_para_casa.ref": [
+  "perto do ponto de ônibus",
+  "a casa da planta na lata",
+  "depois da igreja"
+ ],
+ "historia.obj.levar_para_casa.pega": [
+  "Fiquei com a carta. Fiquei com o tênis também, ele deixou. Pesa mais do que o tênis."
+ ],
+ "historia.obj.levar_para_casa.chegou": [
+  "Portão verde. A lâmpada da varanda está queimada, mas está ligada: dá para ver pela chave."
+ ],
+ "historia.obj.levar_para_casa.mae_viva": [
+  "\"É o Ismael?\" Demorei para responder. Ela entendeu pela demora. Abriu a portinhola, pegou a carta e perguntou se eu já tinha jantado.",
+  "\"Ele vinha?\" Vinha, dona Iraci. \"Faltava muito?\" Faltava pouco. \"Então está bom. Então está bom.\""
+ ],
+ "historia.obj.levar_para_casa.mae_ausente": [
+  "A mesa está posta para dois. Tem um bilhete no prato: \"Filho, fui te buscar na estrada. Se a gente se desencontrar, a comida está no forno.\"",
+  "Dona Iraci está na cadeira da varanda, virada para o portão. Pus a carta na mão dela. A mão ainda fechou, ou eu achei que fechou."
+ ],
+ "historia.obj.levar_para_casa.mae_virou": [
+  "Ela veio até a porta quando eu disse o nome dele. Não veio como mãe. Passei a carta por baixo assim mesmo. Os pés pararam em cima do papel e ficaram ali, quietos, até eu ir embora."
+ ],
+ "historia.acao.entregar_carta": "Passar a carta por baixo da porta",
+ "historia.acao.entregando": "Batendo na porta",
+ "historia.obj.lista.titulo": "A lista da Neide",
+ "historia.obj.lista.texto": "Todo corpo com documento é um nome que alguém procura. Dar notícia pelo rádio não traz ninguém de volta. Deixa a família dormir.",
+ "historia.obj.lista.etapas": [
+  "Reconhecer alguém da lista",
+  "Dar a primeira notícia",
+  "Dar notícia de cinco",
+  "Dar notícia de doze"
+ ],
+ "historia.obj.lista.achou": [
+  "Tem documento no bolso. {nome}, {idade} anos. Eu já ouvi esse nome. A Neide leu esse nome.",
+  "O crachá diz {nome}. Está na lista. Agora eu sei uma coisa que alguém precisa saber."
+ ],
+ "historia.obj.lista.avisou": [
+  "Disse o nome, o lugar e a data. Do outro lado, só o botão apertado por uns segundos, e um \"obrigada\" muito baixo.",
+  "Dei a notícia de {nome}. Ficou um chiado. Depois a voz perguntou se eu tinha fechado os olhos dela. Eu disse que sim.",
+  "Falei. Não chorei no ar, chorei depois."
+ ],
+ "historia.obj.lista.fim": [
+  "Doze nomes riscados. A lista ainda é comprida. Mas hoje ela leu mais devagar, e eu acho que foi por isso."
+ ],
+ "historia.acao.boatos": "Perguntar o que ouviu por aí",
+ "historia.acao.agua_limpar": "Tirar os corpos do reservatório",
+ "historia.acao.agua_bomba": "Consertar a bomba",
+ "historia.acao.agua_energia": "Ligar a bomba na bateria",
+ "historia.acao.agua_bica": "Abrir a bica",
+ "historia.boato.nada": [
+  "\"Não ouvi nada. E o que eu ouvi, não repito.\"",
+  "\"Boato? O último boato que eu segui tinha dente.\"",
+  "\"Só sei desta rua. E desta rua eu já sei demais.\"",
+  "\"Pergunte ao rádio. O rádio ainda mente menos que gente.\"",
+  "\"Ouvi, mas foi de quem mente. Vou lhe poupar.\"",
+  "\"Notícia aqui chega molhada e a gente não abre.\"",
+  "\"Sumiu mais um. Isso não é notícia, é terça-feira.\"",
+  "\"Me contaram uma coisa e pediram segredo. Hoje em dia eu guardo.\"",
+  "\"Eu parei de perguntar das pessoas. As respostas vinham iguais.\"",
+  "\"Nada. E olhe que eu passo a noite acordado escutando.\""
+ ],
+ "historia.motivo.nota_vazia": "Não há nada escrito.",
+ "historia.motivo.caderno_cheio": "O caderno está cheio. Apague alguma coisa.",
+ "historia.motivo.nota_sumiu": "Essa nota não existe mais.",
+ "historia.motivo.lugar_desconhecido": "Não conheço esse lugar.",
+ "historia.motivo.rota_curta": "Falta caminho para guardar uma rota.",
+ "historia.motivo.rotas_demais": "Já são rotas demais no caderno.",
+ "historia.motivo.rota_sumiu": "Essa rota não existe mais.",
+ "historia.motivo.nao_e_mapa": "Isso não é um mapa.",
+ "historia.motivo.escuro_ler": "Está escuro demais para ler.",
+ "historia.motivo.agora_nao": "Agora não dá.",
+ "historia.motivo.nada_escrito": "Não há nada escrito aqui.",
+ "historia.motivo.parou_de_tocar": "Já parou de tocar.",
+ "historia.motivo.sem_visita": "Não tem ninguém do outro lado.",
+ "historia.motivo.sem_item": "Não tenho isso comigo.",
+ "historia.motivo.falta_pa": "Preciso de pá, enxada, marreta ou machado.",
+ "historia.motivo.sem_radio": "Isso não é um rádio.",
+ "historia.motivo.sem_pilha": "As pilhas acabaram.",
+ "historia.motivo.sem_energia": "Não tem luz aqui e o rádio está sem pilha.",
+ "historia.motivo.sem_comunicador": "Só um radiocomunicador transmite.",
+ "historia.motivo.ja_falei_hoje": "Já falei hoje. A pilha tem que durar.",
+ "historia.motivo.vigilia_muda": "Ninguém mais lê a lista. Não há a quem avisar.",
+ "historia.motivo.nome_desconhecido": "Não tenho notícia dessa pessoa.",
+ "historia.motivo.falta_peca": "Falta: {falta}.",
+ "historia.motivo.falta_bateria": "Preciso de uma bateria de carro ou de energia aqui.",
+ "historia.motivo.falta_antes": "Falta outra coisa antes.",
+ "historia.motivo.pilha_cheia": "As pilhas ainda estão boas.",
+ "historia.motivo.sem_pilha_nova": "Não tenho pilha.",
+ "historia.dica.primeiros_passos": "Minha casa, ou a de alguém. Primeiro ver o que tem aqui dentro. Depois, a porta.",
+ "historia.dica.agachar": "Andar agachado faz menos barulho. Perto deles, é a diferença.",
+ "historia.dica.correr": "Correr chama atenção e tira o fôlego. Guardar para quando não tiver outro jeito.",
+ "historia.dica.umidade": "Hoje o ar está úmido. Eles ficam mais acordados assim.",
+ "historia.dica.seco": "Ar seco, eles mal se mexem. É a hora de sair.",
+ "historia.dica.chuva": "Está chovendo. A rua inteira vai levantar. Melhor esperar aqui dentro.",
+ "historia.dica.dormente": "Está parado, mas não está morto. Se eu passar longe e quieto, ele continua assim.",
+ "historia.dica.golpe": "Bater cansa. Empurrar dá tempo, e tempo às vezes basta para fechar uma porta.",
+ "historia.dica.agarrado": "Me segurou. Preciso me soltar antes de pensar em bater.",
+ "historia.dica.ferida": "Limpar, estancar, cobrir. Nessa ordem. Pano limpo, se eu tiver.",
+ "historia.dica.trancar": "Trancar a porta. Depois arrastar alguma coisa para a frente dela.",
+ "historia.dica.cortina": "Cortina fechada. De noite, uma vela na janela se vê da rua toda.",
+ "historia.dica.torneira": "Ainda sai água. Não vai sair para sempre. Encher tudo o que tiver tampa.",
+ "historia.dica.geladeira": "Sem luz, a geladeira é só um armário. Comer primeiro o que estraga.",
+ "historia.dica.agua_suja": "Água de fora tem que ferver. E tem coisa que nem fervendo sai.",
+ "historia.dica.sono": "Estou com sono e isso atrapalha a mão. Preciso de um canto fechado para deitar.",
+ "historia.dica.peso": "Carregando demais. Cada quilo eu pago na escada.",
+ "historia.dica.barulho": "Alguém ouviu isso. Se eu ouvi, eles ouviram.",
+ "historia.dica.radio": "Um rádio. De manhã cedo costumavam dar a previsão. De noite, liam nomes.",
+ "historia.dica.mapa": "Um mapa rabiscado vale mais que um limpo. Alguém andou por mim.",
+ "historia.dica.notas": "Anotar. A cabeça falha quando a barriga falha.",
+ "historia.dica.laje": "Pela laje dá para ver a rua sem estar nela.",
+ "historia.dica.beco": "Beco segura muitos deles de uma vez. Me segura também.",
+ "historia.dica.mofo": "Esse mofo não é mofo comum. Pano no rosto, janela aberta, e pouco tempo.",
+ "historia.dica.fogo": "Fogo dentro de casa pede janela aberta. A fumaça não avisa.",
+ "historia.dica.cadaver": "Corpo perto de casa traz cheiro, bicho e coisa pior. Enterrar ou levar para longe.",
+ "historia.dica.subsolo": "Lá embaixo é úmido o ano inteiro. Eles gostam. Entrar só se precisar muito.",
+ "historia.dica.gente": "Gente viva. Falar primeiro, com as mãos à vista.",
+ "historia.dica.velocidade": "Se está tudo calmo, dá para deixar o tempo correr. Qualquer coisa eu percebo.",
+ "historia.dica.madrugada": "Entre as quatro e as nove o sereno está no chão. Sair depois disso, se der.",
+ "historia.chegada.cerrado": [
+  "Cerrado. Tudo baixo, tudo torto. Quem anda aqui se vê de longe, e é visto.",
+  "Capim até onde a vista vai. O vento passa a mão nele e parece que tem alguém."
+ ],
+ "historia.chegada.superquadras": [
+  "As superquadras. Todos os prédios iguais. Só muda qual janela está quebrada.",
+  "Prédio em cima de coluna, jardim embaixo. Bonito de morar. Ruim de esconder.",
+  "Farmácia em toda entrequadra, consultório em todo bloco. Se sobrou remédio no Planalto, foi aqui. Ferramenta, não."
+ ],
+ "historia.chegada.esplanada": [
+  "A Esplanada. Tanto espaço e nenhum lugar para encostar as costas.",
+  "Os ministérios em fila, como pedras de dominó que esqueceram de cair.",
+  "Rádio, fio, pilha, gerador: tudo o que uma repartição tem. Comida, só a da gaveta de alguém."
+ ],
+ "historia.chegada.cidade_satelite": [
+  "Rua estreita, portão baixo, casa em cima de casa. Aqui todo mundo conhecia todo mundo.",
+  "Ainda tem cadeira na calçada. Esperando alguém voltar para terminar a conversa.",
+  "Oficina, borracharia, serralheria. Quem precisava de ferramenta vinha para cá. Quem precisava de médico ia embora."
+ ],
+ "historia.chegada.sol_da_chapada": [
+  "Sol da Chapada. Terra vermelha e tijolo sem reboco. Levantaram isto com a mão, no fim de semana.",
+  "O nome é bonito. As casas também eram, cada uma do jeito de quem fez.",
+  "Uma obra parada em cada lote. Material de construção e semente não faltam. Remédio, só longe daqui."
+ ],
+ "historia.chegada.serra_mata": [
+  "A serra. Verde demais, molhado demais. Aqui eles não dormem.",
+  "Neblina no meio das árvores. Dá para ouvir água o tempo todo, e isso não é bom."
+ ],
+ "historia.chegada.suburbio": [
+  "O subúrbio da linha do trem. Quintal, muro, cachorro. Os muros ficaram.",
+  "Casa com varanda, uma atrás da outra. Em cada varanda, uma planta que ninguém regou e que não morreu."
+ ],
+ "historia.chegada.centro_porto": [
+  "O centro. O cheiro do porto chega antes: óleo, peixe e coisa pior.",
+  "Sobrado velho em cima, contêiner embaixo. Tudo aqui enferruja, até a sombra."
+ ],
+ "historia.chegada.orla": [
+  "O mar. Tinha esquecido que ele continua fazendo isso sozinho.",
+  "Praia do Farol. Guarda-sol aberto há semanas. Ninguém voltou para fechar."
+ ],
+ "historia.chegada.morro_da_alvorada": [
+  "O Morro da Alvorada. Escada, laje, beco. Tem roupa no varal, e está seca. Alguém pendurou hoje.",
+  "Subindo o morro. De cima dá para ver tudo o que acabou lá embaixo."
+ ],
+ "historia.chegada.rural": [
+  "Sítio. Cerca, curral, silêncio de bicho. O silêncio é que não combina.",
+  "Cheiro de esterco e de lenha. Por um segundo parece que não aconteceu nada."
+ ],
+ "historia.mapa.abriu": [
+  "Mapa de {bairro}. Agora eu sei o nome do que está em volta.",
+  "Abri o mapa de {bairro} no chão. As dobras comeram umas ruas, o resto dá para ler."
+ ],
+ "historia.mapa.repetido": [
+  "Já conheço tudo o que está nesse mapa."
+ ],
+ "historia.mapa.seguro": [
+  "Dormi aqui e acordei. Vou marcar este lugar no mapa.",
+  "Uma noite inteira sem ninguém na porta. Este lugar serve."
+ ],
+ "historia.mapa.arredores": "arredores de {bairro}",
+ "historia.mapa.rota": "Caminho {n}",
+ "historia.bairro.poco_alto": "Poço Alto",
+ "historia.bairro.vila_candanga": "Vila Candanga",
+ "historia.bairro.asa_do_cerrado": "Asa do Cerrado",
+ "historia.bairro.asa_do_cerrado_sul": "Asa do Cerrado Sul",
+ "historia.bairro.esplanada": "Esplanada",
+ "historia.bairro.sol_da_chapada": "Sol da Chapada",
+ "historia.bairro.sitios_do_norte": "Sítios do Norte",
+ "historia.bairro.sitios_do_acude": "Sítios do Açude",
+ "historia.bairro.morro_da_alvorada": "Morro da Alvorada",
+ "historia.bairro.centro_porto": "Centro",
+ "historia.bairro.praia_do_farol": "Praia do Farol",
+ "historia.bairro.suburbio_do_trem": "Subúrbio do Trem",
+ "historia.direcao.0": "ao norte",
+ "historia.direcao.1": "a nordeste",
+ "historia.direcao.2": "a leste",
+ "historia.direcao.3": "a sudeste",
+ "historia.direcao.4": "ao sul",
+ "historia.direcao.5": "a sudoeste",
+ "historia.direcao.6": "a oeste",
+ "historia.direcao.7": "a noroeste",
+ "historia.predio.outro": "Construção",
+ "historia.predio.casa": "Casa",
+ "historia.predio.casa_simples": "Casa pequena",
+ "historia.predio.casa_media": "Casa",
+ "historia.predio.sobrado": "Sobrado",
+ "historia.predio.barraco": "Barraco",
+ "historia.predio.casa_morro": "Casa no morro",
+ "historia.predio.mansao": "Mansão",
+ "historia.predio.bloco_superquadra": "Bloco de apartamentos",
+ "historia.predio.predio_orla": "Prédio da orla",
+ "historia.predio.predio_comercial": "Prédio comercial",
+ "historia.predio.mercadinho": "Mercadinho",
+ "historia.predio.padaria": "Padaria",
+ "historia.predio.bar": "Bar",
+ "historia.predio.restaurante": "Restaurante",
+ "historia.predio.farmacia": "Farmácia",
+ "historia.predio.loja": "Loja",
+ "historia.predio.salao_beleza": "Salão de beleza",
+ "historia.predio.lan_house": "Lan house",
+ "historia.predio.oficina": "Oficina",
+ "historia.predio.oficina_moto": "Oficina de moto",
+ "historia.predio.borracharia": "Borracharia",
+ "historia.predio.posto_gasolina": "Posto de gasolina",
+ "historia.predio.escola": "Escola",
+ "historia.predio.creche": "Creche",
+ "historia.predio.igreja": "Igreja",
+ "historia.predio.igrejinha": "Igrejinha",
+ "historia.predio.posto_saude": "Posto de saúde",
+ "historia.predio.hospital": "Hospital",
+ "historia.predio.delegacia": "Delegacia",
+ "historia.predio.associacao": "Associação de moradores",
+ "historia.predio.biblioteca": "Biblioteca",
+ "historia.predio.ministerio": "Ministério",
+ "historia.predio.palacio": "Palácio",
+ "historia.predio.galpao": "Galpão",
+ "historia.predio.frigorifico": "Frigorífico",
+ "historia.predio.estaleiro": "Estaleiro",
+ "historia.predio.estacao_trem": "Estação de trem",
+ "historia.predio.hotel": "Hotel",
+ "historia.predio.motel": "Motel",
+ "historia.predio.pedagio": "Pedágio",
+ "historia.predio.casa_sitio": "Casa de sítio",
+ "historia.predio.curral": "Curral",
+ "historia.predio.bunker": "Abrigo de concreto",
+ "historia.predio.casa_farinha": "Casa de farinha",
+ "historia.predio.armazem": "Armazém",
+ "historia.predio.quiosque_praia": "Quiosque",
+ "historia.predio.palafita": "Palafita",
+ "historia.predio.clube": "Clube",
+ "historia.predio.comercio_quadra": "Comércio da quadra",
+ "historia.predio.banca": "Banca",
+ "historia.predio.feira_coberta": "Feira coberta",
+ "historia.predio.distribuidora": "Distribuidora",
+ "historia.predio.deposito_construcao": "Depósito de construção",
+ "historia.predio.necroterio": "Necrotério",
+ "historia.predio.escola_samba": "Quadra da escola de samba",
+ "historia.predio.sobrado_colonial": "Sobrado antigo",
+ "historia.predio.torre_teleferico": "Torre do teleférico",
+ "historia.predio.esconderijo": "Esconderijo",
+ "historia.predio.garagem": "Garagem",
+ "historia.acao.ligar_radio": "Ligar o rádio",
+ "historia.acao.desligar_radio": "Desligar o rádio",
+ "historia.acao.mudar_estacao": "Procurar outra estação",
+ "historia.acao.por_pilha": "Trocar as pilhas",
+ "historia.radio.chiado_so": [
+  "Só chiado.",
+  "Girei o botão inteiro. Chiado, chiado, um pedaço de voz, chiado.",
+  "Nada nesta faixa. Já teve."
+ ],
+ "historia.radio.acabou_pilha": [
+  "A voz foi ficando grossa, lenta, e parou. Pilha.",
+  "O rádio morreu no meio da frase."
+ ],
+ "historia.radio.morreu_estacao": [
+  "Procurei a {estacao} no lugar de sempre. O lugar está lá. Ela não.",
+  "A {estacao} não entrou hoje. Fiquei esperando, feito quem espera ônibus que já saiu de linha."
+ ],
+ "historia.radio.achou": [
+  "{estacao}. Peguei bem no meio de uma frase.",
+  "Achei a {estacao}. Baixei o volume."
+ ],
+ "historia.epilogo.titulo.vivo": "O que ficou feito",
+ "historia.epilogo.titulo.morto": "O que ficou de {nome}",
+ "historia.epilogo.tempo.horas": [
+  "{nome} durou menos de um dia. Muita gente boa durou menos.",
+  "Foram só algumas horas. {nome} ainda estava aprendendo o barulho da casa."
+ ],
+ "historia.epilogo.tempo.dias": [
+  "{nome} durou {dias} dias. Contou todos.",
+  "Foram {dias} dias. Quem cuidou de {nome} neles foi {nome}."
+ ],
+ "historia.epilogo.tempo.meses": [
+  "{nome} durou {dias} dias. Viu a seca acabar e a chuva fazer o que a chuva faz agora.",
+  "{dias} dias. Nesse tempo o mato cobriu a calçada, e {nome} abriu caminho nele todos os dias."
+ ],
+ "historia.epilogo.lugar": [
+  "Conheceu {n} lugares pelo nome e marcou {s} como seguros.",
+  "No caderno há {n} lugares. Ao lado de {s} deles, a palavra \"serve\"."
+ ],
+ "historia.epilogo.navio": [
+  "Abriu o contêiner da Dona Zulmira e fechou de novo. Nas casas onde deixou um saco azul, o ar continua seco, e quem dorme ali acorda."
+ ],
+ "historia.epilogo.laboratorio": [
+  "Leu o caderno do Posto Seco até o fim. Não achou cura. Achou quarenta minutos, e passou adiante."
+ ],
+ "historia.epilogo.trem": [
+  "Abriu o trem das dezoito e quarenta e leu os nomes em voz alta. Sete crianças saíram por uma janela daquele trem. Uma delas ouviu a história no rádio e reconheceu a mãe."
+ ],
+ "historia.epilogo.agua_do_morro": [
+  "No Morro da Alvorada as três bicas ainda correm. Tem uma escala na parede da bomba. Alguém escreveu \"{apelido}\" na linha de domingo."
+ ],
+ "historia.epilogo.rota_da_serra": [
+  "A serra ficou aberta. Passa um caminhão por semana. No ponto da barreira do alto há uma pá fincada no barranco, e ninguém leva."
+ ],
+ "historia.epilogo.radio_no_ar": [
+  "A voz ficou trinta dias no ar. Depois disso outras apareceram na mesma faixa, no mesmo horário, começando do mesmo jeito: \"Aqui é fulano. Ainda.\""
+ ],
+ "historia.epilogo.levar_para_casa": [
+  "Ismael chegou em casa. Chegou por escrito, mas chegou."
+ ],
+ "historia.epilogo.lista": [
+  "Doze famílias pararam de deixar a luz acesa."
+ ],
+ "historia.epilogo.porta_abriu": [
+  "Uma noite abriu a porta para alguém que não conhecia. Isso ninguém tira."
+ ],
+ "historia.epilogo.porta_negou": [
+  "Uma noite não abriu a porta. Pensou nisso quase todos os dias, sempre na hora de trancar."
+ ],
+ "historia.epilogo.recado": [
+  "Deixou água na soleira para três pessoas que nunca viu. A menor das três ainda risca o tamanho dela no batente."
+ ],
+ "historia.epilogo.enterros": [
+  "Enterrou {n}. Pôs nome em quem deu."
+ ],
+ "historia.epilogo.matou": [
+  "Derrubou {n} que já tinham sido gente. No começo contava. Depois contava para não esquecer."
+ ],
+ "historia.epilogo.nada": [
+  "Não religou nada, não abriu nada, não salvou ninguém. Acordou, comeu, trancou a porta. Num mundo desses, isso também é uma coisa que alguém fez."
+ ],
+ "historia.epilogo.fim.vivo": [
+  "E amanhã continua. A porta, a água, o céu.",
+  "Ainda não acabou. Está anoitecendo e falta fechar a janela da cozinha."
+ ],
+ "historia.epilogo.fim.morto": [
+  "A chave da casa ficou no lugar de sempre. Quem precisar, entre.",
+  "A última página do caderno está em branco. Dá para continuar dali.",
+  "O rádio ficou ligado. Alguém, em algum lugar, estava falando."
+ ],
+ "historia.acao.lendo_telefone": "Ouvindo",
+ "historia.acao.ver_rastro": "Ver de quando é",
+ "historia.motivo.ja_bati": "Já bati. Mais que isso eles escutam também.",
+ "historia.ev.ferido.embora_fala": [
+  "\"Está bem. Está bem. Eu entendo.\"",
+  "\"Tranque bem, então.\"",
+  "\"Queria só escutar alguém. Já escutei.\""
+ ],
+ "historia.rastro.agora": [
+  "Isto é de agora. O chão ainda está quente do lado de dentro.",
+  "Fresco. Quem deixou isto ainda me ouve se eu gritar."
+ ],
+ "historia.rastro.hoje": [
+  "De hoje. A borda ainda não secou.",
+  "Umas horas. A mosca chegou, a formiga ainda não."
+ ],
+ "historia.rastro.ontem": [
+  "De ontem. O sereno já passou por cima uma vez.",
+  "Um dia, um dia e pouco. Quem foi, já dormiu longe daqui."
+ ],
+ "historia.rastro.dias": [
+  "Faz uns {n} dias. A poeira já está cobrindo.",
+  "Pelo pó, {n} dias. Já não serve para seguir, só para contar."
+ ],
+ "historia.rastro.velho": [
+  "Velho. Isto já faz parte do chão.",
+  "Faz tempo. Quem deixou isto já é outra pessoa, ou já não é."
+ ],
+ "historia.motivo_mente.porta": "alguém bateu na porta",
+ "historia.motivo_mente.porta_aberta": "a porta estava aberta",
+ "historia.motivo_mente.laje": "passos na laje",
+ "historia.motivo_mente.cilada": "a cilada do rádio",
+ "historia.motivo_mente.covas": "as covas em fila",
+ "historia.motivo_mente.choro": "o choro na garagem",
+ "historia.motivo_mente.holofote": "o holofote",
+ "historia.motivo_mente.ficou": "o helicóptero foi sem mim",
+ "historia.motivo_mente.promessa": "uma promessa que não cumpri",
+ "historia.motivo_mente.recusa": "risquei meu nome da lista",
+ "historia.ajuda.tres": "os três do bilhete na porta",
+ "historia.ev.expurgo.ouve": [
+  "Alto-falante {direcao}: \"Permaneçam em casa.\" Depois os tiros. Primeiro na rua, depois dentro das casas.",
+  "Tropa {direcao}. Não estão procurando quem está vivo."
+ ],
+ "historia.ev.expurgo.perto": [
+  "Farda, máscara, luva até o cotovelo. Um deles conta em voz alta. Não é munição que ele conta.",
+  "Atiram em quem está de pé. De longe, eu também estou de pé."
+ ],
+ "historia.ev.expurgo.fim": [
+  "Parou. Motor, porta, motor indo. Ficou um cheiro de cabelo queimado.",
+  "Foram embora. Fizeram a rua ficar vazia de um jeito que não dá para desfazer."
+ ],
+ "historia.ev.expurgo.acha": [
+  "Empilharam. Ainda fumega. Tem chinelo, tem aliança, tem sacola de mercado na mão de um deles.",
+  "Vinte, talvez mais. Nem todos têm o olho branco."
+ ],
+ "historia.ev.expurgo.cartaz": [
+  "\"ÁREA HIGIENIZADA. Repartição de Contenção. Retorno autorizado em 40 dias. Reclamações: guichê 4.\" O guichê 4 não diz de onde.",
+  "\"POR SUA SEGURANÇA esta quadra foi atendida. Total de atendimentos: 31.\" O 31 está escrito à mão.",
+  "\"Equipe 7 passou aqui. Não abra as portas marcadas.\" E embaixo, com carvão: \"Equipe 7, a minha mãe só estava com sono.\""
+ ],
+ "historia.ev.helicoptero.holofote": [
+  "A luz me achou. Agora sou a única coisa acesa nesta rua inteira.",
+  "Branco. Tudo branco. E de todos os lados, os pés deles virando para mim."
+ ],
+ "historia.ev.helicoptero.caixa_nota": "Um helicóptero soltou um volume com lona mais ou menos aqui.",
+ "historia.ev.helicoptero.caixa_acha": [
+  "A caixa caiu de quina e aguentou. O carimbo é da Repartição. O endereço não é daqui.",
+  "Lona, corda, madeira boa. Não era para nós. Era para o peso sair."
+ ],
+ "historia.ev.helicoptero.pousa": [
+  "Está baixando {direcao}. Está pousando. Aqui.",
+  "Desceu {direcao}. Alguém vai embora hoje."
+ ],
+ "historia.ev.helicoptero.nao_leva": [
+  "Tem uma lista. O homem da porta lê a lista, olha para cada rosto e diz não com a cabeça. Para o meu, nem olhou na lista.",
+  "Eu já estava correndo. A porta fechou sem pressa, como a de elevador."
+ ],
+ "historia.ev.helicoptero.ficaram": [
+  "Malas prontas, nomes escritos nelas. As malas não couberam. Algumas pessoas também não.",
+  "Foi aqui que pousou. Dá para ver no chão até onde cada um conseguiu chegar."
+ ],
+ "historia.ev.helicoptero.lista": [
+  "\"EMBARQUE: Dr. Sampaio (1). Família Sampaio (4). Bagagem Sampaio (2 lugares). Técnica Sandra: aguardar próximo.\" Não tem próximo na folha.",
+  "\"Prioridade A: 6. Prioridade B: 3. Prioridade C: orientar a retornar para casa.\" Alguém contou quantos C havia: 58."
+ ],
+ "historia.ev.helicoptero.cai_nota": "O helicóptero caiu por aqui.",
+ "historia.ev.helicoptero.queda_acha": [
+  "Metade dele está de pé, metade está em volta. O piloto continua sentado.",
+  "Cheira a querosene e a churrasco. Não vou dizer em voz alta por que o segundo."
+ ],
+ "historia.ev.socorro.cronica_tarde": [
+  "Chegou tarde a {lugar}. O rádio ainda chamava."
+ ],
+ "historia.ev.ferido_rua.ouve": [
+  "Tem alguém tossindo {direcao}. Tosse seca, de gente. E um arrastado.",
+  "Alguém geme {direcao}. Geme com palavra no meio. Então ainda é alguém."
+ ],
+ "historia.ev.ferido_rua.morre": [
+  "{nome}. Disse o nome duas vezes, para eu não errar. Depois não disse mais nada.",
+  "Segurei a mão. {nome}, foi o que deu para entender. A mão ficou mais pesada que o resto."
+ ],
+ "historia.ev.ferido_rua.cronica": [
+  "Ficou com {nome} até o fim, no meio da rua."
+ ],
+ "historia.ev.rastro.ve": [
+  "Sangue no chão. Em linha, com paradas. Quem andou aqui descansava a cada dez passos.",
+  "Marca de arrasto. Dois calcanhares. Alguém puxou alguém, ou se puxou sozinho."
+ ],
+ "historia.ev.rastro.acha": [
+  "O rastro acaba aqui. Fechou a porta por dentro, sentou, e escreveu.",
+  "Achei. Chegou até o último cômodo, como bicho faz."
+ ],
+ "historia.ev.rastro.bilhete": [
+  "\"Foi na perna e não foi mordida, foi portão. Mas ninguém vai acreditar, e eu também não acreditaria.\"",
+  "\"Vim andando desde a avenida. Se alguém seguiu o sangue até aqui: não fui eu que saqueei a farmácia, fui eu que fechei a porta dela.\"",
+  "\"O sangue para quando eu paro. Então vou parar aqui um pouco.\""
+ ],
+ "historia.ev.seguiram.acha": [
+  "Lata minha. Garrafa minha. Enfileiradas na soleira, da rua até a porta. Alguém seguiu o meu lixo e quis que eu soubesse.",
+  "Vieram pelas latas. Eu fiz uma trilha até a minha própria despensa."
+ ],
+ "historia.ev.seguiram.bilhete": [
+  "\"Quem come sardinha duas vezes por semana tem sardinha.\"",
+  "\"Da próxima vez queime o lixo. Conselho de quem também tem fome.\""
+ ],
+ "historia.doc.premissa": [
+  "\"FEBRE DO SERENO. Orientação às famílias, 3ª edição. 1. Não saia entre o cair da noite e as nove da manhã. 2. Mantenha a casa seca. 3. Quem dorme em pé está doente. 4. Não acorde quem dorme em pé. 5. Não chame de nome feio: são serenados, têm família.\" Alguém riscou o item 5 e escreveu: \"tinham\"."
+ ],
+ "historia.pensa.humor": [
+  "Paguei o condomínio adiantado. Ninguém me devolve isso.",
+  "Finalmente uma cidade sem fila. Era para eu ter pedido com mais detalhe.",
+  "Hoje eu ia começar a dieta. De um jeito ou de outro, comecei.",
+  "O vizinho de cima parou de arrastar móvel às onze da noite. Precisou acabar o mundo.",
+  "Tenho trinta e dois boletos vencidos e nenhum medo deles. É quase liberdade.",
+  "Guardei o carregador do celular na mochila. Não me pergunte por quê. Eu também não sei.",
+  "Falei bom dia para um manequim. Ele tem sido mais educado que muita gente.",
+  "Li o verso da lata inteiro. \"Consumir em até três dias após aberto.\" Otimistas.",
+  "Já escovei os dentes no escuro, com medo, de capacete. A dentista ficaria orgulhosa.",
+  "Se alguém filmasse, isto daria um documentário ruim: eu, um pano de prato e uma lanterna.",
+  "O despertador das seis continua no corpo. O emprego foi embora, ele ficou.",
+  "Senha do prédio: quatro números, asterisco. Decorei tudo e a porta está no chão.",
+  "Perdi a hora. Depois lembrei que ninguém está esperando.",
+  "Achei uma nota de cinquenta. Fiquei feliz por uns três segundos, por hábito."
+ ],
+ "historia.pensa.saudade": [
+  "O barulho que eu mais queria ouvir é o de panela de pressão na casa dos outros.",
+  "Tento lembrar a última coisa que falei para cada um. Quase tudo foi \"depois eu te ligo\".",
+  "Alguém deixou uma novela pela metade e nunca vai saber quem era o pai.",
+  "O cheiro de chuva era a melhor coisa do mundo. Eles tiraram isso da gente também.",
+  "Domingo tinha som. Rádio, vizinho, moto, criança. Hoje é domingo, eu acho.",
+  "Ainda separo o lado da cama.",
+  "Tem um número de telefone na minha cabeça que não serve para mais nada. Não consigo apagar.",
+  "Toda casa tem uma gaveta com pilha velha, elástico e fotografia três por quatro. Toda casa.",
+  "Queria brigar com alguém por causa do controle remoto."
+ ],
+ "historia.pensa.corpo": [
+  "A mão treme um pouco. Se eu não olhar para ela, passa.",
+  "O joelho estala quando eu agacho. Um dia ele vai me entregar.",
+  "Estou fedendo. Eles não ligam. Eu ainda ligo, e quero continuar ligando.",
+  "Não lembro a última vez que respirei fundo sem ser para ouvir.",
+  "Meu ombro aprendeu o peso da mochila. Sem ela ele fica torto."
+ ],
+ "historia.pensa.medo": [
+  "Silêncio demais. Quando eles param de fazer barulho, é porque estão ouvindo.",
+  "Contei as portas daqui até a cama. Sete. Contei de novo.",
+  "O que me assusta não é o gemido. É quando um deles tosse, como se ainda fosse resfriado.",
+  "Tem um deles na esquina desde ontem. Virado para cá. Pode ser coincidência.",
+  "Sonhei que eu dormia em pé, de costas para um muro. Acordei em pé."
+ ],
+ "historia.doc.origem": [
+  "\"Relato 1, posto de saúde rural, março. Lavrador, 44. Dormiu na roça de feijão coberto de orvalho. Febre, sede, pigarro. No terceiro dia pediu para ficar no quintal de noite. A esposa disse que ele ficou em pé virado para o brejo, de boca aberta, e que o sereno juntava na barba dele.\"",
+  "\"Laudo provisório. Nas narinas, na garganta e debaixo da unha: um bolor branco que não consta. Cresce com umidade acima de sessenta por cento. Abaixo de trinta, para. Não morre: para. Dei o nome de provisório porque achei que alguém daria um melhor.\"",
+  "\"Feira de sementes, abril: compareceram produtores de onze estados. Dois passaram mal na abertura e foram levados para fora, para tomar ar. Era de noite. Ventava. Todo mundo quis ajudar.\"",
+  "\"Mãe, o doutor daqui falou que é do solo revirado, de uma várzea que drenaram. Depois outro falou que é da obra. Depois veio um de terno e falou que não é nada. O de terno estava de máscara.\""
+ ],
+ "historia.doc.pais": [
+  "\"DECRETO. Art. 1º Fica criada a Repartição de Contenção. Art. 2º A Repartição não se pronunciará sobre números. Art. 3º Este decreto entra em vigor ontem.\"",
+  "\"Comunicado aos veículos: não usar epidemia, usar quadro respiratório. Não usar fuga, usar deslocamento. Não usar mortos, usar casos encerrados. Não usar o comunicado.\"",
+  "\"Plano de escoamento, capital. Todas as vias, sentido saída, das seis às dez. (caneta vermelha:) e a serra? A serra é úmida o ano inteiro. Quem aprovou isto? (outra letra:) já saíram.\"",
+  "\"Ata, 23h. Discutiu-se se convinha avisar a população para secar as casas. Ponderou-se que faltaria cimento, sal e energia, e que haveria corrida aos mercados. Deliberou-se avisar na segunda-feira. Encerrou-se a sessão por causa da chuva.\"",
+  "\"Fechamos a ponte às 19h12, conforme ordem. Às 19h40 disseram que era para abrir. Às 19h50 disseram que nunca mandaram fechar. Eu tenho a hora de tudo. Tenho a hora de cada um que tentou a nado.\""
+ ],
+ "historia.doc.gente": [
+  "\"Lista da geladeira: leite, fósforo, vela, buscar a mãe. (Buscar a mãe está riscado e escrito de novo três vezes.)\"",
+  "\"Regras da casa, combinadas com as crianças: 1. não abrir. 2. não abrir nem se for voz conhecida. 3. se for a mamãe, perguntar o nome do gato. 4. se ela errar o nome do gato, não abrir.\"",
+  "\"Dona Cema, levei a sua roupa do varal porque ia chover. Está dobrada em cima da máquina. Não bati porque a senhora estava dormindo em pé na sala e eu não quis atrapalhar. Volto amanhã.\"",
+  "\"Condomínio: a assembleia aprovou por 14 a 9 que não entra mais ninguém. A Sra. do 302 votou sim e o filho dela estava viajando.\"",
+  "\"Trabalho de Ciências. Tema: o sereno. O sereno é a água do ar que fica cansada e senta nas coisas. Nota 9. (A professora escreveu:) lindo, mas explique a condensação.\"",
+  "\"Entreguei 41 quentinhas hoje. Voltei com 6. Eram de casas que não abriram. Amanhã eu levo as mesmas 41, porque se eu tirar uma da conta eu sei de quem foi.\"",
+  "\"Se a luz voltar enquanto eu estiver fora, NÃO ligue o ventilador em cima do vovô. Ele fica melhor no seco, mas quando o vento bate ele procura de onde vem.\""
+ ],
+ "historia.doc.acha": [
+  "Tinha um papel no meio das coisas. Escrito à mão.",
+  "Papel dobrado em quatro. Alguém queria que durasse.",
+  "Um papel. Ainda não me acostumei a ler gente que não está mais."
+ ],
+ "historia.epoca.seca_longa": [
+  "Nem uma nuvem há duas semanas. Os poços estão baixando e as pessoas começaram a olhar para o balde das outras.",
+  "A seca voltou a apertar. Tem gente vigiando torneira que não pinga."
+ ],
+ "historia.epoca.seca_longa.radio": [
+  "Atenção para quem ainda tem água: não conte. Para quem não tem: fecharam a rua da caixa, puseram barricada e estão deixando passar um por vez. Tem um cartaz pedindo ajuda para resolver sem briga."
+ ],
+ "historia.epoca.escuro": [
+  "Cortaram a luz por setor e o nosso foi o primeiro. De noite, agora, é noite mesmo.",
+  "Escuro em tudo. As janelas que tinham vela já não têm."
+ ],
+ "historia.epoca.escuro.radio": [
+  "Repetindo a escala de desligamento. O setor de vocês saiu da escala. Não é que vai voltar mais tarde. Saiu da escala. Ajudem-se."
+ ],
+ "historia.epoca.passagem": [
+  "Tem uma multidão deles mudando de bairro. O muro da rua de trás amanheceu cinza, na altura dos ombros.",
+  "Estão passando. Dias passando. Quem mora no térreo subiu."
+ ],
+ "historia.epoca.passagem.radio": [
+  "Comboio para todos. Coluna grande a pé, e não é de gente. Não buzinem, não acendam farol. Quem estiver no caminho, feche as frestas e espere passar. Demora."
+ ],
+ "historia.epoca.febre_nova": [
+  "A febre voltou, e agora nas casas de quem fez tudo certo. Abriram covas onde era o campinho.",
+  "Três portas marcadas com pano esta semana. As covas novas são rasas. Quem cavou estava com pressa ou com febre."
+ ],
+ "historia.epoca.febre_nova.radio": [
+  "Hoje a lista tem nome novo de gente que me escrevia. Eu vou ler igual. Se alguém tiver remédio sobrando, tem um cartaz. Se ninguém tiver, eu leio amanhã também."
+ ],
+ "historia.epoca.fome": [
+  "Não sobrou mercado. O que tinha já foi, e o que foi já acabou. Agora a briga é por fubá.",
+  "Vi um homem lamber a tampa de uma lata que não era dele. Ele me viu ver."
+ ],
+ "historia.epoca.fome.radio": [
+  "Falo com quem tem criança em casa e não tem o que dizer na hora do almoço. Vocês não são os únicos. Estão juntando comida, tem um cartaz. Quem tem um pouco, um pouco serve."
+ ],
+ "historia.epoca.tropa": [
+  "A Repartição voltou com caminhão novo e lista nova. Fecharam ruas. Fecharam pessoas também.",
+  "Farda na avenida. Todo mundo que eu conheço sumiu das janelas ao mesmo tempo."
+ ],
+ "historia.epoca.tropa.radio": [
+  "Operação de reordenamento em curso. Vias interditadas serão reabertas quando deixarem de ser necessárias. Mantenham-se visíveis. Mantenham-se secos. Não reúnam roupas de terceiros."
+ ],
+ "historia.epoca.fumaca": [
+  "O sol nasceu vermelho e ficou. A fumaça entra pela fresta, e quem já tossia agora não para.",
+  "Cinza no parapeito toda manhã. Estão enterrando gente que nunca viu um serenado de perto."
+ ],
+ "historia.epoca.fumaca.radio": [
+  "Ar parado, fumaça e umidade baixa. É tempo bom contra eles e ruim para a gente. Pano molhado na fresta, tirar o pano antes de anoitecer. Repito: tirar antes de anoitecer."
+ ],
+ "historia.epoca.chuva_grossa": [
+  "Agora chove de verdade. A água leva o que a gente fechou e traz o que a gente enterrou.",
+  "Quinto dia de temporal. O telhado de metade da rua está na outra metade."
+ ],
+ "historia.epoca.chuva_grossa.radio": [
+  "Chuva sem intervalo. Rua que dava para passar virou rio, e tem uma fechada com árvore e telhado. Lona vale mais que comida esta semana. Eu não acredito que estou dizendo isso."
+ ],
+ "historia.epoca.mofo": [
+  "O mofo subiu pela parede até a altura do rosto. O ar aqui dentro pesa igual ao de fora. Eles perceberam.",
+  "Tudo úmido. A roupa, o pão, o papel. Estão chegando mais perto porque aqui ficou igual a eles."
+ ],
+ "historia.epoca.mofo.radio": [
+  "Irmão, irmã, tira o doente do quarto escuro. Abre a janela ao meio-dia, põe sal no canto, reza se souber e limpa se não souber. O bolor não respeita promessa, só respeita secura."
+ ],
+ "historia.epoca.ladroes": [
+  "Passaram por três casas esta semana e deixaram a porta encostada, com educação. Não são famintos. São organizados.",
+  "Tem gente levando tudo de quem sai para buscar água. Eles sabem a hora da água."
+ ],
+ "historia.epoca.ladroes.radio": [
+  "Aviso de estrada, mas serve para a cidade: tem um grupo limpando casa por casa. Não arrombam, esperam vocês saírem. Se virem um risco de giz no portão, apaguem."
+ ],
+ "historia.epoca.vozes": [
+  "Os telefones voltaram a tocar. Um por vez, um toque. Uma das estações foi embora e no lugar dela tem alguém respirando.",
+  "Rádio ligado em casa vazia, três noites seguidas. Ou é gente, ou é pior que eles saberem usar botão."
+ ],
+ "historia.epoca.vozes.radio": [
+  "Quatro. Quatro. Sete. Quem está na linha. Nove. Quem está na linha. Zero."
+ ],
+ "historia.mutirao.etapas": [
+  "Achar o cartaz em {lugar}",
+  "Pôr o nome no cartaz",
+  "Juntar {n} de {oque} e deixar na caixa",
+  "Levar o recado até {lugar2}",
+  "Passar a noite",
+  "Voltar à caixa"
+ ],
+ "historia.mutirao.convite": [
+  "Dizem que puseram um cartaz em {lugar}, em {bairro}. Pedem ajuda. {dia_max} é o último dia."
+ ],
+ "historia.mutirao.nota": "Cartaz pedindo ajuda em {lugar}. Até o dia {dia_max}.",
+ "historia.mutirao.oque.seca_longa": "litros de água",
+ "historia.mutirao.oque.escuro": "velas, lanternas ou pilhas",
+ "historia.mutirao.oque.passagem": "tábuas, sarrafos ou chapas de zinco",
+ "historia.mutirao.oque.febre_nova": "remédios",
+ "historia.mutirao.oque.fome": "coisas de comer",
+ "historia.mutirao.oque.tropa": "roupas ou cobertas",
+ "historia.mutirao.oque.fumaca": "panos",
+ "historia.mutirao.oque.chuva_grossa": "lonas ou cordas",
+ "historia.mutirao.oque.mofo": "sal, vinagre, sílica ou água sanitária",
+ "historia.mutirao.oque.ladroes": "correntes, cadeados ou arame",
+ "historia.mutirao.oque.vozes": "pilhas",
+ "historia.mutirao.seca_longa.titulo": "Água na barricada",
+ "historia.mutirao.seca_longa.cartaz": "\"SEDE TEM FILA. Fechamos a rua para ninguém morrer brigando no balde. Precisamos de {n} litros de água boa para as casas que têm criança e velho. Deixe na caixa. Assine embaixo. Combinado com {nome}.\"",
+ "historia.mutirao.seca_longa.carta": "\"{nome2}, pode soltar o balde. Tem água de um que assinou. Comece pelo portão azul.\"",
+ "historia.mutirao.seca_longa.fim": "\"Dividimos por copo. Deu quarenta e oito copos. Ninguém repetiu, ninguém pediu. A menina do portão azul mandou este desenho: é você, com quatro braços.\"",
+ "historia.mutirao.seca_longa.falha": "A água prometida não veio. Brigaram na barricada.",
+ "historia.mutirao.escuro.titulo": "Uma luz por escada",
+ "historia.mutirao.escuro.cartaz": "\"QUEM CAI NA ESCADA NÃO LEVANTA MAIS. Queremos uma luz em cada escada até a força voltar. Vela, lanterna, pilha: {n}. Caixa aqui embaixo. Fale com {nome}. Não acenda aqui.\"",
+ "historia.mutirao.escuro.carta": "\"{nome2}, chegaram as luzes. Uma por andar, do lado de dentro, longe da janela. Apague a tua às dez.\"",
+ "historia.mutirao.escuro.fim": "\"Ontem à noite ninguém caiu. A dona do 201 desceu para ver a filha no térreo, quatro lances, com a sua vela. Ficaram conversando até ela derreter.\"",
+ "historia.mutirao.escuro.falha": "Ninguém levou luz. Alguém caiu na escada, e o barulho chamou os outros.",
+ "historia.mutirao.passagem.titulo": "Fechar as portas do térreo",
+ "historia.mutirao.passagem.cartaz": "\"ELES VÃO PASSAR AQUI. Todo térreo tem que estar fechado até lá. Falta madeira: {n} tábuas, sarrafos ou chapas. Se cada um arrancar uma prateleira, dá. {nome} prega de graça, das dez ao meio-dia, que é quando pode bater martelo.\"",
+ "historia.mutirao.passagem.carta": "\"{nome2}, a madeira chegou. Feche primeiro onde tem gente que não sobe escada.\"",
+ "historia.mutirao.passagem.fim": "\"Passaram a noite inteira. A mão deles na madeira parecia chuva. Nenhuma porta cedeu. De manhã contei as casas: todas as que você fechou ainda têm gente dentro.\"",
+ "historia.mutirao.passagem.falha": "Faltou madeira. Eles passaram por dentro de duas casas.",
+ "historia.mutirao.febre_nova.titulo": "A caixa dos remédios",
+ "historia.mutirao.febre_nova.cartaz": "\"SÃO ONZE COM FEBRE E NÃO SABEMOS QUAL FEBRE. Qualquer remédio serve, até vencido, a gente separa. Precisamos de {n}. Não entre. Ponha na caixa e lave a mão. {nome}, que era auxiliar e agora é o que tem.\"",
+ "historia.mutirao.febre_nova.carta": "\"{nome2}, são estes. Comece pelos três que ainda reclamam. Quem parou de reclamar, deixe por último, você sabe por quê.\"",
+ "historia.mutirao.febre_nova.fim": "\"Dos onze, sete levantaram. Febre comum, imagine, das de antigamente. Os outros quatro nós seguramos secos até o fim. Eles sabiam o próprio nome quando foram. Isso foi você.\"",
+ "historia.mutirao.febre_nova.falha": "O remédio não chegou. Abriram mais onze covas.",
+ "historia.mutirao.fome.titulo": "O almoço dos outros",
+ "historia.mutirao.fome.cartaz": "\"AMANHÃ TEM ALMOÇO SE HOUVER O QUE COZINHAR. Somos dezenove e temos dois quilos de fubá. Faltam {n} coisas de comer. Pode ser lata, pode ser fruta, pode ser resto. Assine para a gente saber quantos pratos. {nome}.\"",
+ "historia.mutirao.fome.carta": "\"{nome2}, acende o fogo no quintal de trás, com pouca fumaça, ao meio-dia. Hoje tem mistura.\"",
+ "historia.mutirao.fome.fim": "\"Dezenove pratos. Um senhor comeu metade e guardou a outra metade no bolso, embrulhada. Quando perguntei para quem era, ele disse: para amanhã eu ter para onde voltar. Separamos o seu.\"",
+ "historia.mutirao.fome.falha": "Não houve almoço. Dois dos dezenove foram embora de noite, sem avisar.",
+ "historia.mutirao.tropa.titulo": "Roupa para quem não está na lista",
+ "historia.mutirao.tropa.cartaz": "\"(escrito miúdo, atrás do aviso oficial) Tem gente escondida que saiu só com a roupa do corpo. Faz frio de noite. {n} peças, qualquer tamanho. Tire etiqueta com nome. Não pergunte para quem. {nome} não é o meu nome.\"",
+ "historia.mutirao.tropa.carta": "\"{nome2} também não é o seu. As roupas estão com o portador. Saiam em pares, com cor diferente da que entraram.\"",
+ "historia.mutirao.tropa.fim": "\"Passaram pelo bloqueio os seis, vestidos com a roupa dos outros. A mais nova foi com um casaco três vezes maior e um bolso cheio de botões. Queime isto.\"",
+ "historia.mutirao.tropa.falha": "Ninguém trouxe roupa. Reconheceram os escondidos pelo casaco.",
+ "historia.mutirao.fumaca.titulo": "Pano na fresta",
+ "historia.mutirao.fumaca.cartaz": "\"A FUMAÇA ESTÁ MATANDO OS VELHOS E AS CRIANÇAS PRIMEIRO, COMO TUDO. Precisamos de {n} panos para vedar o quarto de quem não pode sair. Fronha, lençol, camisa velha. Deixe seco e limpo. {nome}.\"",
+ "historia.mutirao.fumaca.carta": "\"{nome2}, molhe de dia, tire de tarde, estenda para secar antes do sereno. Se esquecer uma noite só, já viu.\"",
+ "historia.mutirao.fumaca.fim": "\"O seu José respirou a noite toda. Eu sei porque fiquei contando. De manhã ele pediu café e reclamou do café. Está ótimo.\"",
+ "historia.mutirao.fumaca.falha": "Faltou pano. O seu José parou de tossir de madrugada.",
+ "historia.mutirao.chuva_grossa.titulo": "Teto",
+ "historia.mutirao.chuva_grossa.cartaz": "\"O VENTO LEVOU O TELHADO DE QUATRO CASAS. Quem dorme molhado acorda outra pessoa. {n} lonas ou cordas resolvem até a estiagem. Caixa coberta aqui do lado. {nome}, telhadista, 30 anos de profissão e nenhuma telha.\"",
+ "historia.mutirao.chuva_grossa.carta": "\"{nome2}, segure a escada para mim, pago com lona. Traga a corda que mandaram.\"",
+ "historia.mutirao.chuva_grossa.fim": "\"Está feio e está seco. As quatro casas dormiram. Uma senhora me deu um beijo na testa, molhada como eu estava. A senhora é corajosa. Metade é seu.\"",
+ "historia.mutirao.chuva_grossa.falha": "Sem lona, quatro casas dormiram na chuva. Uma delas acordou de olho branco.",
+ "historia.mutirao.mofo.titulo": "Secar o quarto das crianças",
+ "historia.mutirao.mofo.cartaz": "\"O MOFO CHEGOU NO QUARTO ONDE DORMEM AS SEIS. Precisamos de {n} coisas que sequem ou matem bolor: sal, sílica, água sanitária, vinagre. É para hoje, e hoje quer dizer hoje. {nome}, tia de duas delas.\"",
+ "historia.mutirao.mofo.carta": "\"{nome2}, tira as crianças ao meio-dia, esfrega, espalha o sal no rodapé e só devolve quando a parede estalar.\"",
+ "historia.mutirao.mofo.fim": "\"A parede estalou às três da tarde. Dormiram as seis, deitadas, roncando. Nunca achei ronco tão bonito. A menor perguntou quem deu o sal, porque em casa dela era o pai que salgava a comida.\"",
+ "historia.mutirao.mofo.falha": "O sal não veio. Agora são quatro crianças naquele quarto.",
+ "historia.mutirao.ladroes.titulo": "Corrente no portão",
+ "historia.mutirao.ladroes.cartaz": "\"JÁ SABEM A HORA EM QUE A GENTE BUSCA ÁGUA. Vamos trancar os três portões e deixar um só, com alguém olhando. Falta: {n} correntes, cadeados ou rolos de arame. Se você é um deles e está lendo isto: a gente também conta. {nome}.\"",
+ "historia.mutirao.ladroes.carta": "\"{nome2}, passa a corrente por dentro, que por fora eles cortam. A senha de hoje é o nome do cachorro que morreu.\"",
+ "historia.mutirao.ladroes.fim": "\"Vieram ontem. Balançaram o portão, conversaram baixo e foram embora. Foi a primeira vez que alguém desistiu da gente e a gente gostou.\"",
+ "historia.mutirao.ladroes.falha": "O portão ficou sem corrente. Levaram a comida e o gerador, e o rapaz que estava olhando.",
+ "historia.mutirao.vozes.titulo": "Alguém de noite no rádio",
+ "historia.mutirao.vozes.cartaz": "\"SE NINGUÉM FALAR, QUEM FALA É AQUILO. Vamos ficar no ar a noite toda, um por vez, para quem está sozinho não atender o telefone. {n} pilhas seguram uma semana. {nome}, que não dorme mesmo.\"",
+ "historia.mutirao.vozes.carta": "\"{nome2}, o seu turno é das duas às quatro. Não precisa dizer nada importante. Pode ler bula.\"",
+ "historia.mutirao.vozes.fim": "\"Seis noites. Li bula, li Bíblia, li lista telefônica. Um homem disse que largou o telefone fora do gancho e ficou com a gente. Hoje ele leu para nós.\"",
+ "historia.mutirao.vozes.falha": "O rádio ficou mudo. Três pessoas atenderam o telefone e saíram de casa no escuro.",
+ "historia.acao.assinar": "Pôr meu nome",
+ "historia.acao.recusar": "Riscar e ir embora",
+ "historia.acao.depositar": "Pôr na caixa: {item}",
+ "historia.acao.entregar_recado": "Passar o recado por baixo da porta",
+ "historia.acao.largar": "Tirar meu nome",
+ "historia.mutirao.assinou": [
+  "Escrevi meu nome embaixo de outros sete. A caneta falhou na última letra e eu insisti.",
+  "Assinei. Agora tem um papel no mundo que conta comigo."
+ ],
+ "historia.mutirao.recusou": [
+  "Risquei o cartaz de fora a fora. Ninguém viu. Eu vi.",
+  "Não é comigo. Repeti até a esquina, e na esquina ainda não era verdade."
+ ],
+ "historia.mutirao.recusou_cronica": [
+  "Recusou ajudar em \"{titulo}\"."
+ ],
+ "historia.mutirao.falhou_cronica": [
+  "{texto} Tinha prometido ajudar."
+ ],
+ "historia.mutirao.fim_cronica": [
+  "{titulo}: ajudou {nome} e os outros."
+ ],
+ "historia.mutirao.pos": [
+  "Está na caixa. Falta {falta}.",
+  "Deixei. Alguém já tinha deixado menos que eu, e o nome dele está em cima do meu. Falta {falta}."
+ ],
+ "historia.mutirao.completou": [
+  "Está tudo aí. Dentro da caixa tinha um recado dobrado: é para levar até {lugar2}."
+ ],
+ "historia.mutirao.entregou": [
+  "Passei o papel por baixo. Do outro lado alguém pegou depressa, leu, e bateu duas vezes na madeira. Entendido."
+ ],
+ "historia.mutirao.volta": [
+  "Deixaram uma carta na caixa, e uma coisa embaixo dela."
+ ],
+ "historia.motivo.caixa_nao_quer": "Não é isso que estão pedindo.",
+ "historia.motivo.ja_respondi": "Já respondi a esse cartaz.",
+ "historia.motivo.nao_assinei": "Primeiro, o cartaz.",
+ "historia.epoca.bloqueio": "Rua fechada com barricada. A pé, dá para contornar.",
+ "historia.epoca.covas": "Covas abertas há poucos dias.",
+ "historia.epoca.barricada_ve": [
+  "Fecharam a rua com sofá, geladeira e placa de trânsito. Tem passagem do lado para quem anda devagar."
+ ],
+ "historia.epoca.covas_ve": [
+  "Dezoito montes de terra. Um deles é pequeno."
+ ],
+ "historia.obj.navio.perdeu": [
+  "A maré levou a Dona Zulmira. Na areia ficou um rasgo comprido, do tamanho dela."
+ ],
+ "historia.obj.laboratorio.mudou": [
+  "Desmontaram. Ficaram os furos das estacas, um pedaço de lona e marcas de pneu saindo. O Posto Seco mudou de lugar. Os números também devem ter mudado."
+ ],
+ "historia.cena.laboratorio.mudou": "\"Transferência de sítio, urgente. Desmontar até as 5h. O novo endereço será transmitido na faixa de costume, com a chave de costume. Quem ficar para trás não conhece a faixa.\"",
+ "historia.acao.passar_cracha": "Passar o crachá",
+ "historia.acao.digitar": "Digitar o endereço do sinal",
+ "historia.motivo.lacre": "Trava eletrônica com teclado e leitor de crachá. Pé de cabra não resolve, só avisa.",
+ "historia.motivo.sem_codigo": "O teclado pede seis algarismos. Não sei quais.",
+ "historia.motivo.lacre_aberto": "Já está aberto.",
+ "historia.obj.laboratorio.abriu": [
+  "A trava piscou verde. Bateria própria, imagine. O ar que saiu de dentro não tinha cheiro nenhum."
+ ],
+ "historia.item.cracha": "Crachá da Repartição",
+ "historia.obj.navio.sobe": [
+  "Subi. O convés é inclinado e tudo o que era solto está do lado de baixo. Inclusive um par de botas, juntas."
+ ],
+ "historia.raro.sala_prova.acha": [
+  "Prova em cima de cada carteira, lápis do lado. Todas em branco menos uma."
+ ],
+ "historia.raro.sala_prova.bilhete": "\"1. O que é evaporação? R: é quando a água vai embora sem se despedir. 2. Dê um exemplo. R: a tia Lúcia. (Ela falou que podia sair quem terminasse. Eu terminei.)\"",
+ "historia.raro.quarto_fechado.acha": [
+  "A porta estava pregada por dentro. Duas cadeiras, uma de frente para a outra. Só uma está ocupada."
+ ],
+ "historia.raro.quarto_fechado.bilhete": "\"Combinamos que um vigiava o outro. Se um dos dois dormisse em pé, o outro saía pela janela e fechava. Ele dormiu em pé às quatro e dez. Eu devia sair. Estou ficando mais um pouco.\"",
+ "historia.raro.estudio.acha": [
+  "Caixa de ovo na parede, microfone feito de cabo de vassoura. Alguém fazia rádio aqui, para ninguém."
+ ],
+ "historia.raro.estudio.bilhete": "\"Programa 1: apresentação. Programa 2: músicas (cantar baixo). Programa 3: entrevista com a vovó. Programa 4: explicar por que não teve entrevista. OBS: o transmissor nunca funcionou. Continuar mesmo assim.\"",
+ "historia.raro.freezer_nomes.acha": [
+  "Os freezers estão desligados e etiquetados. Nome, data, \"aguardando família\"."
+ ],
+ "historia.raro.freezer_nomes.bilhete": "\"O frigorífico foi o que sobrou de frio. Trouxemos todos os que tinham documento. Quando a luz acabou eu avisei que não ia dar. Disseram: então feche bem. Fechei bem. Fico aqui na porta para o caso de alguém vir buscar.\"",
+ "historia.raro.sapatos.acha": [
+  "Sapatos. Em fila, aos pares, do maior para o menor. Dezenas. Todos com barro seco, todos virados para o altar."
+ ],
+ "historia.raro.sapatos.bilhete": "\"Tirem o sapato antes de entrar, que o chão é sagrado e o barro é úmido. Na saída cada um pega o seu. (embaixo, outra letra:) Ninguém pegou. Eu limpo todos na sexta.\"",
+ "historia.raro.bonecas.acha": [
+  "Montaram uma casa inteira de boneca no chão da sala. A família de pano está encostada na parede, em pé, de olho riscado."
+ ],
+ "historia.raro.bonecas.bilhete": "\"Regra da brincadeira: quando apaga a luz a mãe fica em pé. Quem se mexer perde. Eu ganhei todas. Quero brincar de outra coisa.\"",
+ "historia.raro.agencia.acha": [
+  "Uma fogueira de dinheiro. Queimaram maços inteiros para esquentar uma lata de feijão. A lata está raspada."
+ ],
+ "historia.raro.agencia.bilhete": "\"Prestação de contas: um milhão e duzentos mil queima em quarenta minutos e ferve dois litros. Lenha rende mais. Quem disse que dinheiro não traz comida nunca foi gerente.\"",
+ "historia.raro.jardim_laje.acha": [
+  "Verde. Uma horta inteira aqui, em lata de tinta e pneu, regada hoje de manhã ou ontem de tarde."
+ ],
+ "historia.raro.jardim_laje.bilhete": "\"Pode colher, mas plante o que colher. Regue às dez, nunca depois das três. Não fale alto com o tomate, ele é do meu marido e meu marido não gostava de grito.\"",
+ "historia.raro.parede_dias.acha": [
+  "Riscos na parede, de cinco em cinco, até o teto. Depois o teto. Depois a letra muda de altura."
+ ],
+ "historia.raro.parede_dias.bilhete": "\"Contei errado em algum lugar entre o 60 e o 70 e não me perdoo. Se você sabe que dia é hoje, escreva aqui. Por favor. Eu volto para ver.\"",
+ "historia.raro.sala_sal.acha": [
+  "Sal no chão, sal no parapeito, sal na boca dos três que estão deitados. Secaram direito. Parecem descansar."
+ ],
+ "historia.raro.sala_sal.bilhete": "\"Meu pai salgava peixe e me ensinou. Com gente é igual, só muda que a gente conversa enquanto trabalha. Não virou nenhum. São meus dois irmãos e o Tuca. Não mexa no sal.\"",
+ "historia.raro.consultorio.acha": [
+  "Um consultório com a ficha de cada um na parede. Todas as fichas são da mesma pessoa."
+ ],
+ "historia.raro.consultorio.bilhete": "\"Paciente: eu. Dia 1, febre. Dia 2, sede, luz incomoda. Dia 3, o som da torneira é bonito. Dia 4, consegui não ir até a torneira. Dia 5, tranquei a porta e joguei a chave na rua. Dia 6, a torneira me chamou pelo apelido.\"",
+ "historia.raro.escada_agua.acha": [
+  "Uma escada que não desce mais. A água parou no quarto degrau, preta, lisa. No fundo tem luz. Não tem. Era a minha lanterna."
+ ],
+ "historia.raro.escada_agua.bilhete": "\"O carro da senhora do 14 está lá embaixo com ela dentro. Ela buzinou até a bateria acabar. Fui eu que fechei a comporta. Eram cinquenta e dois apartamentos e uma senhora.\"",
+ "historia.motivo.sem_objetivo": "Não há nada disso no caderno.",
+ "historia.motivo.ja_acabou": "Isso já está feito.",
+ "historia.motivo.sem_epilogo": "Ainda não há o que contar.",
+ "historia.obj.largou": [
+  "Risquei do caderno. Continua lá, só que riscado.",
+  "Não vou atrás disso. Dá para viver sem saber. Dá para viver."
+ ],
+ "historia.obj.retomou": [
+  "Escrevi de novo, por cima do risco."
+ ],
+ "historia.socorro.titulo": "Voz no rádio: {lugar}",
+ "historia.socorro.texto": "Alguém pediu ajuda em {lugar}, em {bairro}. Não dá para saber se é verdade. Dá para saber que tem hora para acabar.",
+ "historia.socorro.etapas": [
+  "Ouvir o pedido",
+  "Chegar a {lugar}",
+  "Ver com os próprios olhos"
+ ],
+ "historia.socorro.resultado.salvou": "Cheguei a tempo. {nome} estava lá.",
+ "historia.socorro.resultado.tarde": "Cheguei tarde.",
+ "historia.socorro.resultado.cilada": "Era cilada.",
+ "historia.socorro.resultado.perdido": "Não fui. A voz parou.",
+ "historia.obj.rota_da_serra.entrega": [
+  "Um caminhão passou de noite pela serra e largou caixas no acostamento, no ponto da barreira. Do lado, a giz: \"1 para quem abriu\"."
+ ],
+ "historia.obj.desafios.titulo": "Coisas que eu ainda não fiz",
+ "historia.obj.desafios.texto": "Uma lista na última página, começada numa noite sem sono. Não serve para nada. Por enquanto.",
+ "historia.desafio.noites": "{n} de {de} noites vividas",
+ "historia.desafio.longe": "Ir a {de} metros de casa e voltar: {n}",
+ "historia.desafio.mapa": "Pisar em {de} por cento do mapa: {n}",
+ "historia.desafio.lidos": "Ler {de} papéis de quem não está mais: {n}",
+ "historia.desafio.ajudas": "Ajudar {de} pessoas: {n}",
+ "historia.desafio.noticias": "Dar {de} notícias a famílias: {n}",
+ "historia.desafio.enterros": "Enterrar {de} mortos: {n}",
+ "historia.desafio.mutirao": "Cumprir uma promessa de cartaz",
+ "historia.desafio.descoberta": "Achar uma coisa que diziam que não existia",
+ "historia.desafio.longo": "Terminar o que comecei",
+ "historia.desafio.ar": "{n} de {de} dias falando no rádio",
+ "historia.desafio.dias": "{n} de {de} dias",
+ "historia.desafio.riscou": [
+  "Risquei uma linha da última página. Faltam {n}.",
+  "Mais uma. Faltam {n}. Comecei a lista para dormir, agora ela me acorda."
+ ],
+ "historia.desafio.premio": [
+  "Acabou a lista. Fui trancar a porta e tinha uma panela na soleira. Quente. Embaixo, um papel com muitas letras diferentes."
+ ],
+ "historia.desafio.carta": "\"A gente vê a sua luz apagar e acender desde o começo. A gente ouviu o rádio, bebeu a água, comeu do que você deixou, enterrou menos por sua causa. Combinamos entre nós: de tantos em tantos dias vai ter comida nesta porta. Não procure quem é. É a rua.\" Tem dezesseis assinaturas. Uma é a marca de um dedo pequeno.",
+ "historia.desafio.comida": [
+  "Tem comida na porta. Ninguém bateu. Ninguém bate mais.",
+  "Outra panela. A tampa está amarrada com o mesmo pano da outra vez.",
+  "Deixaram o prato de novo. Lavei o da semana passada e pus no lugar."
+ ],
+ "historia.desafio.cronica": [
+  "Riscou a última linha da última página."
+ ],
+ "historia.epilogo.ajudou": [
+  "Tem gente que está viva e sabe por quê: {nomes}.",
+  "Os nomes que dizem o nome de {nome} quando perguntam: {nomes}."
+ ],
+ "historia.epilogo.ajudou_um": [
+  "Ajudou uma pessoa: {nomes}. Uma já é conta diferente de nenhuma."
+ ],
+ "historia.epilogo.ninguem": [
+  "Não ajudou ninguém. Ou ajudou e ninguém contou, o que dá no mesmo para quem lê.",
+  "Ninguém para citar aqui. Não ajudou ninguém, e quase todo mundo entenderia."
+ ],
+ "historia.epilogo.mutiroes": [
+  "Assinou {n} cartazes e cumpriu o que assinou.",
+  "Em {n} cartazes o nome {nome} ficou sem risco por cima."
+ ],
+ "historia.epilogo.promessa_quebrada": [
+  "Prometeu e não foi, {n} vezes. As caixas ficaram na chuva."
+ ],
+ "historia.epilogo.radio_mudo": [
+  "Nunca falou no rádio, mas escutou até tarde quase todas as noites."
+ ],
+ "historia.epilogo.lidos": [
+  "Leu {n} papéis de desconhecidos até o fim. Alguém precisava ler."
+ ],
+ "historia.epilogo.desafios": [
+  "Na soleira daquela casa ainda aparece comida, de tantos em tantos dias."
+ ],
+ "historia.epilogo.escolha": "Dá para parar aqui. Dá para continuar também: amanhã de manhã a porta é a mesma.",
+ "historia.acao.encerrar": "Encerrar a história aqui",
+ "historia.acao.continuar": "Continuar vivendo",
+ "historia.obj.radio_no_ar.avisou_serra": [
+  "Falei no rádio: a serra está aberta. Falei três vezes, devagar, com o ponto de cada barreira. Depois fiquei ouvindo o chiado, e o chiado parecia de motor."
+ ],
+ "historia.epoca.titulo": "O que está acontecendo",
+ "historia.recado.agua_do_morro": "\"Pergunta a quem ainda passa: por que o Morro da Alvorada está sem água se o reservatório fica em cima dele? Subiram dois para ver. Não desceram. A bomba é velha, mas é boa. Meu cunhado cuidava. Se alguém tiver joelho para subir, aqui embaixo tem trinta baldes esperando.\"",
+ "historia.recado.rota_da_serra": "\"A Rodovia da Serra está fechada em três lugares e ninguém tira porque cada um acha que o outro vai tirar. Tem gente dos dois lados com o que falta no outro. Pá, três dias e coragem. Eu tenho a pá.\" Não assinou. A pá não veio junto.",
+ "historia.recado.radio_no_ar": "\"Mais uma estação saiu do ar ontem. Contei no dedo e sobrou dedo. Quem tiver comunicador, fale. Qualquer coisa. Leia bula. A minha tia só dorme se tiver voz.\"",
+ "historia.recado.lista": "\"Quando achar alguém no chão, olhe o bolso. Tem nome no documento. A Neide lê os nomes às oito da noite, e do outro lado tem uma mãe que ainda põe um prato a mais. Não precisa trazer de volta. É só avisar.\"",
+ "historia.recado.navio": "\"{setor_m}: tem um navio com luz acesa e ninguém no convés. Passei de barco. Chamei. A luz piscou, ou eu pisquei.\"",
+ "historia.recado.laboratorio": "\"A Repartição levou meu filho para trabalhar num lugar chamado Posto Seco. Disseram dez dias. Se alguém souber onde fica, risque o endereço nesse mesmo papel e devolva por baixo de qualquer porta. Ele anda. O papel anda.\"",
+ "historia.recado.trem": "\"O das dezoito e quarenta saiu cheio e não chegou. Minha irmã estava nele, de blusa amarela. A linha é uma só. Um trem não some, alguém é que parou de procurar.\"",
+ "historia.recado.cronica": [
+  "Fiquei sabendo: {titulo}.",
+  "Mais uma coisa que ninguém está fazendo: {titulo}.",
+  "Alguém me contou de {titulo}. Eu não prometi nada.",
+  "Anotei no caderno: {titulo}. Com interrogação."
+ ],
+ "historia.obj.levar_para_casa.fim": [
+  "Ismael está entregue. O resto do caminho é meu.",
+  "Entreguei. Andei tudo isso com um morto que eu não conheci e agora sinto falta dele."
+ ],
+ "historia.peca.ferramenta": "chave inglesa ou alicate",
+ "historia.epilogo.sem_nome": [
+  "Nome, não guardou nenhum. Tem gente viva por causa disso, e essa gente também não sabe o dele. Ou dela. Ninguém perguntou.",
+  "Não ajudou ninguém pelo nome. Ajudou de longe, que é o jeito que sobrou."
+ ],
+ "historia.acao.deixar": "Deixar isso para lá",
+ "historia.acao.retomar": "Voltar a isso",
+ "historia.radio.grupo.chama": [
+  "Aqui é {grupo}. Está faltando {precisa}. Sobra {sobra}. Quem quiser trocar, chegue de dia, a pé, com as mãos à vista. {lugar}.",
+  "{grupo} falando. A gente ainda atende. Precisa de {precisa}, paga com {sobra}. {lugar}. Não venha correndo, que a guarda atira em quem corre.",
+  "Para quem está sozinho: aqui é {grupo}. {lugar}. Se tiver {precisa}, entra pela frente. Se tiver febre, avisa antes.",
+  "Aviso. {grupo}. Perdemos dois na busca de ontem por causa de {precisa}. Quem tiver, a gente troca por {sobra}. Hoje. {lugar}.",
+  "{grupo}, chamada das horas. Somos menos que na semana passada. {lugar}. Falta {precisa}. Sobra {sobra}, sobra cama."
+ ],
+ "historia.radio.grupo.bando": [
+  "Quem for passar por {lugar} já separa {precisa}. É pedágio. Não é assalto. Assalto é quando a gente desce.",
+  "A gente está vendo a fumaça de vocês. De todos vocês. {lugar}. Deixem {precisa} no chão e ninguém precisa se conhecer.",
+  "Recado para quem cortou caminho por {lugar} de madrugada: a gente guardou o sapato que você perdeu."
+ ],
+ "historia.radio.grupo.nota": "{grupo}, no rádio. {lugar}. Falta {precisa}.",
+ "historia.radio.grupo.nota_bando": "Gente cobrando passagem. {lugar}. Dar a volta.",
+  "historia.ev.carro_passa.ouve": ["Motor, {direcao}. Funcionando direito. Alguém ainda tem gasolina.","Um carro, {direcao}, vindo para cá. Faz dias que eu não escuto uma marcha entrar.","{direcao}, um motor. Quem liga um motor hoje ou está fugindo ou não sabe."],
+  "historia.ev.carro_passa.ve": ["Tem gente dentro. De cinto. O costume é a última coisa que morre.","Passaram olhando para a frente. Ninguém mais olha para o lado.","Dois na frente e um colchão no teto. Eu já fui assim num feriado."],
+  "historia.ev.carro_passa.foi": ["Foi embora. Ficou o cheiro de escapamento, e a rua inteira acordada.","Sumiu na esquina. Agora vem o que ele acordou."],
+ "historia.setor.acude": "para os lados dos Sítios do Açude",
+ "historia.leito.lugar.1": "bem ao norte da Vereda, onde quase não passa mais ninguém",
+ "historia.leito.lugar.2": "no alto, a noroeste da Vereda",
+ "historia.leito.lugar.3": "logo a oeste da Vereda",
+ "historia.leito.lugar.4": "a sudoeste da Vereda, na baixada",
+ "historia.leito.lugar.5": "ao norte da Vereda, do lado do nascente",
+ "historia.leito.lugar.6": "longe, a nordeste da Vereda",
+ "historia.leito.lugar.7": "ao sul da Vereda, depois do pasto",
+ "historia.leito.lugar.8": "bem ao sul da Vereda, no fim da estrada de terra",
+ "historia.leito.lugar.9": "a sudeste da Vereda, na descida",
+ "historia.item.pulseira": "pulseira de hospital, leito 14",
+ "historia.obj.leito.titulo": "O homem do leito 14",
+ "historia.obj.leito.texto": "Antes de todo mundo teve um. No papel dele tem idade, tem profissão, e um risco onde devia ter nome.",
+ "historia.obj.leito.texto_nome": "Amâncio Ferreira da Luz. Eu posso dizer isso no rádio. Posso dizer de onde veio. Posso trocar o sal e encostar a porta. Posso dar a ele a cova que está aberta.",
+ "historia.obj.leito.texto_calou": "Eu sabia o nome e não disse. Sabia do sal e não troquei. Passou o tempo de escolher.",
+ "historia.obj.leito.etapas": [
+  "Ouvir falar do leito 14",
+  "Saber de onde ele veio",
+  "Saber em que casa",
+  "Achar a casa",
+  "Saber o nome",
+  "Decidir o que fazer com isso"
+ ],
+ "historia.recado.leito": "\"Todo mundo fala do porto, do trem, do frigorífico. Ninguém fala do leito 14. Ele chegou antes. Pergunte por que riscaram o nome.\"",
+ "historia.pista.leito.1": [
+  "\"No hospital teve um antes de todos. Leito 14. Lavrador, 44 anos. Eu vi a ficha: o nome estava riscado com régua.\"",
+  "\"Eu trocava a água do 14. Um homem educado. Pedia desculpa por molhar a cama. Depois mandaram a gente não dizer que ele existiu.\"",
+  "\"Ficha 14: procedência em branco. Quem deixa em branco com caneta corretiva não esqueceu, apagou.\""
+ ],
+ "historia.pista.leito.2": [
+  "\"Remoção: posto de saúde rural para o hospital. Paciente do 14. Origem: {setor}.\" Por cima, outra mão escreveu: não informar.",
+  "\"A ambulância rodou cento e doze quilômetros naquela noite. Foi {setor} e voltou. O hodômetro ninguém lembrou de riscar.\""
+ ],
+ "historia.pista.leito.3": [
+  "\"Tinha uma mulher que comprava sal como quem compra pão. Morava {ref}. Eu perguntei para quê. Ela disse que era para o marido.\"",
+  "\"{ref_m} tem uma casa com fumaça de dia e de noite, até no calor. Vivia uma mulher lá. A fumaça parou.\""
+ ],
+ "historia.pista.leito.4": [
+  "Recado para Luzinete, {ref}. É a comadre. Eu sei que você pediu para ninguém ir aí. Só acenda o fogo uma vez, para eu ver de longe.",
+  "Aqui é a Neide. Pediram para chamar a Luzinete, {ref}. Faz dias que a chaminé dela não solta fumaça. Se alguém passar por lá, bata antes."
+ ],
+ "historia.pista.leito.5": [
+  "Alguém desenhou quatro cruzes pequenas atrás de uma casa. Do lado, uma quinta, sem o traço de cima.",
+  "Uma casa marcada a lápis, com um círculo em volta e a palavra \"sal\" escrita três vezes."
+ ],
+ "historia.cena.leito.1": "\"terça. varri o sal que estava empedrado. botei novo na porta e na janela. quarta. fogo o dia inteiro. os potinhos do posto ainda chupam água, é só secar no forno. quinta. garoou. fechei tudo. ele mexeu os dedos. botei mais lenha. sexta. parou.\"",
+ "historia.cena.leito.2": "\"Amâncio Ferreira da Luz. estou escrevendo inteiro porque no hospital botaram 14 e no papel que o homem de gravata trouxe não tinha nome nenhum. ele voltou para casa andando. ninguém ensinou o caminho para ele, ele sabia. tem gente que não volta nem vivo. Luzinete, mulher dele.\"",
+ "historia.cena.leito.3": "\"o sal acabou domingo. ninguém passou para vender. vou sentar aqui na frente dele, que é onde eu sento. a cova aberta lá fora é a minha. quem chegar, faça esse favor. dele eu não sei o que pedir. eu nunca soube.\"",
+ "historia.cena.leito.4": "\"Baixou onze palmos. Apareceu a cruz da igreja do Pouso Velho, depois o muro, depois as covas. O povo de lá ficou debaixo quando encheram o açude e ninguém perguntou. Trouxe minha mãe primeiro. Faltam três. A terra do fundo é preta, com um mofo branco por cima, bonito. Molhada ainda, nessa seca. Plantei feijão nela. Nasceu em dois dias. A.\"",
+ "historia.cena.leito.fogo": "\"A gente veio de dia, em sete. Batemos antes. Ninguém aqui é bicho. Mas o meu menino bebeu daquele açude a vida toda e eu precisava queimar alguma coisa.\"",
+ "historia.obj.leito.quintal": [
+  "Quatro cruzes sem nome, a terra preta por cima da vermelha. A quinta cova está aberta. A pá ficou encostada, limpa."
+ ],
+ "historia.obj.leito.achou": [
+  "Duas cadeiras, uma de frente para a outra. Pote de secar remédio em cada canto. O ar aqui dentro racha o lábio. Ela morreu olhando para ele. Ele ainda está em casa."
+ ],
+ "historia.obj.leito.nome": [
+  "Então era isso que tinha debaixo do risco. Amâncio Ferreira da Luz."
+ ],
+ "historia.obj.leito.matou": [
+  "Não ficou diferente dos outros, no chão. Eu achei que ia ficar."
+ ],
+ "historia.obj.leito.luzinete": [
+  "Pus a Luzinete na cova que ela mesma abriu. Era do tamanho certo. Ela mediu."
+ ],
+ "historia.obj.leito.terra_depois": [
+  "Amâncio Ferreira da Luz. Falei baixo, só para a terra saber quem está recebendo."
+ ],
+ "historia.obj.leito.fogo": [
+  "Vieram. Não ficou cruz de pé. Queimaram até as cadeiras. Fui eu que dei o endereço."
+ ],
+ "historia.obj.leito.saiu": [
+  "A porta está aberta. O sal virou pedra e a pedra virou água. A cadeira dela continua virada para onde ele ficava."
+ ],
+ "historia.obj.leito.fim_nome": [
+  "\"Amâncio Ferreira da Luz. Quarenta e quatro anos. Lavrador. Leito 14.\" Soltei o botão. Do outro lado ninguém disse nada, e eram muitos."
+ ],
+ "historia.obj.leito.fim_lugar": [
+  "Disse onde. O açude, a terra preta, a casa. Disse devagar, para anotarem. Só depois pensei em quem mora perto."
+ ],
+ "historia.obj.leito.fim_fechou": [
+  "Dois sacos na soleira, espalhados com a mão, como ela fazia. Encostei a porta. Ninguém precisa saber que eu sei."
+ ],
+ "historia.obj.leito.fim_terra": [
+  "Enterrei o Amâncio junto da mãe dele. Trabalhou a vida toda para sair dessa terra e para voltar para ela."
+ ],
+ "historia.acao.leito_nome": "Dizer o nome dele no ar",
+ "historia.acao.leito_lugar": "Contar onde começou",
+ "historia.acao.leito_fechar": "Refazer o sal e encostar a porta",
+ "historia.motivo.sem_sal": "Precisa de dois de sal.",
+ "historia.leito.fala.anselmo.antes": "\"O 14? Escrevi 'observar'. Foi tudo o que eu escrevi. Não me pergunte o nome. Eu não perguntei.\"",
+ "historia.leito.fala.anselmo.nome_sabido": "\"Amâncio. Ele me agradeceu por apagar a luz. Eu devia ter lido a ficha antes do risco.\"",
+ "historia.leito.fala.anselmo.nome": "\"Ouvi no rádio. Fui no leito 14 e escrevi na parede. Tem outra pessoa deitada lá. Ela pediu para eu deixar.\"",
+ "historia.leito.fala.anselmo.lugar": "\"Você deu o endereço de um doente meu. Eu entendo por quê. Não me peça para achar certo.\"",
+ "historia.leito.fala.anselmo.fechou": "\"Seco, quieto, em casa. Eu não teria feito melhor com um hospital inteiro. Não conte à diretoria.\"",
+ "historia.leito.fala.anselmo.terra": "\"Então ele recebeu alta. Demorou.\"",
+ "historia.leito.fala.anselmo.calou": "\"Voltou a andar, foi? Não me olhe assim. Eu também só observei.\"",
+ "historia.leito.fala.bene.antes": "\"Tem porta aqui que o povo não aponta. Se eu apontar, amanhã tem fila. Beba da bica, do açude não.\"",
+ "historia.leito.fala.bene.nome_sabido": "\"Cê entrou lá. Amâncio carpia cantando. Eu levava sal pra ela. Depois o joelho não deixou, e eu falei que era o joelho.\"",
+ "historia.leito.fala.bene.nome": "\"Falou o nome e não falou o lugar. Cê pensou na gente. Aqui ninguém vai esquecer.\"",
+ "historia.leito.fala.bene.lugar": "\"Vieram com galão. Passaram aqui na porta perguntando qual era. Eu conheço dois deles desde menino.\"",
+ "historia.leito.fala.bene.fechou": "\"Eu vi a soleira branca. Não perguntei quem foi e não vou perguntar agora.\"",
+ "historia.leito.fala.bene.terra": "\"A terra mexida eu vi. Rezei os dois. A mãe dele era minha madrinha.\"",
+ "historia.leito.fala.bene.calou": "\"Ele passou aqui na cerca, de noite. Parou onde parava pra prosear. Eu fiquei quieto. Ele foi.\"",
+ "historia.leito.fala.tereza.antes": "\"Eu tenho o lote, a data e o carimbo. O nome chegou riscado. Escrevi três vezes pedindo. Está ali o protocolo.\"",
+ "historia.leito.fala.tereza.nome_sabido": "\"Amâncio Ferreira da Luz. Espera. Repete, que eu vou passar a limpo. Eu chamava ele de lote um.\"",
+ "historia.leito.fala.tereza.nome": "\"Pediram para eu assinar que esse homem não consta. Assinei em cima do nome dele. Bem em cima, para dar para ler.\"",
+ "historia.leito.fala.tereza.lugar": "\"Não veio da casa dele, veio de baixo da água. Queimaram a única amostra seca que existia, e quem mora perto.\"",
+ "historia.leito.fala.tereza.fechou": "\"Sal e fogão. Ela segurou sozinha o que a gente não segurou com o ministério inteiro. Não me diga onde é.\"",
+ "historia.leito.fala.tereza.terra": "\"Enterrado. Eu devia dizer que não se enterra, que vai para a água. Já foi, meu bem. Já foi tudo.\"",
+ "historia.leito.fala.tereza.calou": "\"Você achou e não fez nada. Eu tenho três relatórios sobre isso. Sente aqui.\"",
+ "historia.leito.fala.zuleide.antes": "\"Gente de fora perguntando de açude aqui não faz amizade, não.\"",
+ "historia.leito.fala.zuleide.nome_sabido": "\"A Luzinete parou de vir na bica depois que eu virei a água. Eu achei que era orgulho.\"",
+ "historia.leito.fala.zuleide.lugar": "\"Tem gente jogando pedra em carroça nossa por causa da sua boca. Compra em outro lugar.\"",
+ "historia.leito.fala.zuleide.fechou": "\"Obrigada. É só isso. Não me faz falar mais.\"",
+ "historia.leito.ar.nome.reparticao": "Comunicado. O nome citado ontem em faixa aberta não consta. O leito 14 não consta. Pede-se à população que não repita nomes que não constam.",
+ "historia.leito.ar.nome.vigilia": "Hoje a lista começa diferente. Amâncio Ferreira da Luz, quarenta e quatro anos, lavrador. Ninguém está procurando por ele. Eu quis ler mesmo assim. Foi o primeiro, e chamaram de catorze.",
+ "historia.leito.ar.nome.turno": "Aqui é a Ivone. Trocaram a plaquinha do leito 14. Agora tem um nome embaixo do número. Hoje três pessoas do corredor pediram para eu escrever o delas também.",
+ "historia.leito.ar.lugar.aberta": "Copiado sobre o açude. A gente está a duas horas dali e bebia dessa água. Paramos hoje. Minha filha pergunta se já era tarde. Eu disse que não.",
+ "historia.leito.ar.lugar.comboio": "Tonhão. Passei perto dos Sítios do Açude. Tem fumaça {ref}, e não é de fogão. Contei sete a pé na estrada, com galão vazio. Nenhum levantou a mão.",
+ "historia.leito.ar.lugar.vigilia": "Recebi quatro recados de gente que largou a água do açude e melhorou. E recebi um da Vereda, pedindo que eu não leia mais nada daqui. Eu li os cinco.",
+ "historia.leito.ar.fechou.vigilia": "Recado para a comadre da Luzinete. Escreveram assim: \"a porta está encostada e a soleira está branca\". Não assinaram. Ela vai entender.",
+ "historia.leito.ar.terra.vigilia": "Dois nomes que saem da lista sem ninguém ter posto: Luzinete e Amâncio, dos Sítios do Açude. Alguém deixou os dois anotados no poste. Alguém deixou cruz.",
+ "historia.leito.ar.calou.comboio": "Tonhão na escuta. Homem a pé, {ref}, sozinho, camisa abotoada até em cima, pulseira de hospital. Buzinei. Ele parou, esperou eu passar, e seguiu. Fecha a janela aí.",
+ "historia.leito.ar.calou.vigilia": "Pergunta um ouvinte se pode pôr na lista quem ele viu passar, não quem ele perdeu. Um homem de pulseira, número 14. Pode. Se alguém souber o nome, eu leio.",
+ "historia.leito.carta.nome": "\"Ouvi o nome. A minha mãe lavou o lençol dele e o lençol não secava. Eu passei todo esse tempo com raiva de um número. Agora eu não sei onde pôr a raiva. Obrigada, eu acho. Jussara.\"",
+ "historia.leito.carta.lugar": "\"Você falou no rádio e dormiu. Eu moro na Vereda. Jogaram um galão aceso no nosso paiol e gritaram para a gente voltar para a água. O açude era de todo mundo. Agora é só nosso.\"",
+ "historia.leito.carta.fechou": "\"Vi o sal. Não vou dizer que vi. É pouca coisa, é o que tinha. B. R.\"",
+ "historia.leito.carta.terra": "\"A terra que o senhor ou a senhora mexeu eu firmei com pedra, por causa da chuva. Plantei nada em cima. Nela não se planta. B. R.\"",
+ "historia.epilogo.leito_nome": [
+  "Descobriu o que havia debaixo do risco e disse em voz alta. Amâncio Ferreira da Luz. Depois disso, no hospital, passaram a escrever os nomes."
+ ],
+ "historia.epilogo.leito_lugar": [
+  "Contou onde começou. Muita gente largou aquela água a tempo. Uma casa queimou, e a Vereda nunca mais vendeu nada a ninguém sem ouvir desaforo."
+ ],
+ "historia.epilogo.leito_fechou": [
+  "Achou o primeiro de todos, refez o sal da porta e não contou. Está contado aqui, que é onde não faz mal."
+ ],
+ "historia.epilogo.leito_terra": [
+  "Enterrou o primeiro de todos no quintal de casa, com a mãe dele. Sem placa. Quem precisa saber, sabe."
+ ],
+ "historia.epilogo.leito_calou": [
+  "Soube o nome do primeiro e guardou para si. Existem silêncios que protegem. Esse ninguém sabe dizer se foi."
+ ],
+ "historia.depois.negado.bilhete": [
+  "\"Passou uma pessoa. Parou, olhou a perna, disse que não podia. Foi honesta. Escrevo para dizer que não fiquei com raiva. Fiquei com frio.\"",
+  "\"Se alguém ler: sentei para descansar. Era só para descansar.\"",
+  "\"Pedi um pano. Um pano. Agora não preciso mais, pode ficar com a minha camisa.\""
+ ],
+ "historia.depois.negado.acha": [
+  "Eu conheço esse lugar. Conheço essa perna amarrada com cadarço. Foi aqui que eu disse que não podia.",
+  "Ele não andou nem vinte metros depois que eu fui embora."
+ ],
+ "historia.depois.volta.bilhete": [
+  "\"A perna fechou. Manco, mas manco para onde eu quero. {nome}.\"",
+  "\"Procurei a sua porta três dias, pelo jeito que você falou da rua. Não bati porque era cedo. {nome}.\"",
+  "\"Contei de você para a minha irmã e ela não acreditou. Está mandando isto para quem não existe. {nome}.\""
+ ],
+ "historia.epilogo.luzinete": [
+  "Enterrou uma mulher na cova que ela mesma tinha aberto. Foi o único favor que ela pediu a alguém."
+ ],
+ "historia.epilogo.negados": [
+  "Uma vez, na estrada, disse que não podia. Podia. Passou por aquele lugar de novo e sabia exatamente qual era."
+ ],
+ "historia.laboratorio.eixo.1": "no canteiro do Eixo Monumental, em frente ao centro de convenções",
+ "historia.laboratorio.eixo.2": "no canteiro, entre a torre e a rodoviária",
+ "historia.laboratorio.eixo.3": "logo depois da rodoviária, do lado do museu",
+ "historia.laboratorio.eixo.4": "no gramado da Esplanada, antes dos primeiros ministérios",
+ "historia.laboratorio.eixo.5": "no gramado da Esplanada, na altura da catedral",
+ "historia.laboratorio.eixo.6": "no meio da Esplanada, do lado norte",
+ "historia.laboratorio.eixo.7": "no fim da Esplanada, perto da Casa das Leis",
+ "historia.laboratorio.eixo.8": "no parque da cidade, perto da avenida",
+ "historia.laboratorio.eixo.9": "no parque da cidade, do lado do lago raso",
+ "historia.laboratorio.eixo.10": "na cabeceira do Eixo Monumental, perto da Praça do Cruzeiro",
+ "historia.bairro.guariroba": "Guariroba",
+ "historia.bairro.buriti": "Buriti",
+ "historia.bairro.enseada_do_desterro": "Enseada do Desterro",
+  "historia.bairro.arraial_do_sino": "Arraial do Sino Quebrado",
+  "historia.bairro.alto_da_pedreira": "Alto da Pedreira",
+  "historia.bairro.serra_funda": "Serra Funda",
+  "historia.chegada.minas_vila": ["O arraial. Pedra no chão, cal na parede, telha em tudo. A rua sobe até onde o morro deixa.", "Um sino rachado no meio do largo, na altura da mão. Ninguém tocou. Isso já diz alguma coisa.", "De manhã a neblina enche a rua e todos acordam. Ao meio-dia ela some. A vila vive entre uma e outra."],
+  "historia.chegada.minas_mina": ["A mina. Tiraram um morro inteiro daqui e deixaram o buraco.", "Terra vermelha, lama parada, caminhão sem roda. O vento é a única coisa trabalhando."],
+  "historia.chegada.minas_favela": ["Alto da Pedreira. A pedra que sobrou da vila virou degrau, muro e casa.", "Terraço em cima de terraço, quintal em cada um. Tem uma bica que não secou."],
+ "historia.bairro.centro_da_garoa": "Centro da Garoa",
+ "historia.bairro.baixada_dos_apitos": "Baixada dos Apitos",
+ "historia.bairro.jardim_nova_aurora": "Jardim Nova Aurora",
+ "historia.chegada.garoa_centro": ["O centro. Prédio encostado em prédio, até o céu ficar do tamanho da rua.", "A garoa não cai, fica. Em cada marquise tem um deles parado, nem dormindo nem acordado.", "Procure o que é coberto: galeria, viaduto, escada do metrô. Aqui o caminho seco é o caminho."],
+ "historia.chegada.garoa_fabril": ["Tijolo, chaminé e trilho. O bairro inteiro andava no apito da fábrica.", "As vilas têm um portão só. Isso já salvou gente, e já prendeu."],
+ "historia.chegada.garoa_periferia": ["Jardim Nova Aurora. Tijolo, laje e mais uma laje. Tudo que está de pé aqui foi o vizinho que ajudou a subir.", "O córrego divide o bairro. Quando chove forte na serra, ele sobe primeiro e avisa depois."]
+}

@@ -1,0 +1,75 @@
+{
+  "notas": "Luz que a pessoa carrega, fogueira como coração do acampamento e fogo de rua. Quem lê: sim/lume.js e lume_*.js, sim/energia_luz.js, ui/hud_luz.js e render/lume.js. A noite vai das 18h às 5h (660 min do jogo, 27 min de relógio).",
+  "mao": {
+    "y": 1.2,
+    "cinto": { "forca": 0.5, "alcance": 0.62, "abertura": 1.15, "y": 0.95 },
+    "cabeca_y": 1.72,
+    "fraca": 0.25,
+    "falha": 0.1,
+    "falha_s": 0.14,
+    "falha_max": 0.5,
+    "segura_min": 14,
+    "troca_s": 2.2,
+    "volta_min": 0.06,
+    "escuro": 0.24,
+    "padrao": { "modo": "feixe", "cor": "#fff0cf", "forca": 0.9, "abertura": 0.62 },
+    "tipos": {
+      "lanterna": { "modo": "feixe", "cor": "#fff1d2", "forca": 0.95, "abertura": 0.5 },
+      "lanterna_cabeca": { "modo": "feixe", "cor": "#eaf2ff", "forca": 0.8, "abertura": 0.72 },
+      "lanterna_moto": { "modo": "feixe", "cor": "#ffe2ad", "forca": 1.35, "abertura": 0.42 },
+      "tocha": { "modo": "fogo", "cor": "#ff8b38", "forca": 1.05, "y": 1.75 },
+      "vela": { "modo": "vela", "cor": "#ffb25e", "forca": 0.6, "y": 1.15 },
+      "vela_garrafa": { "modo": "vela", "cor": "#ffc06a", "forca": 0.72, "y": 1.0 },
+      "lamparina": { "modo": "vela", "cor": "#ff9f45", "forca": 0.85, "y": 1.05 },
+      "lampiao_gas": { "modo": "lampiao", "cor": "#ffd694", "forca": 1.05, "y": 0.95 },
+      "luz_solar": { "modo": "lampada", "cor": "#dfeaff", "forca": 0.55, "y": 1.1 },
+      "bastao_luminoso": { "modo": "quimica", "cor": "#7dff7a", "forca": 0.6, "y": 1.1 },
+      "lata_brasa": { "modo": "vela", "cor": "#ff6a2a", "forca": 0.4, "y": 0.95 }
+    },
+    "abriga_chuva": ["lampiao_gas", "vela_garrafa"],
+    "solar": { "enche_min": 300, "sol_de": 0.18 },
+    "visao": { "gasta_min": 240, "alcance": 26, "abertura": 0.85, "forca": 1 }
+  },
+  "tocha": {
+    "recua_m": 2.8, "arco": 1.25, "folga_s": 5, "tonto_s": 0.7, "empurra_m": 0.7, "agita": 0.12, "bicho_m": 7,
+    "mato_s": 0.012, "mato_correndo_s": 0.05, "mato_seco": 0.5, "finca_s": 1.4
+  },
+  "fogueira": {
+    "tipos": {
+      "fogueira": { "raio": 6.5, "seco": 0.15, "ve_m": 55, "gente": 1 },
+      "tambor_fogo": { "raio": 5, "seco": 0.18, "ve_m": 42, "gente": 0.8 },
+      "braseiro": { "raio": 3.6, "seco": 0.2, "ve_m": 24, "gente": 0.3 },
+      "churrasqueira": { "raio": 3.2, "seco": 0.22, "ve_m": 22, "gente": 0.3 },
+      "fogao_lenha": { "raio": 3.4, "seco": 0.22, "ve_m": 10, "gente": 0.1 },
+      "tocha_fincada": { "raio": 1.9, "seco": 0.3, "ve_m": 30, "gente": 0.2 }
+    },
+    "alta_min": 100, "brasa_raio": 0.72, "alta_raio": 1.12, "molhada_de": 0.18, "molhada_ate": 0.45, "chuva_tira": 1.1, "chuva_molha": 0.18, "encharca": 0.8,
+    "miolo": 0.62, "cinza_quente_min": 260, "cinza_morna_min": 700, "brasa_acende": 0.92,
+    "seca_ser_s": 0.026, "lento": 0.62, "passo": 0.5, "bando_de": 3, "bando_pesa": 0.06, "borda_m": 1.1, "borda_s": [2.2, 5], "borda_folga_s": 9,
+    "chama_cada_s": 2.5, "chama_certeza": 0.42, "claro_ate": 0.35, "brasa_ve": 0.25,
+    "horda_m": 150, "horda_chance": 0.02, "gente_h": 0.1, "gente_folga_h": 10,
+    "seca_roupa_min": 0.022, "seca_lenha_min": 0.03, "seca_m": 2.6, "seca_acao_s": 9, "seca_acao": 0.45,
+    "carvao_min_cada": 45, "carvao_s": 7, "carvao_max": 4, "corpo_s": 6, "corpo_min": 45, "sopra_s": 3, "sopra_chance": 0.7
+  },
+  "roda": {
+    "raio_m": 5, "comeca_s": 6, "cada_s": [16, 30], "pista_chance": 0.45, "pista_folga_min": 90, "pista_de_m": 60, "pista_ate_m": 340,
+    "mente_falso": 0.75, "mente_interesseiro": 0.35, "descobre_m": 16, "panico_min": 0.05, "solidao_min": 0.03, "estresse_min": 0.02, "tristeza_min": 0.012,
+    "lugares": ["mercadinho", "farmacia", "posto_gasolina", "delegacia", "hospital", "posto_saude", "padaria", "oficina", "borracharia", "escola", "igreja", "deposito_construcao", "distribuidora", "galpao", "restaurante", "loja"]
+  },
+  "rua": {
+    "de_h": 18.5, "ate_h": 4, "chance_min": 0.012, "folga_min": 150, "de_m": 34, "ate_m": 72, "some_m": 190, "max": 4,
+    "peso": { "tambor": 3, "cinza": 3, "morna": 1.4, "vela": 1 }, "gente": 0.45, "queima": [90, 300], "saiu": [20, 420],
+    "achados": ["vela_garrafa", "lata_vazia", "garrafa_vidro", "carvao", "lamparina", "pilha", "fosforo", "cigarro", "bastao_luminoso"], "achados_n": [1, 3], "jardim_chance": 0.5, "jardim_max": 4
+  },
+  "luz_de_chao": {
+    "tipos": {
+      "luz_jardim": { "item": "luz_solar", "modo": "solar" },
+      "lamparina_acesa": { "item": "lamparina", "modo": "chama", "vento": 0.5, "chuva": 1 },
+      "garrafa_vela": { "item": "vela_garrafa", "modo": "chama", "vento": 0.05, "chuva": 0.12 },
+      "tocha_fincada": { "item": "tocha", "modo": "chama", "vento": 0, "chuva": 1 },
+      "refletor_obra": { "item": "refletor", "modo": "cabo" }
+    },
+    "cabo_m": 14, "refletor_w": 300
+  },
+  "ardendo": { "luzes": 3, "longe_m": 60, "alcance_m": 6.5, "forca": 0.85, "cor": "#ff7a26" }
+}

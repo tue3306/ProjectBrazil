@@ -1,0 +1,289 @@
+{
+ "pedreiro": {
+  "nome": "pessoa.prof.pedreiro",
+  "nome_m": "pessoa.prof.pedreiro.m",
+  "nome_f": "pessoa.prof.pedreiro.f",
+  "texto": "pessoa.prof.pedreiro.texto",
+  "vantagem": "pessoa.prof.pedreiro.vantagem",
+  "desvantagem": "pessoa.prof.pedreiro.desvantagem",
+  "pontos": 2,
+  "habilidades": {
+   "alvenaria": 4,
+   "carpintaria": 2,
+   "hidraulica": 1,
+   "contusao": 1
+  },
+  "efeitos": {
+   "carga": 0.2,
+   "forca": 0.08,
+   "construir": 0.15,
+   "dor_costas": 0.6,
+   "sono_qualidade": -0.05
+  },
+  "itens": [
+   "colher_pedreiro",
+   "capacete_obra"
+  ]
+ },
+ "tecnica_enfermagem": {
+  "nome": "pessoa.prof.tecnica_enfermagem",
+  "nome_m": "pessoa.prof.tecnica_enfermagem.m",
+  "nome_f": "pessoa.prof.tecnica_enfermagem.f",
+  "texto": "pessoa.prof.tecnica_enfermagem.texto",
+  "vantagem": "pessoa.prof.tecnica_enfermagem.vantagem",
+  "desvantagem": "pessoa.prof.tecnica_enfermagem.desvantagem",
+  "pontos": 2,
+  "habilidades": {
+   "primeiros_socorros": 4,
+   "conversa": 1,
+   "costura": 1
+  },
+  "efeitos": {
+   "curativo": 0.2,
+   "panico": -0.15,
+   "medo_sangue": -1,
+   "fadiga_inicial": 0.28
+  },
+  "itens": [
+   "bandagem",
+   "luva_borracha"
+  ]
+ },
+ "motoboy": {
+  "nome": "pessoa.prof.motoboy",
+  "nome_m": "pessoa.prof.motoboy.m",
+  "nome_f": "pessoa.prof.motoboy.f",
+  "texto": "pessoa.prof.motoboy.texto",
+  "vantagem": "pessoa.prof.motoboy.vantagem",
+  "desvantagem": "pessoa.prof.motoboy.desvantagem",
+  "pontos": 3,
+  "habilidades": {
+   "direcao": 4,
+   "mecanica": 2,
+   "corrida": 1
+  },
+  "efeitos": {
+   "moto": 0.35,
+   "rotas": 0.45,
+   "percepcao": 0.05,
+   "carga": -0.2
+  },
+  "itens": [
+   "capacete_moto",
+   "chave_roda"
+  ]
+ },
+ "eletricista": {
+  "nome": "pessoa.prof.eletricista",
+  "nome_m": "pessoa.prof.eletricista.m",
+  "nome_f": "pessoa.prof.eletricista.f",
+  "texto": "pessoa.prof.eletricista.texto",
+  "vantagem": "pessoa.prof.eletricista.vantagem",
+  "desvantagem": "pessoa.prof.eletricista.desvantagem",
+  "pontos": 3,
+  "habilidades": {
+   "eletrica": 4,
+   "eletronica": 2,
+   "escalada": 1
+  },
+  "efeitos": {
+   "choque": -0.5,
+   "eletrica": 0.2,
+   "golpe": -0.1
+  },
+  "itens": [
+   "alicate",
+   "fita_isolante"
+  ]
+ },
+ "merendeira": {
+  "nome": "pessoa.prof.merendeira",
+  "nome_m": "pessoa.prof.merendeira.m",
+  "nome_f": "pessoa.prof.merendeira.f",
+  "texto": "pessoa.prof.merendeira.texto",
+  "vantagem": "pessoa.prof.merendeira.vantagem",
+  "desvantagem": "pessoa.prof.merendeira.desvantagem",
+  "pontos": 3,
+  "habilidades": {
+   "cozinha": 4,
+   "conservacao": 3,
+   "conversa": 1
+  },
+  "efeitos": {
+   "porcoes": 0.3,
+   "conservar": 0.25,
+   "estomago": 0.1,
+   "folego_gasto": 0.18
+  },
+  "itens": [
+   "faca_cozinha",
+   "tempero_caseiro"
+  ]
+ },
+ "agricultora": {
+  "nome": "pessoa.prof.agricultora",
+  "nome_m": "pessoa.prof.agricultora.m",
+  "nome_f": "pessoa.prof.agricultora.f",
+  "texto": "pessoa.prof.agricultora.texto",
+  "vantagem": "pessoa.prof.agricultora.vantagem",
+  "desvantagem": "pessoa.prof.agricultora.desvantagem",
+  "pontos": 2,
+  "habilidades": {
+   "agricultura": 4,
+   "criacao": 3,
+   "corte": 1,
+   "conservacao": 1
+  },
+  "efeitos": {
+   "plantio": 0.2,
+   "animais": 0.3,
+   "calor": 0.15,
+   "rotas_cidade": -0.5,
+   "arrombar": -0.2,
+   "estresse_cidade": 0.2
+  },
+  "itens": [
+   "facao",
+   "semente_milho"
+  ]
+ },
+ "mecanico": {
+  "nome": "pessoa.prof.mecanico",
+  "nome_m": "pessoa.prof.mecanico.m",
+  "nome_f": "pessoa.prof.mecanico.f",
+  "texto": "pessoa.prof.mecanico.texto",
+  "vantagem": "pessoa.prof.mecanico.vantagem",
+  "desvantagem": "pessoa.prof.mecanico.desvantagem",
+  "pontos": 3,
+  "habilidades": {
+   "mecanica": 4,
+   "eletrica": 1,
+   "direcao": 2,
+   "contusao": 1
+  },
+  "efeitos": {
+   "reparo_veiculo": 0.25,
+   "consumo_veiculo": -0.1,
+   "barulho_acao": 0.3,
+   "barulho": 0.08
+  },
+  "itens": [
+   "chave_inglesa",
+   "chave_fenda"
+  ]
+ },
+ "servidor_publico": {
+  "nome": "pessoa.prof.servidor_publico",
+  "nome_m": "pessoa.prof.servidor_publico.m",
+  "nome_f": "pessoa.prof.servidor_publico.f",
+  "texto": "pessoa.prof.servidor_publico.texto",
+  "vantagem": "pessoa.prof.servidor_publico.vantagem",
+  "desvantagem": "pessoa.prof.servidor_publico.desvantagem",
+  "pontos": 4,
+  "habilidades": {
+   "eletronica": 1,
+   "conversa": 2,
+   "lideranca": 1
+  },
+  "efeitos": {
+   "leitura": 0.6,
+   "chaves": 0.35,
+   "rotas": 0.15,
+   "plantas": 1,
+   "folego_gasto": 0.15,
+   "forca": -0.06,
+   "velocidade_correr": -0.04
+  },
+  "itens": [
+   "caneta",
+   "chave"
+  ]
+ },
+ "gari": {
+  "nome": "pessoa.prof.gari",
+  "nome_m": "pessoa.prof.gari.m",
+  "nome_f": "pessoa.prof.gari.f",
+  "texto": "pessoa.prof.gari.texto",
+  "vantagem": "pessoa.prof.gari.vantagem",
+  "desvantagem": "pessoa.prof.gari.desvantagem",
+  "pontos": 3,
+  "habilidades": {
+   "corrida": 3,
+   "contusao": 1,
+   "furtividade": 1
+  },
+  "efeitos": {
+   "folego_gasto": -0.18,
+   "folego_recupera": 0.1,
+   "rotas": 0.4,
+   "cheiro_incomoda": -0.6,
+   "imunidade": -0.2
+  },
+  "itens": [
+   "luva_borracha",
+   "saco_plastico"
+  ]
+ },
+ "vigilante": {
+  "nome": "pessoa.prof.vigilante",
+  "nome_m": "pessoa.prof.vigilante.m",
+  "nome_f": "pessoa.prof.vigilante.f",
+  "texto": "pessoa.prof.vigilante.texto",
+  "vantagem": "pessoa.prof.vigilante.vantagem",
+  "desvantagem": "pessoa.prof.vigilante.desvantagem",
+  "pontos": 2,
+  "habilidades": {
+   "desarmado": 2,
+   "contusao": 1,
+   "pontaria": 1,
+   "furtividade": 1
+  },
+  "efeitos": {
+   "visao_noturna": 0.3,
+   "percepcao_noite": 0.25,
+   "arrombar": 0.25,
+   "medo_escuro": -0.5,
+   "relogio_sono": 9
+  },
+  "itens": [
+   "lanterna",
+   "radio_comunicador"
+  ]
+ },
+ "professora": {
+  "nome": "pessoa.prof.professora",
+  "nome_m": "pessoa.prof.professora.m",
+  "nome_f": "pessoa.prof.professora.f",
+  "texto": "pessoa.prof.professora.texto",
+  "vantagem": "pessoa.prof.professora.vantagem",
+  "desvantagem": "pessoa.prof.professora.desvantagem",
+  "pontos": 4,
+  "habilidades": {
+   "conversa": 3,
+   "lideranca": 3
+  },
+  "efeitos": {
+   "ensinar": 0.5,
+   "leitura": 0.35,
+   "aprendizado": 0.08,
+   "forca": -0.12,
+   "carga": -0.08
+  },
+  "itens": [
+   "caderno",
+   "caneta"
+  ]
+ },
+ "desempregado": {
+  "nome": "pessoa.prof.desempregado",
+  "nome_m": "pessoa.prof.desempregado.m",
+  "nome_f": "pessoa.prof.desempregado.f",
+  "texto": "pessoa.prof.desempregado.texto",
+  "vantagem": "pessoa.prof.desempregado.vantagem",
+  "desvantagem": "pessoa.prof.desempregado.desvantagem",
+  "pontos": 9,
+  "habilidades": {},
+  "efeitos": {},
+  "itens": []
+ }
+}

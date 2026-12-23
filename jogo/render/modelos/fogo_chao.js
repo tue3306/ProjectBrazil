@@ -1,0 +1,26 @@
+// Luz e fogo que ficam no chão: tambor de lixo com fogo, tocha fincada, lamparina, vela na garrafa, luz de jardim e refletor de obra. Reaproveita o desenho do item da mão.
+import { Peca, C, mostrar } from './casa_pecas.js';
+import { ITENS as LUZ } from './itens_luz.js';
+import { ITENS as CASA } from './itens_casa.js';
+import { ITENS as ARMAS } from './itens_arsenal_arremesso.js';
+const PI = Math.PI, CINZA = '#8f8880';
+/** Tambor aberto, furado embaixo para o ar entrar, com a tinta queimada em cima e lenha saindo pela boca. */
+function tamborFogo(v) {
+  const m = new Peca(1931 + v), luz = new Peca(1, 0), R = 0.29, H = 0.86, cor = ['#7a3a22', '#4a5a63', '#6a5a2c'][v];
+  m.torno([[0, 0.015], [R - 0.01, 0.015], [R - 0.01, 0], [R + 0.008, 0], [R + 0.008, 0.02], [R, 0.03], [R, 0.28], [R + 0.014, 0.3], [R, 0.32], [R, 0.57], [R + 0.014, 0.59], [R, 0.61], [R, H - 0.02], [R + 0.01, H - 0.01], [R + 0.01, H], [R - 0.012, H], [R - 0.016, H - 0.16], [0, H - 0.16]], 0, 0, 0, { cor, sup: 'ferrugem_pintura', lados: 20, pintar: (x, y, z) => { const k = (y - 0.42) * 2.4 + Math.sin(x * 23 + z * 17) * 0.12; return k > 0 ? ['#1a1310', Math.min(0.92, k)] : null; } });
+  for (let i = 0; i < 7; i++) { const a = i * 0.9 + 0.2, y = 0.13 + (i % 2) * 0.075; m.grupo({ ry: a, y }, () => { luz.grupo({ ry: a, y }, () => luz.torno([[0.024, 0.0006], [0, 0.0007]], 0, 0, R + 0.001, { cor: '#ff6a14', sup: 'liso', brilho: 3, rx: PI / 2, lados: 9 })); m.torno([[0.023, 0], [0.032, 0.002], [0.029, 0.007], [0.023, 0.004]], 0, 0, R, { cor: '#1c1410', sup: 'metal_enferrujado', rx: PI / 2, lados: 9 }); }); }
+  m.mancha(0.26, 0, H - 0.155, 0, { cor: C.carvao, beira: '#3a2a20', sup: 'terra', alto: 0.03 }); for (let i = 0; i < 7; i++) { const a = i * 0.9 + m.s() * 0.4, r = 0.17; m.vara([Math.cos(a) * r, H - 0.15, Math.sin(a) * r], [Math.cos(a + 2.7) * 0.13, H + m.s.entre(0.02, 0.17), Math.sin(a + 2.7) * 0.13], m.s.entre(0.018, 0.03), { cor: i % 3 ? '#2a1c14' : C.carvao, sup: 'casca', lados: 6 }); }
+  m.mancha(0.42, 0.05, 0.004, 0.08, { cor: CINZA, beira: '#3a332c', sup: 'terra', alto: 0.008 }); m.pedra(0.05, 0.3, 0.03, 0.22, { cor: C.tijolo, sup: 'tijolo', irregular: 0.5 }); return [{ molde: m, papel: 'corpo' }, { molde: luz, papel: 'luz' }];
+}
+/** Tocha enterrada até firmar, com a terra revirada no pé. */
+function tochaFincada(v) { const m = new Peca(1941 + v); m.vara([0.02, 0, 0], [0, 1.02, 0], 0.017, { cor: '#7a5a38', sup: 'casca', lados: 7 }); m.grupo({ y: 0.93, rz: 0.04, s: 1.18 }, () => ARMAS.tocha(m)); for (let i = 0; i < 6; i++) { const a = i * 1.05; m.pedra(0.035 + (i % 3) * 0.01, Math.cos(a) * 0.07, 0.012, Math.sin(a) * 0.07, { cor: i % 2 ? '#5a4230' : '#6a5038', sup: 'terra', irregular: 0.6, semente: i + 2 }); } return m; }
+const doItem = (fn, semente, e = 1, ry = 0) => (v) => { const m = new Peca(semente + v); m.grupo({ s: e, ry: ry + v }, () => fn(m)); return m; };
+function refletorObra(v) { const m = new Peca(1961 + v), A = { cor: '#f2b414', sup: 'metal', metal: 0.15, rug: 0.35 }; for (let i = 0; i < 3; i++) { const a = i * 2.094 + 0.5; m.vara([0, 0.86, 0], [Math.cos(a) * 0.42, 0.02, Math.sin(a) * 0.42], 0.014, { ...A, lados: 7 }); m.vara([0, 0.36, 0], [Math.cos(a) * 0.27, 0.32, Math.sin(a) * 0.27], 0.008, { cor: C.aco_escuro, sup: 'metal', lados: 5 }); m.bola(0.022, Math.cos(a) * 0.42, 0.02, Math.sin(a) * 0.42, { cor: C.borracha, sup: 'borracha', lados: 7 }); } m.tubo(0.014, 0.018, 0.86, 0, 0.8, 0, { cor: C.aco, sup: 'metal', lados: 8 }); m.tubo(0.026, 0.026, 0.05, 0, 0.88, 0, { cor: C.preto, sup: 'plastico', lados: 8 }); m.grupo({ y: 1.2, z: 0.02, s: 1.25 }, () => LUZ.refletor(m)); m.fio([[0.02, 1.2, -0.06], [0.03, 0.7, -0.05], [0.05, 0.06, -0.1], [0.22, 0.012, -0.3], [0.44, 0.012, -0.36]], 0.007, { cor: '#e8641a', sup: 'borracha', lados: 5 }); return m; }
+/** O que sobra de uma explosão: lasca de madeira, caco de reboco e cinza. O preto do chão é de render/explosao.js. */
+function marcaExplosao(v) {
+  const m = new Peca(1981 + v * 7); m.mancha(0.34, 0.04, 0.004, -0.03, { cor: '#4a443d', beira: '#1a1714', sup: 'terra', alto: 0.012 }); for (let i = 0; i < 15; i++) { const a = i * 2.4 + m.s() * 0.6, r = 0.22 + Math.sqrt(i / 15) * 0.72, c = m.s.entre(0.05, 0.17), g = m.s() * 6.28, x = Math.cos(a) * r, z = Math.sin(a) * r; m.vara([x, 0.012, z], [x + Math.cos(g) * c, 0.012 + m.s.entre(0, 0.03), z + Math.sin(g) * c], m.s.entre(0.005, 0.013), { cor: ['#1d1612', '#5a3f28', '#2c2019'][i % 3], sup: 'madeira', lados: 4 }); }
+  for (let i = 0; i < 9; i++) { const a = i * 2.1 + 1, r = 0.3 + m.s() * 0.6; m.pedra(m.s.entre(0.014, 0.04), Math.cos(a) * r, 0.012, Math.sin(a) * r, { cor: i % 2 ? '#6d675e' : '#2a2622', sup: 'terra', irregular: 0.6, semente: i + v }); } return m;
+}
+export const MODELOS = { marca_explosao: marcaExplosao, tambor_fogo: tamborFogo, tocha_fincada: tochaFincada, lamparina_acesa: doItem(CASA.lamparina, 1951, 1.25), garrafa_vela: doItem(LUZ.vela_garrafa, 1955, 1.1), luz_jardim: doItem(LUZ.luz_solar, 1958, 1.35, 0.4), refletor_obra: refletorObra };
+export const VARIANTES = { marca_explosao: 2, tambor_fogo: 3, tocha_fincada: 1, lamparina_acesa: 1, garrafa_vela: 1, luz_jardim: 1, refletor_obra: 1 };
+export const vitrine = () => mostrar(MODELOS, VARIANTES);

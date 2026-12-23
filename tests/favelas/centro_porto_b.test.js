@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { ctx, erguer } from './base.js';
+import { varrer } from './regioes.js';
+import { alcance } from '../../jogo/world/geracao/validar.js';
+import { dados } from './base.js';
+import { beiras } from '../../jogo/world/geracao/passagem.js';
+varrer('centro_porto', { semente: 'porto-1', passo: 2, comeco: 1 });
+test('o cargueiro encalhado se visita inteiro: porão, convés, camarotes e ponte de comando', async () => { const { s } = await erguer('centro_porto', 36, 17, 'navio', ctx('navio')); const n = s.predios.find((p) => p.tipo === 'navio'); assert.ok(n, 'sem navio'); const al = alcance(s, dados, beiras(s)); for (let k = 0; k < 4; k++) { let v = 0; for (let z = n.z0; z < n.z1; z++) for (let x = n.x0; x < n.x1; x++) if (al.em(x, z, k)) v++; assert.ok(v > 30, `nível ${k}: ${v} células alcançadas`); } });
+test('dá para andar por cima dos Arcos', async () => { const { s } = await erguer('centro_porto', 32, 18, 'arcos', ctx('arcos')); const al = alcance(s, dados, beiras(s)); let v = 0; for (let x = 4096; x < 4224; x++) if (al.em(x, 2368, 2)) v++; assert.ok(v > 50, `${v} metros de passadiço alcançados`); });

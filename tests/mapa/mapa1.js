@@ -1,0 +1,51 @@
+// O mundo salvo antes do mapa novo tem de sair igual, objeto por objeto e na mesma ordem. Aqui está a conta que prova isso.
+//   node tests/mapa/mapa1.js                   confere o que já está congelado, tudo de uma vez, em 6 processos
+//   node tests/mapa/mapa1.js 1/4               só a primeira de quatro partes (com a máquina livre, cada uma cabe em um minuto)
+//   node tests/mapa/mapa1.js ver 5,27 armas RAIZ   lista o que mudou num setor, contra outra cópia do jogo em RAIZ (a pasta que tem jogo/ dentro)
+//   node tests/mapa/mapa1.js gravar norte RAIZ     refaz a referência do norte a partir de uma cópia congelada
+//   node tests/mapa/mapa1.js gravar sul            congela o sul do jeito que o jogo está hoje. SÓ NO DIA DA ENTREGA FINAL
+//
+// Por que norte e sul são separados: quando os mundos antigos foram salvos, o mapa acabava em z 4096. Essa metade norte não pode mudar nunca, e a
+// referência dela veio da cópia de 23/12/2026, 01:38. O sul nasceu depois: para aqueles mundos é terra nova, onde ninguém pisou, e por decisão da
+// coordenação (23/12/2026) ele continua recebendo as melhorias da capital até a entrega. Depois dela alguém pode ter andado, construído ou guardado coisa
+// lá, e aí o sul também não pode mais mudar: no dia da entrega, rode "gravar sul" uma vez. Ele cria mapa1_referencia_sul.json, e desse dia em diante a
+// conferência e o teste passam a cobrir as duas metades sozinhos, sem mais nada para ligar.
+//
+// O contexto é montado como world/operario.js monta: os dados saem de carregarDados e vão direto para dadosDoMapa(dados, 1), com mapa: 1 no contexto.
+// Cuidado: dadosDoMapa({ ...dados }, 1) NÃO dá o mapa 1. A cópia perde a ligação com os dados crus, e as vias do mapa novo entram no mundo antigo.
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { pathToFileURL, fileURLToPath } from 'node:url'; import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads';
+const AQUI = path.dirname(fileURLToPath(import.meta.url)), RAIZ = path.resolve(AQUI, '../..'), REF = { norte: path.join(AQUI, 'mapa1_referencia.json'), sul: path.join(AQUI, 'mapa1_referencia_sul.json') }, FILEIRAS = { norte: [0, 32], sul: [32, 64] }; export const SEMENTES = ['teste', 'armas', 'mundo3'];
+export async function abrir(raiz = RAIZ) {
+  const J = path.join(raiz, 'jogo'), imp = (p) => import(pathToFileURL(path.join(J, p)).href), bin = (n) => { const b = fs.readFileSync(path.join(J, `assets/mapa/${n}.bin`)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength); };
+  const [{ carregarDados }, { dadosDoMapa, versaoDe }, { gerarSetor }, { criarTerreno }] = await Promise.all(['core/dados.js', 'world/mapas.js', 'world/geracao/indice.js', 'world/geracao/terreno.js'].map(imp)); const dados = dadosDoMapa(await carregarDados(async (p) => fs.readFileSync(path.join(J, p), 'utf8'), { conferir: false }), 1); if (versaoDe(dados) !== 1) throw new Error('os dados não são do mapa 1');
+  const feitos = new Map(), ctx = (semente) => { let c = feitos.get(semente); if (!c) feitos.set(semente, (c = { semente, mapa: 1, dados, mapas: { altura: new Uint16Array(bin('altura')), regioes: new Uint8Array(bin('regioes')) } })); return c; };
+  return { gerar: (semente, sx, sz) => gerarSetor(ctx(semente), sx, sz), regiao: (sx, sz) => { const t = criarTerreno(ctx('teste')), n = {}; for (let z = 8; z < 128; z += 16) for (let x = 8; x < 128; x += 16) { const r = t.regiao(sx * 128 + x, sz * 128 + z); n[r] = (n[r] || 0) + 1; } return Object.entries(n).sort((a, b) => b[1] - a[1])[0][0]; } };
+}
+/** Três marcas por setor: o chão e as paredes, os objetos na ordem em que nasceram, e o resto (prédios, cômodos e pontos). */
+export function marcas(s) {
+  const md5 = (...l) => { const h = crypto.createHash('md5'); for (const x of l) h.update(x); return h.digest('hex').slice(0, 12); }; const chao = []; for (const k of Object.keys(s.camadas).sort()) { chao.push(k); for (const f of ['altura', 'piso', 'parede', 'acab', 'comodo']) { const a = s.camadas[k][f]; chao.push(Buffer.from(a.buffer, a.byteOffset, a.byteLength)); } }
+  return [md5(...chao), md5(JSON.stringify(s.objetos)), md5(JSON.stringify([s.predios, s.comodos, s.pontos]))];
+}
+/** O que já está congelado: o norte sempre; o sul só depois de gravado, no dia da entrega. */
+export const referencia = () => Object.assign({}, ...Object.values(REF).filter((f) => fs.existsSync(f)).map((f) => JSON.parse(fs.readFileSync(f, 'utf8')).setores)); export const sulCongelado = () => fs.existsSync(REF.sul);
+/** Confere uma parte da lista: [{ setor, semente, regiao, mudou: ['chão', 'objetos', 'resto'] }]. */
+async function conferirSemente({ parte, partes, raiz, semente: so }) {
+  const jogo = await abrir(raiz), ruins = []; let n = 0; for (const [i, [chave, certo]] of Object.entries(referencia()).filter(([k]) => k.startsWith(`${so} `)).entries()) { if (i % partes !== parte) continue; const [semente, sx, sz, regiao] = chave.split(' '), m = marcas(jogo.gerar(semente, +sx, +sz)); n++; const mudou = ['chão', 'objetos', 'resto'].filter((_, k) => m[k] !== certo[k]); if (mudou.length) ruins.push({ setor: `${sx},${sz}`, semente, regiao, mudou }); } return { n, ruins };
+}
+/** Cada semente num processo novo, como no jogo, que abre um operário por mundo: num processo só, a altura dos largos do Morro passa de um mundo para o seguinte. */
+export const conferir = async (parte, partes, raiz = RAIZ) => { const l = await Promise.all((Array.isArray(parte) ? parte : [parte]).flatMap((q) => SEMENTES.map((semente) => new Promise((ok, nao) => { const w = new Worker(fileURLToPath(import.meta.url), { workerData: { mapa1: 'conferir', parte: q, partes, raiz, semente } }); w.once('message', (m) => (m.erro ? nao(new Error(m.erro)) : ok(m))); w.once('error', nao); })))); return { n: l.reduce((a, b) => a + b.n, 0), ruins: l.flatMap((q) => q.ruins) }; };
+export const conferirTudo = (raiz = RAIZ) => conferir([0, 1], 2, raiz);
+async function gravar(metade, raiz = RAIZ, porRegiao = 5) { // os setores saem espalhados por todas as regiões da metade; os que já deram susto entram sempre
+  if (!REF[metade]) throw new Error('diga qual metade gravar: norte ou sul'); if (metade === 'norte' && raiz === RAIZ) throw new Error('o norte só se grava a partir de uma cópia congelada: gravar norte PASTA_DA_COPIA'); if (metade === 'sul' && sulCongelado()) throw new Error('o sul já foi congelado. Para refazer de propósito, tire antes o arquivo mapa1_referencia_sul.json');
+  const jogo = await abrir(raiz), R = {}, [z0, z1] = FILEIRAS[metade], sempre = ['3,26', '5,27', '34,10', '30,23', '36,18', '38,20', '17,52', '17,51', '14,34'].filter((q) => { const z = +q.split(',')[1]; return z >= z0 && z < z1; }); for (let sz = z0; sz < z1; sz++) for (let sx = 0; sx < 48; sx++) (R[jogo.regiao(sx, sz)] ??= []).push(`${sx},${sz}`); const lista = new Map(); for (const [r, l] of Object.entries(R)) for (let k = 0; k < porRegiao; k++) lista.set(l[Math.floor(((k + 0.5) / porRegiao) * l.length)], r); for (const q of sempre) if (!lista.has(q)) lista.set(q, jogo.regiao(...q.split(',').map(Number)));
+  const t0 = Date.now(); /* um processo novo por semente, como no jogo: a versão de 01:38 deixava a altura dos largos do Morro passar de um mundo para o seguinte */ const partes = await Promise.all(SEMENTES.map((semente) => new Promise((ok, nao) => { const w = new Worker(fileURLToPath(import.meta.url), { workerData: { mapa1: 'gravar', raiz, semente, lista: [...lista] } }); w.once('message', (m) => (m.erro ? nao(new Error(m.erro)) : ok(m))); w.once('error', nao); }))); const setores = Object.assign({}, ...partes), n = Object.keys(setores).length; fs.writeFileSync(REF[metade], JSON.stringify({ de: `${metade} do mapa 1, gravado em ${new Date().toLocaleString('pt-BR')} a partir de ${raiz === RAIZ ? 'este jogo' : 'uma cópia congelada'}`, setores }, null, 0).replaceAll('],"', '],\n"')); console.log(`${metade}: ${n} setores gravados (${lista.size} lugares, ${Object.keys(R).length} regiões, ${SEMENTES.length} sementes) em ${((Date.now() - t0) / 1000) | 0} s`);
+}
+async function ver(setor, semente, outra) {
+  const [sx, sz] = setor.split(',').map(Number), a = (await abrir(path.resolve(outra))).gerar(semente, sx, sz), b = (await abrir()).gerar(semente, sx, sz), chave = (o) => `${o.tipo} ${o.x},${o.z} k${o.k}`, A = new Set(a.objetos.map(chave)), B = new Set(b.objetos.map(chave)); let piso = 0, alto = 0; for (const k of Object.keys(a.camadas)) for (let i = 0; i < a.camadas[k].piso.length; i++) { if (a.camadas[k].piso[i] !== b.camadas[k]?.piso[i]) piso++; if (!Object.is(a.camadas[k].altura[i], b.camadas[k]?.altura[i])) alto++; }
+  console.log(`setor ${setor}, semente ${semente}: objetos ${a.objetos.length} antes, ${b.objetos.length} agora; pisos diferentes ${piso}, alturas diferentes ${alto}`); console.log('sumiram:', [...A].filter((q) => !B.has(q)).slice(0, 12).join(' | ') || 'nada'); console.log('surgiram:', [...B].filter((q) => !A.has(q)).slice(0, 12).join(' | ') || 'nada');
+}
+const marcarLista = async ({ raiz, semente, lista }) => { const jogo = await abrir(raiz), r = {}; for (const [q, reg] of lista) r[`${semente} ${q.replace(',', ' ')} ${reg}`] = marcas(jogo.gerar(semente, ...q.split(',').map(Number))); return r; };
+if (!isMainThread && workerData?.mapa1) (workerData.mapa1 === 'gravar' ? marcarLista(workerData) : conferirSemente(workerData)).then((r) => parentPort.postMessage(r), (e) => parentPort.postMessage({ erro: e.stack }));
+else if (isMainThread && process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const [o = '', a, b, c] = process.argv.slice(2); if (o === 'gravar') await gravar(a, b ? path.resolve(b) : undefined); else if (o === 'ver') await ver(a, b, c); else { const t0 = Date.now(), p = /^(\d+)\/(\d+)$/.exec(o), r = p ? await conferir(p[1] - 1, +p[2]) : await conferirTudo(); for (const q of r.ruins) console.log(`MUDOU ${q.setor} (${q.regiao}), semente ${q.semente}: ${q.mudou.join(', ')}`); console.log(`mapa 1: ${r.n - r.ruins.length} de ${r.n} setores iguais em ${((Date.now() - t0) / 1000) | 0} s (${sulCongelado() ? 'norte e sul' : 'só o norte: o sul congela na entrega final'})`); process.exitCode = r.ruins.length ? 1 : 0; }
+}

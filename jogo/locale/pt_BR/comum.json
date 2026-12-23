@@ -1,0 +1,4 @@
+{
+ "motivo.longe": "Está longe demais.", "motivo.quebrada": "Está quebrada.", "motivo.pregada": "Está pregada com tábuas.", "motivo.trancada": "Está trancada.", "motivo.vao_ocupado": "Tem alguém no vão.", "motivo.feche_antes": "Feche antes de trancar.", "motivo.so_por_dentro": "Só dá para trancar por dentro ou com a chave.", "motivo.ocupado": "Já estou ocupado com outra coisa.", "motivo.nada_para_pular": "Não há por onde passar aqui.",
+ "acao.abrir": "Abrir", "acao.fechar": "Fechar", "acao.trancar": "Trancar", "acao.destrancar": "Destrancar", "acao.pular_janela": "Passar pela janela", "acao.abrir_cortina": "Abrir a cortina", "acao.fechar_cortina": "Fechar a cortina"
+}

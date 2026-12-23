@@ -1,0 +1,546 @@
+{
+ "ameaca.espasmo": [
+  "Um dedo. Eu vi um dedo mexer.",
+  "A perna dele deu um tranco. E parou.",
+  "Tremeu. Só um pouco, mas tremeu.",
+  "Alguma coisa estalou dentro daquele corpo.",
+  "O peito subiu. Uma vez só.",
+  "Não encosta nele. Aquilo não está morto."
+ ],
+ "ameaca.acordando": [
+  "Está levantando.",
+  "Acordou. Sai daí.",
+  "O pescoço virou primeiro. O resto veio atrás.",
+  "Ele está se juntando do chão.",
+  "Os olhos abriram. Brancos.",
+  "Aquele ali vai levantar."
+ ],
+ "ameaca.chuva_comeca": [
+  "Chuva. Eles vão levantar.",
+  "Primeiro pingo no chão, primeiro dedo mexendo.",
+  "Molhou. Agora a rua é deles.",
+  "Não dá para ficar aqui com essa água caindo.",
+  "O chão molhou e já tem corpo se mexendo."
+ ],
+ "ameaca.ar_pesou": [
+  "O ar pesou. Dá para sentir na roupa.",
+  "Está úmido demais. Eles gostam.",
+  "A parede está suando. Isso não é bom sinal.",
+  "Cheiro de terra molhada. Antes eu gostava."
+ ],
+ "ameaca.ar_secou": [
+  "O ar secou. Eles estão ficando duros.",
+  "Garganta seca. Bom para mim, ruim para eles.",
+  "Os que estavam andando estão parando no meio do passo."
+ ],
+ "ameaca.viu": [
+  "Ele me viu.",
+  "Virou a cabeça para cá. Me viu.",
+  "Está vindo.",
+  "Aqueles olhos pararam em mim.",
+  "Me achou."
+ ],
+ "ameaca.arma_sobe": [
+  "Ele tem uma arma na mão. O braço está subindo.",
+  "O dedo ainda está no gatilho. Sai da frente!",
+  "Está apontando. Ele nem sabe o que está segurando.",
+  "Arma. Na mão de um morto. Anda, anda!"
+ ],
+ "ameaca.arma_atirou": [
+  "Atirou! Aquilo atirou em mim!",
+  "Passou perto. Esse barulho vai chamar a rua toda.",
+  "O dedo apertou sozinho. Quantas balas ainda tem ali?",
+  "Meu ouvido. Eles vão vir todos para cá."
+ ],
+ "ameaca.arma_vazia": [
+  "Estalou. Acabou a bala dele.",
+  "Clique. Vazia. Ele continua apertando."
+ ],
+ "ameaca.arma_falhou": [
+  "Falhou. Molhada demais para atirar.",
+  "A arma engasgou na mão dele. É agora."
+ ],
+ "ameaca.viu_varios": [
+  "Estão vindo todos.",
+  "É gente demais atrás de mim.",
+  "Um puxou o outro. Agora vem a rua inteira.",
+  "Não dá para enfrentar isso. Anda."
+ ],
+ "ameaca.agarrado": [
+  "Me pegou!",
+  "Está me segurando!",
+  "Solta! Solta!",
+  "A mão dele não abre!"
+ ],
+ "ameaca.agarrado_varios": [
+  "Mais um! Me pegaram dos dois lados!",
+  "Tem mão em cima de mim por todo lado!",
+  "Estão me puxando para baixo!"
+ ],
+ "ameaca.derrubado": [
+  "Me jogaram no chão!",
+  "Caí com eles em cima!",
+  "O peso deles me levou para o chão!"
+ ],
+ "ameaca.tornozelo": [
+  "Alguma coisa segurou meu pé!",
+  "Tem uma mão no meu tornozelo!",
+  "Ele estava deitado. Ele estava deitado!"
+ ],
+ "ameaca.batendo": [
+  "Estão batendo na porta.",
+  "A madeira está estalando.",
+  "Cada pancada dessas chama mais um.",
+  "Eles sabem que tem gente aqui dentro.",
+  "A porta não vai aguentar para sempre."
+ ],
+ "ameaca.no_carro": [
+  "Estão em cima do carro.",
+  "O vidro não vai segurar.",
+  "A cara dele está colada no vidro."
+ ],
+ "ameaca.coro": [
+  "Está ouvindo? Parece reza. Não é reza.",
+  "Um zumbido baixo, de muita boca fechada.",
+  "Tem um monte deles junto em algum lugar aqui perto.",
+  "Esse som entra no dente. Vem de onde tem muitos."
+ ],
+ "ameaca.ninho_perto": [
+  "O cheiro aqui é de porão alagado e carne.",
+  "A parede está coberta daquilo. Aqui é deles.",
+  "Tem muita gente em pé no escuro. Ninguém fala."
+ ],
+ "ameaca.horda_longe": [
+  "Muita gente gemendo junta, longe. E andando.",
+  "Os cachorros pararam de latir todos de uma vez.",
+  "Vem vindo uma procissão. Não é de santo.",
+  "O chão não treme, mas parece. É muito pé arrastando."
+ ],
+ "ameaca.horda_marcada": [
+  "Hoje é noite de passagem. Fecha tudo.",
+  "Sétima noite. Eles sempre descem na sétima noite."
+ ],
+ "ameaca.horda_foi": [
+  "Passaram. Levou uma vida, mas passaram.",
+  "O barulho foi embora rua abaixo."
+ ],
+ "ameaca.quieto": [
+  "Quieto demais.",
+  "Nem passarinho. Alguma coisa espantou.",
+  "Quando fica assim, eu desconfio."
+ ],
+ "ameaca.longe": [
+  "Ouviu isso? Veio do outro lado do quarteirão.",
+  "Alguma coisa caiu longe. Não fui eu.",
+  "Bateram num portão lá para baixo.",
+  "Isso vai chamar os que estiverem por perto."
+ ],
+ "ameaca.lavou": [
+  "A chuva lavou o fedor. Agora eu cheiro a gente de novo.",
+  "Escorreu tudo. Acabou a proteção."
+ ],
+ "ameaca.lambuzando": "Se lambuzando",
+ "ameaca.lambuzei": [
+  "Frio, grosso, e gruda. Respira pela boca.",
+  "Se eu vomitar, perco o disfarce.",
+  "Agora eu cheiro igual a eles. Devagar e sem correr.",
+  "Isso não pode encostar em corte aberto."
+ ],
+ "ameaca.cansou": [
+  "Estão ficando para trás.",
+  "Ele perdeu o passo. É agora que eu sumo.",
+  "Já não corre igual. Mais uma esquina e me perde."
+ ],
+ "ameaca.desistiram": [
+  "Foram para o outro lado. Respira.",
+  "Pararam de procurar. Por enquanto.",
+  "Silêncio de novo. Minha mão ainda treme.",
+  "Perderam meu rastro. Não vou gastar isso à toa."
+ ],
+ "ameaca.foram_embora": [
+  "Os passos estão indo embora.",
+  "Foi. Conto até dez antes de sair.",
+  "Não achou. Sai daqui devagar."
+ ],
+ "ameaca.coro_chamou": [
+  "Ele não veio. Ele está chamando os outros.",
+  "Esse canto é para mim. Tem que calar.",
+  "Abriu a boca e a rua inteira respondeu."
+ ],
+ "ameaca.bote_errou": [
+  "Passou raspando e foi de cara no chão.",
+  "Ele se jogou. Está no chão. Agora."
+ ],
+ "ameaca.estourou": [
+  "Estourou em cima de mim.",
+  "A barriga dele abriu na minha roupa. Não encosta na boca."
+ ],
+ "ameaca.escondendo": "Entrando no esconderijo",
+ "ameaca.escondido_dentro": [
+  "Cabe. Puxei a porta até sobrar um risco de luz.",
+  "Aqui dentro só escuto meu coração.",
+  "Porta fechada. Agora é não existir."
+ ],
+ "ameaca.escondido_debaixo": [
+  "Poeira e chinelo velho. Daqui só vejo pés.",
+  "Encolho a perna. Se passar alguém, passa o pé do meu lado."
+ ],
+ "ameaca.esconde_viram": [
+  "Me viu entrar. Aqui não serve.",
+  "Ele sabe que estou aqui. Sai."
+ ],
+ "ameaca.esconde_perto": [
+  "Parou do meu lado. Se eu abaixar, prendo a respiração.",
+  "Está bem aqui. Encolhe e não respira.",
+  "Escuto a unha dele passando na madeira."
+ ],
+ "ameaca.esconde_arfou": [
+  "Não aguentei segurar o ar.",
+  "O ar saiu alto demais."
+ ],
+ "ameaca.esconde_achou": [
+  "Me achou!",
+  "Abriu. Ele abriu!"
+ ],
+ "ameaca.mental.acharam": "ele abriu e eu estava dentro",
+ "ameaca.acao.esconder_dentro": "Esconder-se aqui dentro",
+ "ameaca.acao.esconder_debaixo": "Esconder-se debaixo",
+ "ameaca.acao.sair_esconderijo": "Sair do esconderijo",
+ "ameaca.motivo.nao_cabe": "Aqui eu não me escondo.",
+ "ameaca.motivo.ja_escondido": "Já estou no esconderijo.",
+ "ameaca.motivo.nao_escondido": "Não estou no esconderijo.",
+ "ameaca.motivo.escondido": "Daqui de dentro não dá. Preciso sair primeiro.",
+ "ameaca.acao.observar": "Olhar de perto",
+ "ameaca.acao.observar_morto": "Olhar o rosto",
+ "ameaca.acao.lambuzar": "Se lambuzar com o sangue dele",
+ "ameaca.acao.arrancar_ninho": "Arrancar o ninho",
+ "ameaca.arrancando_ninho": "Arrancando o ninho",
+ "ameaca.motivo.sumiu": "Não está mais aqui.",
+ "ameaca.motivo.nao_vejo": "Daqui não dá para ver.",
+ "ameaca.motivo.queimado": "Virou carvão. Não serve.",
+ "ameaca.motivo.ressecado": "Está seco como palha. Não sai nada.",
+ "ameaca.motivo.agarrado": "Tem alguém me segurando.",
+ "ameaca.motivo.sem_ferramenta": "Preciso de pá, enxada, facão ou pé de cabra.",
+ "ameaca.motivo.ninho_guardado": "Tem deles acordados em cima do ninho.",
+ "ameaca.mental.conhecido": "vi quem eu fui",
+ "ameaca.mental.lambuzar": "o sangue deles na minha pele",
+ "ameaca.mental.ninho": "o que tinha dentro do ninho",
+ "ameaca.ninho_arrancado": [
+  "Saiu com raiz e tudo. Tinha dente no meio.",
+  "Veio em placas, molhado por dentro. Acabou.",
+  "Por baixo tinha roupa. Várias."
+ ],
+ "ameaca.era_nome": ["Eu conheço. É {nome}.", "É {nome}. O jeito do ombro ainda é o mesmo.", "{nome}. Eu quase chamei.", "Reconheço a roupa antes do rosto. É {nome}.", "Eu sei quem foi. {nome}. A cara guardou, o resto não."],
+ "ameaca.traje.rua": [
+  "Podia ser qualquer um da rua.",
+  "Gente comum. Chave no bolso ainda.",
+  "Vestido para um dia normal.",
+  "Aliança no dedo. O dedo inchou em volta.",
+  "Tem uma sacola de pão enrolada no pulso. Não largou.",
+  "Lista de compras saindo do bolso da camisa.",
+  "Os dois sapatos são de pares diferentes. Saiu correndo."
+ ],
+ "ameaca.traje.vestido": [
+  "Uma mulher de vestido.",
+  "Vestido de passeio, o zíper arrebentado.",
+  "Vestido florido, um botão de cada cor. Alguém consertava com o que tinha.",
+  "Bolsa a tiracolo, atravessada, como se anda em ônibus cheio."
+ ],
+ "ameaca.traje.de_casa": [
+  "Estava em casa quando aconteceu.",
+  "Roupa de ficar em casa.",
+  "Chinelo num pé só. Pano de prato no ombro.",
+  "Camiseta de campanha antiga, furada. Roupa de quem não esperava visita.",
+  "De pijama. A chave da porta está pendurada no pescoço, por fora."
+ ],
+ "ameaca.traje.enfermagem": [
+  "Era da enfermagem. O crachá ainda está preso.",
+  "Trabalhava no hospital. Ficou até o fim.",
+  "Tem horários escritos na palma da mão, à caneta. Não perdeu nenhum."
+ ],
+ "ameaca.traje.medicina": [
+  "Jaleco com nome bordado. Não dá mais para ler.",
+  "Era médico, ou queria ser."
+ ],
+ "ameaca.traje.paciente": [
+  "Camisola de hospital, aberta nas costas.",
+  "Ainda tem o esparadrapo do soro no braço.",
+  "Camisola do hospital. Alguém escreveu \"jejum\" na pulseira.",
+  "Curativo limpo na dobra do braço. Cuidaram dele até perto."
+ ],
+ "ameaca.traje.gari": [
+  "Uniforme de gari. Varria esta rua.",
+  "Laranja da limpeza, quase marrom agora.",
+  "Luva grossa nas duas mãos. Uma está vazia dos dois últimos dedos."
+ ],
+ "ameaca.traje.pedreiro": [
+  "Pedreiro. Tem cimento na unha.",
+  "Saiu da obra direto para isso.",
+  "Lápis atrás da orelha. Ainda está lá.",
+  "Metro dobrado no bolso da perna. Mediu casa que não terminou."
+ ],
+ "ameaca.traje.mecanico": [
+  "Mecânico. Graxa por baixo do sangue.",
+  "Mão de oficina. Dá para ver."
+ ],
+ "ameaca.traje.frentista": [
+  "Frentista, com o maço de notas no bolso.",
+  "Uniforme de posto."
+ ],
+ "ameaca.traje.motoboy": [
+  "Motoboy. A entrega não chegou.",
+  "Jaqueta de moto, ralada de um lado.",
+  "A mochila de entrega está fechada nas costas. O cheiro já não é de comida."
+ ],
+ "ameaca.traje.policial": [
+  "Farda. O coldre está vazio.",
+  "Era polícia. Não adiantou."
+ ],
+ "ameaca.traje.tropa": [
+  "Todo de preto, de capacete. Era da Tropa de Choque.",
+  "Tropa de Choque. Vieram para segurar a rua e ficaram nela."
+ ],
+ "ameaca.traje.vigilante": [
+  "Vigilante. O crachá ainda está no peito.",
+  "Guardava um prédio que já não tem dono."
+ ],
+ "ameaca.traje.assaltante": [
+  "Lenço no rosto, mochila nas costas. Aproveitou a confusão e ela o pegou.",
+  "Estava roubando quando o ar pesou."
+ ],
+ "ameaca.traje.militar": [
+  "Verde-oliva. Mandaram segurar a barreira e não mandaram mais ninguém.",
+  "Era recruta. A botina ainda está amarrada direito.",
+  "Farda de quartel. O nome no peito está coberto de sangue seco."
+ ],
+ "ameaca.traje.operario": [
+  "Macacão de fábrica. Morreu no turno.",
+  "Uniforme de operário, crachá virado para dentro.",
+  "Graxa até o cotovelo. Isso não é sangue. Isso aqui é."
+ ],
+ "ameaca.traje.reparticao": [
+  "Funcionário público, de crachá e tudo.",
+  "Camisa social, caneta no bolso."
+ ],
+ "ameaca.traje.cozinha": [
+  "Cozinheiro. O avental já não tem cor.",
+  "Trabalhava em cozinha.",
+  "Touca de rede e queimadura velha no antebraço. Anos de forno."
+ ],
+ "ameaca.traje.comercio": [
+  "Uniforme de loja, com o nome do mercado.",
+  "Era caixa. Devia ter vinte e poucos.",
+  "O crachá diz \"em treinamento\"."
+ ],
+ "ameaca.traje.missa": [
+  "Roupa de missa.",
+  "Vestiu a melhor roupa para rezar.",
+  "Folheto de cânticos dobrado na mão. A mão fechou em cima."
+ ],
+ "ameaca.traje.praia": [
+  "Estava na praia. Tem areia no cabelo.",
+  "Bermuda, sem camisa, marca de sol."
+ ],
+ "ameaca.traje.ambulante": [
+  "Vendia coisa na rua. A pochete ainda está cheia.",
+  "Ambulante, de chapéu de palha.",
+  "Guarda-chuvas pendurados no braço, todos fechados. Ia vender bem."
+ ],
+ "ameaca.traje.roca": [
+  "Homem da roça. Mão de enxada.",
+  "Gente do campo, com a barra da calça suja de terra vermelha.",
+  "Fumo de corda no bolso e canivete. Foi dormir na roça e acordou assim."
+ ],
+ "ameaca.traje.estudante": [
+  "Estudante de curso noturno, mochila nas costas.",
+  "Dezoito, dezenove anos. No máximo.",
+  "O nome está na etiqueta do caderno. Letra redonda. Eu não leio."
+ ],
+ "ameaca.traje.corrida": [
+  "Saiu para correr e correu até o fim.",
+  "Roupa de corrida, um tênis só."
+ ],
+ "ameaca.traje.pesca": [
+  "Pescador. Fede a maré.",
+  "Galocha cheia de água do mangue.",
+  "Anzol preso na manga da camisa. Remendo de linha de pesca no joelho."
+ ],
+ "ameaca.traje.chuva": [
+  "Capa de chuva. Morreu num dia de água.",
+  "Se protegeu da chuva. Só da chuva."
+ ],
+ "ameaca.traje.fuga": [
+  "Mochila pronta, sapato bom. Estava indo embora.",
+  "Alguém que tentou sair a tempo.",
+  "Uma coleira na mão, sem cachorro.",
+  "Documentos de quatro pessoas num saco plástico. Está sozinho."
+ ],
+ "ameaca.olhar.seco": [
+  "A pele está seca e rachada. Com esse ar, não levanta tão cedo.",
+  "Ocre, fosco, duro. O ar seco segura ele aí.",
+  "Parece couro velho. Enquanto não molhar, fica quieto.",
+  "Poeira em cima do olho aberto. Não piscou.",
+  "Encolheu dentro da roupa. Espera, como tudo aqui espera a chuva."
+ ],
+ "ameaca.olhar.ressecado": [
+  "Virou casca. Meses de sol. Só não pode molhar.",
+  "Leve, oco, seco como bagaço. Se chover, volta."
+ ],
+ "ameaca.olhar.meio": [
+  "A pele está pegajosa. Tem gota nascendo no braço.",
+  "Nem seco nem molhado. Desses eu não tiro o olho.",
+  "Começou a ficar verde. O ar está dando água para ele.",
+  "O peito não sobe. O pescoço, às vezes.",
+  "Está suando. Gente morta não devia suar."
+ ],
+ "ameaca.olhar.molhado": [
+  "Molhado, verde, pingando. Está inteiro acordado por dentro.",
+  "As gotas no braço estão cheias. É com isso que ele anda.",
+  "Brilha de tão úmido.",
+  "Água pingando da ponta dos dedos, no mesmo compasso. Eu contei sem querer.",
+  "O ar em volta dele cheira a pano guardado úmido."
+ ],
+ "ameaca.olhar.encharcado": [
+  "Inchado de água, azul. Esse anda horas no seco antes de parar.",
+  "Escorre água dele a cada movimento. O sol não vai resolver logo."
+ ],
+ "ameaca.olhar.fogo": [
+  "Está queimando e ainda anda.",
+  "Pega fogo e não grita."
+ ],
+ "ameaca.olhar.coro": [
+  "A boca fechada, zumbindo. Está chamando os outros.",
+  "O som sai do peito dele, não da garganta."
+ ],
+ "ameaca.olhar.rasteja": [
+  "Vem se arrastando pelos cotovelos.",
+  "As pernas não servem mais. Os braços servem."
+ ],
+ "ameaca.olhar.mandibula": [
+  "O queixo está pendurado. Morder, não morde. Arranha.",
+  "Sem mandíbula. A língua ainda procura."
+ ],
+ "ameaca.olhar.quase": [
+  "Os dedos estão mexendo. Falta pouco.",
+  "Por baixo da pálpebra o olho anda.",
+  "Fechou a mão. Um segundo atrás estava aberta."
+ ],
+ "ameaca.olhar.morto": [
+  "Agora está morto de verdade.",
+  "Acabou. Deixa ele aí.",
+  "Não vai mais levantar.",
+  "Fecho os olhos dele. Os meus demoram a abrir.",
+  "Agora dá para ver que era só uma pessoa.",
+  "Não respira. Fico olhando mais um pouco, por via das dúvidas."
+ ],
+ "ameaca.olhar.capacete": [
+  "O capacete ainda está preso no queixo. Pancada na cabeça vai custar.",
+  "De capacete. Vou ter que bater duas vezes, no mínimo."
+ ],
+ "ameaca.olhar.colete": [
+  "O colete segura faca e segura tiro. A cabeça, não.",
+  "Colete grosso no peito. Mirar em outro lugar."
+ ],
+ "ameaca.cerco.comeca": [
+  "Fechou o tempo e fechou a rua. Eles vêm para cá.",
+  "Dá tempo de pregar umas tábuas. Pouco tempo."
+ ],
+ "ameaca.cerco.onda": [
+  "Lá vêm.",
+  "Mais. Tem mais vindo.",
+  "Ouvi o portão. Já estão na rua.",
+  "De novo. Levanta o braço, vai."
+ ],
+ "ameaca.cerco.ultima": [
+  "Parece que veio todo mundo que faltava.",
+  "Se eu passar desta, o dia clareia."
+ ],
+ "ameaca.cerco.folga": [
+  "Parou. Respira, enfaixa, prega o que soltou.",
+  "Silêncio. Não vai durar.",
+  "Caíram todos. Os de agora."
+ ],
+ "ameaca.cerco.venceu": "Você aguentou as {ondas} ondas. {abates} ficaram no chão.",
+ "ameaca.cerco.perdeu": "Você aguentou {ondas} ondas e derrubou {abates}. A rua ficou com eles.",
+ "ameaca.no_mapa": "{nome}: anotado no mapa.",
+ "ameaca.achou": "Achei {nome}.",
+ "ameaca.nevoa": ["A neblina aqui não sobe com o sol. E o que tem dentro dela não dorme direito.","O ar ficou branco e pesado. Eles gostam disso.","Neblina parada. Escuto antes de ver."],
+ "ameaca.presos": ["Alguém arranha a porta por dentro. O X era para isso.","A casa marcada acordou. Estão batendo.","Tem gente presa aí. Gente não. Eles."],
+ "ameaca.lugar.quarentena": "Campo de quarentena",
+ "ameaca.lugar.vala": "Vala do gramado",
+ "ameaca.lugar.ilha": "Ilha da neblina",
+ "ameaca.lugar.mirante": "Mirante da serra",
+ "ameaca.lugar.repetidora": "Torre repetidora",
+ "ameaca.lugar.acampamento": "Acampamento vazio",
+ "ameaca.lugar.pista": "Pista de pouso",
+ "ameaca.lugar.ruina": "Ruína no mato",
+ "ameaca.lugar.despenhadeiro": "Despenhadeiro",
+ "ameaca.lugar.barricada": "Barricada da rua",
+ "ameaca.lugar.passagem": "Passagem subterrânea",
+ "ameaca.lugar.bloqueio": "Bloqueio da estrada",
+ "ameaca.lugar.engavetamento": "Engavetamento",
+ "ameaca.lugar.deslizamento": "Deslizamento",
+ "ameaca.lugar.cachoeira": "Cachoeira",
+ "ameaca.cena.quarentena": "Barracas brancas em fila, todas numeradas. Quem fez a lista de entrada nunca fez a de saída.",
+ "ameaca.cena.vala": "Cavaram o gramado com trator. Cobriram o começo. O resto ficou esperando terra.",
+ "ameaca.cena.ilha": "A água segura a neblina em volta e a neblina segura quem está aqui. Não vou demorar.",
+ "ameaca.cena.mirante": "Daqui dá para ver a estrada, os telhados e onde a neblina para. Bom lugar para escolher o caminho.",
+ "ameaca.cena.repetidora": "Uma torre de rádio. Se tiver força, daqui se fala longe.",
+ "ameaca.cena.acampamento": "Fogueira apagada com pressa, barracas abertas. Saíram de noite, e nem todos andando.",
+ "ameaca.cena.pista": "Uma pista de terra e nenhum avião. Quem podia voar já foi.",
+ "ameaca.cena.ruina": "Parede velha engolida pelo mato. Já era ruína antes de tudo isso.",
+ "ameaca.cena.despenhadeiro": "Alguém desceu a serra depressa demais. Ainda deve ter bagagem lá embaixo.",
+ "ameaca.cena.barricada": "Os vizinhos fecharam a rua com o que tinham em casa. Aguentou um tempo, dá para ver até onde.",
+ "ameaca.cena.passagem": "Lá embaixo o ar não seca nunca. Se tem deles, estão de pé.",
+ "ameaca.cena.bloqueio": "Fecharam a estrada para ninguém passar. Ninguém passou mesmo. Estão todos aqui.",
+ "ameaca.cena.engavetamento": "Carro atrás de carro, as portas abertas. Os que não abriram ainda têm gente.",
+ "ameaca.cena.deslizamento": "O morro desceu em cima da pista. A pé dá para passar; de carro, só dando a volta.",
+ "ameaca.cena.cachoeira": "Água limpa caindo, e a umidade junto. Bonito e ruim ao mesmo tempo.",
+ "ameaca.cena.fuga": "Largaram tudo aqui e correram. A mala ficou aberta.",
+ "ameaca.cena.cruz_na_estrada": "Uma cruz de ripa na beira da estrada. Alguém parou para fazer isso.",
+ "ameaca.cena.fogueira": "Restos de fogueira. Queimaram coisa da rua para secar o ar.",
+ "ameaca.cena.sacos": "Sacos em fila, com etiqueta. No fim da fila acabaram as etiquetas.",
+ "ameaca.cena.pilha": "Empilharam e iam queimar. Faltou o fogo.",
+ "ameaca.cena.compras": "Um carrinho de compras cheio, largado no meio do caminho.",
+ "ameaca.cena.cadeira": "Uma cadeira de rodas vazia. A marca no chão continua sem ela.",
+ "ameaca.cena.ultimo_abrigo": "Uma barraca só, com tudo arrumado. Quem dormia aqui era caprichoso.",
+ "ameaca.cena.covas": "Covas pequenas e fundas, bem feitas. Tiveram tempo e cuidado.",
+ "ameaca.cena.parque": "Brinquedo largado. Ninguém veio buscar.",
+ "ameaca.cena.ninho_seco": "Foi um ninho deles. Secou, mas o cheiro ficou.",
+ "ameaca.cena.socorro": "Um lençol com pedido de socorro. O número de pessoas foi corrigido para menos.",
+ "ameaca.cerco.conta": "Onda {n} de {de}",
+ "ameaca.cerco.antes": "Cerco",
+ "ameaca.cerco.proxima": "Chegam em {s} s",
+ "ameaca.cerco.faltam": "Faltam {n}",
+ "ameaca.cerco.falta_um": "Falta um",
+ "ameaca.cerco.fim": "O cerco acabou",
+ "ameaca.cerco.durou": "Durou {min} min. O ar voltou a ser o da região.",
+ "ameaca.cerco.ficar": "Ficar nesta casa",
+ "ameaca.cerco.ficar_sub": "a vida continua daqui, sem ondas",
+ "ameaca.era_leito": [
+  "Homem da roça, quarenta e poucos. Camisa abotoada por outra pessoa. No pulso, uma pulseira de hospital: 14.",
+  "Pulseira de papel no pulso: 14. Alguém cortou as unhas dele. Alguém penteou."
+ ],
+ "ameaca.cena.enc_hospital": "Macas do lado de fora, viradas para a rua. O hospital encheu até a calçada.",
+ "ameaca.cena.enc_necroterio": "Trouxeram para cá até não caber. Depois só deixaram na porta.",
+ "ameaca.cena.enc_delegacia": "Montaram uma trincheira na porta da delegacia. Os sacos estão virados para dentro.",
+ "ameaca.cena.enc_escola": "Mochilas pequenas na entrada, em fila. Alguém ainda pediu fila.",
+ "ameaca.cena.enc_shopping": "Carrinhos virados na porta. No último dia de loja aberta ninguém passou no caixa.",
+ "ameaca.cena.enc_estacao": "Malas até a porta da estação. Todo mundo teve a mesma ideia no mesmo dia.",
+ "ameaca.cena.enc_posto": "Cones em volta das bombas secas. Defenderam isto aqui como se ainda tivesse gasolina.",
+ "ameaca.cena.enc_saude": "As cadeiras da espera foram para a calçada. A fila acabou antes das cadeiras.",
+ "ameaca.cena.enc_fabrica": "A sirene do turno ainda está de pé. Dá para achar este lugar pelo poste dela.",
+ "ameaca.cena.enc_mercado": "Fecharam a porta com o que tinha na prateleira. Quem fecha assim ainda tem o que guardar.",
+ "ameaca.cena.enc_igreja": "Cobriram os corpos na frente da igreja, um por um, com pano de casa.",
+ "ameaca.cena.enc_hotel": "Malas prontas na porta do hotel. O carro que vinha buscar não veio.",
+  "ameaca.colapso.quieto": "calmo",
+  "ameaca.colapso.tenso": "estranho",
+  "ameaca.colapso.perdido": "ruim",
+  "ameaca.colapso.tomado": "muito ruim",
+  "ameaca.colapso.engolido": "não volto lá",
+  "ameaca.cena.enc_quartel": "O quartel abriu o portão para as famílias. Os sacos de areia estão virados para o alojamento.",
+  "ameaca.cena.enc_base_tropa": "Capacete no chão, em fila, com a viseira para cima. A tropa voltou para a base. Ninguém deu baixa.",
+  "ameaca.cena.enc_posto_rodoviario": "Os cones ainda marcam a fila. A última blitz parou a estrada inteira e a estrada ficou.",
+  "ameaca.cena.enc_caca_pesca": "Fizeram fila aqui por cartucho. Quem estava no fim da fila ainda está.",
+ "ameaca.cena.fim_da_linha": "O trilho acaba aqui. O último trem não acabou: bateu e ficou com gente dentro."
+}

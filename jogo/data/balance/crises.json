@@ -1,0 +1,38 @@
+{
+  "por_vez": 5,
+  "sobra": 0.45,
+  "sobra_dias": 60,
+  "agua": {"turva_max": 0.8, "suja_de": 0.5},
+  "sal": {"seca": 0.3},
+  "ressaca": {"ate_m": 4.2},
+  "sirene": {"cada_s": 7, "alcance_m": 230, "corta_s": 5},
+  "sino": {"puxa_s": 2.5, "toques": 6, "cada_s": 3.2, "espera_min": 60, "perto_m": 2.8},
+  "trem": {"gente": 22},
+  "decadencia": {
+    "degraus": 10, "divide": 0.4,
+    "faixas": [
+      [["mato", 1.6, "beira"], ["lixo", 0.9, "beira"], ["papel", 0.9, "rua"], ["rachado", 0.5, "rua"]],
+      [["mato_alto", 1.5, "beira"], ["lixo", 1.2, "beira"], ["moveis", 0.4, "beira"], ["tabuas", 1.1, "casa"], ["cartaz_achado", 0.35, "casa"], ["rachado", 0.7, "rua"], ["janela_quebrada", 0.5, "casa"]],
+      [["mato_alto", 1.6, "beira"], ["entulho", 0.8, "rua"], ["carro_queimado", 0.35, "rua"], ["tabuas", 1.2, "casa"], ["cova", 0.6, "verde"], ["cobertos", 0.4, "beira"], ["cartaz_achado", 0.35, "casa"], ["barricada", 0.25, "rua"], ["janela_quebrada", 0.8, "casa"]],
+      [["mato_alto", 1.8, "rua"], ["ossos", 0.7, "beira"], ["covas", 0.35, "verde"], ["pilha", 0.18, "rua"], ["fumaca", 0.16, "rua"], ["carro_queimado", 0.4, "rua"], ["barricada", 0.3, "rua"], ["moveis", 0.7, "rua"], ["cartaz_achado", 0.4, "casa"]]
+    ]
+  },
+  "tipos": {
+    "cano_mestre": {"radio": "aberta", "turva": 0.85, "pressao": 0.15, "umidade": 0.08, "preco": 1.1, "antes": [["poca_fina", 0.7, "rua"], ["aviso", 0.3, "casa"]], "marcas": [["jorro", 0.9, "rua"], ["lama_seca", 0.6, "rua"], ["baldes", 0.3, "beira"]]},
+    "frente_fria": {"radio": "tempo", "umidade": 0.04, "clima": {"estado": "frente_fria", "horas": 14}, "antes": [["papel", 0.8, "rua"]], "marcas": [["arvore_na_rua", 0.7, "rua"], ["frio", 0.35, "beira"], ["lama_seca", 0.4, "beira"]]},
+    "queimada_grande": {"radio": "tempo", "umidade": -0.05, "antes": [["queimado", 0.25, "verde"]], "marcas": [["queimado", 1.5, "verde"], ["carro_queimado", 0.25, "rua"]]},
+    "barragem": {"radio": "comboio", "turva": 0.95, "pressao": 0.5, "umidade": 0.09, "preco": 1.2, "antes": [["aviso", 0.4, "beira"]], "marcas": [["lamacal", 1.3, "rua"], ["lamacal", 0.7, "verde"], ["soterrada", 0.4, "beira"]]},
+    "encosta": {"radio": "aberta", "umidade": 0.03, "antes": [["barranco", 0.8, "beira"], ["aviso", 0.3, "casa"]], "marcas": [["soterrada", 0.8, "beira"], ["lamacal", 0.4, "rua"], ["barranco", 0.6, "beira"]]},
+    "ressaca": {"radio": "tempo", "turva": 0.6, "umidade": 0.07, "antes": [["areia_na_rua", 0.3, "mar"]], "marcas": [["mar_na_rua", 1.1, "mar"], ["areia_na_rua", 1.0, "mar"]]},
+    "trem": {"radio": "comboio", "antes": [["aviso", 0.3, "casa"]], "marcas": [["vagao", 1.0, "trilho"]]},
+    "apagao": {"radio": "aberta", "apaga": true, "preco": 1.05, "antes": [["aviso", 0.2, "casa"]], "marcas": [["trafo", 0.6, "beira"], ["velas", 0.6, "casa"]]},
+    "pipa_disputado": {"radio": "aberta", "pressao": 0.4, "preco": 1.3, "medo": 0.15, "antes": [["baldes", 0.5, "beira"], ["aviso", 0.4, "casa"]], "marcas": [["pipa", 0.22, "rua"], ["baldes", 0.6, "beira"]]},
+    "mosquito": {"radio": "turno", "mosquito": 0.22, "preco": 1.1, "antes": [["criadouro", 0.5, "beira"], ["aviso", 0.4, "casa"]], "marcas": [["criadouro", 1.3, "beira"], ["doentes", 0.35, "casa"]]},
+    "romaria": {"radio": "reza", "medo": 0.05, "antes": [["caminho_de_vela", 0.25, "rua"]], "marcas": [["caminho_de_vela", 0.9, "rua"], ["andor", 0.3, "beira"]]},
+    "sirene_presa": {"radio": "aberta", "antes": [], "marcas": [["sirene", 0.2, "beira"]]},
+    "carga_de_sal": {"radio": "comboio", "umidade": -0.02, "preco": 0.85, "antes": [["aviso", 0.2, "casa"]], "marcas": [["carreta_de_sal", 0.22, "rua"]]},
+    "gente_a_pe": {"radio": "aberta", "preco": 1.2, "medo": 0.1, "antes": [["pousada", 0.3, "beira"]], "marcas": [["pousada", 0.8, "beira"], ["cova_na_beira", 0.5, "verde"], ["cobertos", 0.2, "beira"]]},
+    "matilha": {"radio": "aberta", "medo": 0.05, "antes": [["carcaca", 0.25, "verde"], ["aviso", 0.3, "casa"]], "marcas": [["carcaca", 0.6, "beira"], ["corredor", 0.35, "rua"]]},
+    "helicoptero": {"radio": "numeros", "antes": [], "marcas": [["pista_no_chao", 0.2, "rua"]]}
+  }
+}

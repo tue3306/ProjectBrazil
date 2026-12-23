@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { ctx, dados, erguer } from './base.js';
+import { varrer } from './regioes.js';
+import { alcance } from '../../jogo/world/geracao/validar.js';
+import { beiras } from '../../jogo/world/geracao/passagem.js';
+import { renda } from '../../jogo/world/geracao/regioes/orla.js';
+for (const semente of ['mar-1', 'mar-2', 'mar-3']) varrer('orla', { semente, nomes: ['Farol do Desterro', 'Capela de São Pedro dos Pescadores', 'Colônia de Pescadores Z-9', 'Posto de Salvamento', 'Residencial Vista Eterna (obra)'] });
+test('o farol se sobe até a varanda', async () => { const { s } = await erguer('orla', 39, 18, 'farol', ctx('farol')); const f = s.predios.find((p) => p.tipo === 'farol'), al = alcance(s, dados, beiras(s)); for (let k = 0; k <= 7; k++) { let v = 0; for (let z = f.z0 - 1; z <= f.z1; z++) for (let x = f.x0 - 1; x <= f.x1; x++) if (al.em(x, z, k)) v++; assert.ok(v > 15, `andar ${k}: ${v} células`); } });
+test('o desenho do calçadão é renda de losangos, não onda: casa consigo mesmo a cada dez metros', () => { for (let z = 0; z < 40; z++) for (let x = 0; x < 40; x++) { assert.equal(renda(x, z), renda(x + 10, z)); assert.equal(renda(x, z), renda(x, z + 10)); } });

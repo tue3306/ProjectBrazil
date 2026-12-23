@@ -1,0 +1,1337 @@
+{
+ "veiculos.modelo.hatch": "hatch",
+ "veiculos.modelo.sedan": "sedã",
+ "veiculos.modelo.perua": "perua",
+ "veiculos.modelo.picape": "picape",
+ "veiculos.modelo.picape.exercito": "picape do Exército",
+ "veiculos.modelo.van": "van",
+ "veiculos.modelo.viatura": "viatura da polícia",
+ "veiculos.modelo.ambulancia": "ambulância",
+ "veiculos.modelo.onibus": "ônibus",
+ "veiculos.modelo.onibus_escolar": "ônibus escolar",
+ "veiculos.modelo.caminhao": "caminhão",
+ "veiculos.modelo.caminhao.exercito": "caminhão do Exército",
+ "veiculos.modelo.caminhao_carga": "caminhão-baú",
+ "veiculos.modelo.moto": "moto",
+ "veiculos.modelo.motoneta": "motoneta",
+ "veiculos.modelo.moto_trilha": "moto de trilha",
+ "veiculos.modelo.bicicleta": "bicicleta",
+ "veiculos.modelo.carroca": "carroça",
+ "veiculos.modelo.barco_pesca": "barco de pesca",
+ "veiculos.modelo.canoa": "canoa",
+ "veiculos.modelo.trator": "trator",
+  "veiculos.modelo.popular": "carro popular",
+  "veiculos.modelo.buggy": "buggy de praia",
+  "veiculos.modelo.moto_policia": "moto da polícia",
+  "veiculos.modelo.jabuti": "camburão blindado (Jabuti)",
+  "veiculos.modelo.carro_forte": "carro-forte",
+  "veiculos.modelo.caminhao_exercito": "caminhão do Exército",
+  "veiculos.modelo.onibus_blindado": "ônibus blindado",
+ "veiculos.modulo.cama": "cama de tábua",
+ "veiculos.modulo.cortinas": "cortina nos vidros",
+ "veiculos.modulo.chapas": "chapa nas janelas",
+ "veiculos.modulo.grade_janelas": "grade nas janelas",
+ "veiculos.modulo.quebra_mato": "quebra-mato",
+ "veiculos.modulo.bagageiro": "bagageiro",
+ "veiculos.modulo.tanque_extra": "tanque extra",
+ "veiculos.peca.motor": "motor",
+ "veiculos.peca.radiador": "radiador",
+ "veiculos.peca.bateria": "bateria",
+ "veiculos.peca.velas": "velas",
+ "veiculos.peca.freio": "freio",
+ "veiculos.peca.tanque": "tanque",
+ "veiculos.peca.corrente": "corrente",
+ "veiculos.peca.pneu_de": "pneu dianteiro esquerdo",
+ "veiculos.peca.pneu_dd": "pneu dianteiro direito",
+ "veiculos.peca.pneu_te": "pneu traseiro esquerdo",
+ "veiculos.peca.pneu_td": "pneu traseiro direito",
+ "veiculos.peca.pneu_d": "pneu da frente",
+ "veiculos.peca.pneu_t": "pneu de trás",
+ "veiculos.peca.vidro_frente": "para-brisa",
+ "veiculos.peca.vidro_tras": "vidro de trás",
+ "veiculos.peca.vidro_esq": "vidro do motorista",
+ "veiculos.peca.vidro_dir": "vidro do passageiro",
+ "veiculos.peca.porta_esq": "porta do motorista",
+ "veiculos.peca.porta_dir": "porta do passageiro",
+ "veiculos.peca.farol_esq": "farol esquerdo",
+ "veiculos.peca.farol_dir": "farol direito",
+ "veiculos.peca.farol": "farol",
+ "veiculos.peca.arreio": "arreio",
+ "veiculos.peca.roda_e": "roda esquerda",
+ "veiculos.peca.roda_d": "roda direita",
+ "veiculos.peca.casco": "casco",
+ "veiculos.peca.remo": "remo",
+ "veiculos.combustivel.gasolina": "gasolina",
+ "veiculos.combustivel.etanol": "etanol",
+ "veiculos.combustivel.diesel": "diesel",
+ "veiculos.ferramenta.chave_inglesa": "chave inglesa",
+ "veiculos.ferramenta.chave_fenda": "chave de fenda",
+ "veiculos.ferramenta.chave_roda": "chave de roda",
+ "veiculos.ferramenta.macaco": "macaco",
+ "veiculos.ferramenta.alicate": "alicate",
+ "veiculos.ferramenta.martelo": "martelo",
+ "veiculos.ferramenta.mangueira": "mangueira",
+ "veiculos.ferramenta.alavanca": "pé de cabra",
+ "veiculos.mala.tras": "Porta-malas ({veiculo})",
+ "veiculos.mala.cacamba": "Caçamba ({veiculo})",
+ "veiculos.mala.dentro": "Fundo ({veiculo})",
+ "veiculos.mala.bau": "Baú ({veiculo})",
+ "veiculos.mala.caixa": "Caixa ({veiculo})",
+ "veiculos.mala.cesto": "Cesto ({veiculo})",
+ "veiculos.chave": "chave ({veiculo})",
+ "veiculos.opcao.entrar": "Entrar",
+ "veiculos.opcao.montar": "Subir",
+ "veiculos.opcao.embarcar": "Embarcar",
+ "veiculos.opcao.sair": "Sair",
+ "veiculos.opcao.desembarcar": "Descer do barco",
+ "veiculos.opcao.ligar": "Dar a partida",
+ "veiculos.opcao.desligar": "Desligar o motor",
+ "veiculos.opcao.direta": "Tentar ligação direta",
+ "veiculos.opcao.tranco": "Pegar no tranco",
+ "veiculos.opcao.acender_farol": "Acender o farol",
+ "veiculos.opcao.apagar_farol": "Apagar o farol",
+ "veiculos.opcao.buzinar": "Buzinar",
+ "veiculos.opcao.sirene": "Ligar a sirene",
+ "veiculos.opcao.parar_sirene": "Desligar a sirene",
+ "veiculos.opcao.tirar_chave": "Tirar a chave",
+ "veiculos.opcao.soltar_freio": "Soltar o freio de mão",
+ "veiculos.opcao.puxar_freio": "Puxar o freio de mão",
+ "veiculos.opcao.radio": "Ligar o rádio",
+ "veiculos.opcao.desligar_radio": "Desligar o rádio",
+ "veiculos.opcao.por_cinto": "Pôr o cinto",
+ "veiculos.opcao.tirar_cinto": "Tirar o cinto",
+ "veiculos.opcao.ir_volante": "Passar para o volante",
+ "veiculos.opcao.trocar_lugar": "Trocar de banco",
+ "veiculos.opcao.ir_leito": "Ir para o fundo",
+ "veiculos.opcao.chamar": "Chamar para dentro",
+ "veiculos.opcao.abrir_mala": "Abrir o porta-malas",
+ "veiculos.opcao.fechar_mala": "Fechar o porta-malas",
+ "veiculos.opcao.olhar_carga": "Ver a carga",
+ "veiculos.opcao.forcar_mala": "Forçar o porta-malas",
+ "veiculos.opcao.revistar": "Revistar a cabine",
+ "veiculos.opcao.dormir": "Dormir aqui",
+ "veiculos.opcao.trancar": "Trancar",
+ "veiculos.opcao.destrancar": "Destrancar",
+ "veiculos.opcao.esgotar": "Tirar a água do barco",
+ "veiculos.opcao.marcar_garagem": "Marcar este lugar como garagem",
+ "veiculos.opcao.levantar": "Levantar do chão",
+ "veiculos.opcao.forcar_porta": "Forçar a porta",
+ "veiculos.opcao.quebrar_vidro": "Quebrar o vidro",
+ "veiculos.opcao.matar_preso": "Acabar com o que está preso no cinto",
+ "veiculos.opcao.tirar_corpo": "Tirar o corpo do banco",
+ "veiculos.opcao.examinar": "Examinar",
+ "veiculos.opcao.calcar": "Calçar a roda",
+ "veiculos.opcao.empurrar": "Empurrar",
+ "veiculos.opcao.levar_lado": "Levar empurrando",
+ "veiculos.opcao.empurrar_barco": "Empurrar para a água",
+ "veiculos.opcao.largar": "Largar",
+ "veiculos.opcao.abastecer": "Abastecer ({litros} L)",
+ "veiculos.opcao.sifonar": "Puxar o combustível do tanque",
+ "veiculos.opcao.olhar_bomba": "Olhar o que sobrou na bomba",
+ "veiculos.opcao.tambor": "Tirar {combustivel} do tambor (uns {litros} L)",
+ "veiculos.opcao.trocar_nome": "Trocar o nome do carro",
+ "veiculos.opcao.agua": "Pôr água no radiador",
+ "veiculos.opcao.rebocar": "Rebocar: {alvo}",
+ "veiculos.opcao.soltar_reboque": "Soltar o reboque",
+ "veiculos.opcao.atrelar": "Atrelar o cavalo",
+ "veiculos.opcao.soltar_cavalo": "Soltar o cavalo",
+ "veiculos.opcao.desmanchar": "Desmanchar: {veiculo}",
+ "veiculos.opcao.mandar_levar": "Pedir para {nome} levar à garagem",
+ "veiculos.opcao.pegar_carrinho": "Levar o carrinho",
+ "veiculos.opcao.largar_carrinho": "Largar o carrinho",
+ "veiculos.opcao.trocar_peca": "Trocar ({item})",
+ "veiculos.opcao.consertar_peca": "Consertar",
+ "veiculos.opcao.gambiarra_peca": "Fazer gambiarra",
+ "veiculos.opcao.tirar_peca": "Tirar a peça",
+ "veiculos.opcao.bombear_carro": "Bombear {combustivel} no tanque: {veiculo}",
+ "veiculos.opcao.bombear_item": "Bombear {combustivel} na vasilha",
+ "veiculos.fazendo.entrar": "Entrando",
+ "veiculos.fazendo.embarcar": "Embarcando",
+ "veiculos.fazendo.montar": "Subindo",
+ "veiculos.fazendo.sair": "Saindo",
+ "veiculos.fazendo.pular_fora": "Pulando fora",
+ "veiculos.fazendo.trocar_lugar": "Trocando de banco",
+ "veiculos.fazendo.mala": "Abrindo o porta-malas",
+ "veiculos.fazendo.revistar": "Revistando a cabine",
+ "veiculos.fazendo.examinar": "Olhando o estrago",
+ "veiculos.fazendo.quebrar_vidro": "Quebrando o vidro",
+ "veiculos.fazendo.forcar_porta": "Forçando a porta",
+ "veiculos.fazendo.forcar_mala": "Forçando o porta-malas",
+ "veiculos.fazendo.direta": "Mexendo na fiação",
+ "veiculos.fazendo.tirar_corpo": "Tirando o corpo",
+ "veiculos.fazendo.matar_preso": "Acabando com isso",
+ "veiculos.fazendo.trocar": "Trocando: {peca}",
+ "veiculos.fazendo.tirar": "Tirando: {peca}",
+ "veiculos.fazendo.consertar": "Consertando: {peca}",
+ "veiculos.fazendo.gambiarra": "Remendando: {peca}",
+ "veiculos.fazendo.desmanchar": "Desmanchando: {veiculo}",
+ "veiculos.fazendo.agua": "Pondo água no radiador",
+ "veiculos.fazendo.abastecer": "Abastecendo",
+ "veiculos.fazendo.sifonar": "Puxando combustível",
+ "veiculos.fazendo.bombear": "Enchendo na bomba",
+ "veiculos.fazendo.olhar_bomba": "Olhando a bomba",
+ "veiculos.fazendo.tambor": "Enchendo no tambor",
+ "veiculos.fazendo.bombear_mao": "Bombeando na mão",
+ "veiculos.fazendo.esgotar": "Tirando água do barco",
+ "veiculos.fazendo.rebocar": "Amarrando o reboque",
+ "veiculos.fazendo.soltar_reboque": "Soltando o reboque",
+ "veiculos.fazendo.levantar": "Levantando do chão",
+ "veiculos.fazendo.calcar": "Calçando a roda",
+ "veiculos.fazendo.atrelar": "Atrelando o cavalo",
+ "veiculos.fazendo.soltar_cavalo": "Soltando o cavalo",
+ "veiculos.fazendo.instalar": "Montando: {modulo}",
+ "veiculos.motivo.morto": "Você morreu.",
+ "veiculos.motivo.dormindo": "Você está dormindo.",
+ "veiculos.motivo.agarrado": "Estão te segurando.",
+ "veiculos.motivo.no_ar": "Primeiro os pés no chão.",
+ "veiculos.motivo.sumiu": "Não está mais aí.",
+ "veiculos.motivo.saia_antes": "Saia do veículo antes.",
+ "veiculos.motivo.empurrando": "Largue o que está empurrando.",
+ "veiculos.motivo.andando": "Ainda está andando.",
+ "veiculos.motivo.longe": "Está longe demais.",
+ "veiculos.motivo.fora": "Você não está em nenhum veículo.",
+ "veiculos.motivo.nao_volante": "Você não está no volante.",
+ "veiculos.motivo.sem_banco": "Não tem onde sentar.",
+ "veiculos.motivo.queimado": "Só sobrou a carcaça.",
+ "veiculos.motivo.fogo": "Está pegando fogo.",
+ "veiculos.motivo.tombado": "Está caído. Levante antes.",
+ "veiculos.motivo.no_fundo": "A água já cobriu tudo.",
+ "veiculos.motivo.trancado": "Está trancado.",
+ "veiculos.motivo.banco_cadaver": "Tem um morto no banco.",
+ "veiculos.motivo.banco_preso": "Tem um deles preso no banco.",
+ "veiculos.motivo.lotado": "Não tem lugar.",
+ "veiculos.motivo.rapido": "Rápido demais para pular.",
+ "veiculos.motivo.sem_margem": "Não tem margem por perto.",
+ "veiculos.motivo.sem_saida": "Não tem espaço para sair.",
+ "veiculos.motivo.ja_sentado": "Você já está aí.",
+ "veiculos.motivo.sem_cinto": "Não tem cinto.",
+ "veiculos.motivo.ninguem_carona": "Ninguém do seu grupo está por perto.",
+ "veiculos.motivo.sem_motor": "Isso não tem motor.",
+ "veiculos.motivo.ja_tentando": "Já está girando.",
+ "veiculos.motivo.sem_chave": "Falta a chave.",
+ "veiculos.motivo.ja_ligado": "Já está ligado.",
+ "veiculos.motivo.devagar_tranco": "Precisa estar embalado.",
+ "veiculos.motivo.nao_serve": "Não serve para isso.",
+ "veiculos.motivo.sem_buzina": "Não tem buzina.",
+ "veiculos.motivo.bateria": "A bateria não aguenta.",
+ "veiculos.motivo.sem_farol": "Não tem farol.",
+ "veiculos.motivo.ignicao_militar": "Painel do Exército, fiação toda selada. Ainda não sei mexer nisso.",
+ "veiculos.motivo.farol_quebrado": "Os faróis estão quebrados.",
+ "veiculos.motivo.sem_radio": "Não tem rádio.",
+ "veiculos.motivo.sem_sirene": "Não tem sirene.",
+ "veiculos.motivo.chave_nao_esta": "A chave não está na ignição.",
+ "veiculos.motivo.motor_ligado": "Desligue o motor antes.",
+ "veiculos.motivo.saia_mala": "Só dá para abrir por fora.",
+ "veiculos.motivo.mala_trancada": "O porta-malas está trancado.",
+ "veiculos.motivo.mala_fechada": "O porta-malas está fechado.",
+ "veiculos.motivo.mala_sem_tampa": "Não tem tampa.",
+ "veiculos.motivo.mala_ja_fechada": "Já está fechado.",
+ "veiculos.motivo.sem_cabine": "Não tem cabine para revistar.",
+ "veiculos.motivo.ja_revistou": "Você já revirou tudo.",
+ "veiculos.motivo.sem_porta": "Não tem porta.",
+ "veiculos.motivo.porta_nao_fecha": "Do jeito que a porta está, não tranca.",
+ "veiculos.motivo.sem_vidro": "Não sobrou vidro para quebrar.",
+ "veiculos.motivo.ja_aberto": "Já está aberto.",
+ "veiculos.motivo.falta_para_porta": "Precisa de pé de cabra, chave de fenda ou arame.",
+ "veiculos.motivo.falta_para_mala": "Precisa de pé de cabra ou chave de fenda.",
+ "veiculos.motivo.ja_direta": "A ligação já está feita.",
+ "veiculos.motivo.tem_chave": "Você tem a chave.",
+ "veiculos.motivo.falta_para_direta": "Precisa de chave de fenda ou alicate.",
+ "veiculos.motivo.ninguem_ali": "Não tem ninguém ali.",
+ "veiculos.motivo.sem_arma": "De mão vazia, não.",
+ "veiculos.motivo.vidro_no_meio": "O vidro está no caminho.",
+ "veiculos.motivo.aberto_demais": "Aberto demais para isso.",
+ "veiculos.motivo.preso_vivo": "Não com um deles aí dentro.",
+ "veiculos.motivo.sem_espaco": "Aqui não cabe.",
+ "veiculos.motivo.nao_segue": "Só alguém do seu grupo faz isso.",
+ "veiculos.motivo.ja_dirige": "Já está num veículo.",
+ "veiculos.motivo.sem_garagem": "Marque uma garagem antes.",
+ "veiculos.motivo.longe_npc": "A pessoa está longe demais.",
+ "veiculos.motivo.nao_anda": "Isso não sai do lugar.",
+ "veiculos.motivo.seco": "Não tem combustível.",
+ "veiculos.motivo.ja_na_garagem": "Já está na garagem.",
+ "veiculos.motivo.falta_ferramenta": "Falta {ferramenta}.",
+ "veiculos.motivo.falta_material": "Falta {item}.",
+ "veiculos.motivo.falta_material_n": "Falta {item}: precisa de {n}, tem {tem}.",
+ "veiculos.motivo.sem_peca_aqui": "Este não usa essa peça.",
+ "veiculos.motivo.falta_peca": "Falta {item}.",
+ "veiculos.motivo.peca_pior": "A que está no lugar é melhor.",
+ "veiculos.motivo.nao_sai": "Essa não sai inteira.",
+ "veiculos.motivo.ja_tirada": "Já tiraram.",
+ "veiculos.motivo.sem_conserto": "Essa não tem conserto, só troca.",
+ "veiculos.motivo.gambiarra_nao_melhora": "Gambiarra não melhora mais que isso.",
+ "veiculos.motivo.conserto_nao_melhora": "Melhor que isso, só peça nova.",
+ "veiculos.motivo.tem_gente": "Tem alguém no banco.",
+ "veiculos.motivo.solte_cavalo": "Solte o cavalo antes.",
+ "veiculos.motivo.radiador_furado": "O radiador não segura água.",
+ "veiculos.motivo.radiador_quente": "Está fervendo. Espere esfriar.",
+ "veiculos.motivo.falta_agua": "Falta água.",
+ "veiculos.motivo.radiador_cheio": "O radiador está cheio.",
+ "veiculos.motivo.falta_vasilha": "Falta vasilha: galão, balde ou garrafa vazia.",
+ "veiculos.motivo.tambor_seco": "O tambor está seco.",
+ "veiculos.motivo.sem_nome": "Este carro ainda não tem nome.",
+ "veiculos.motivo.batizou": "este carro agora tem nome",
+ "veiculos.motivo.perdeu_batizado": "perdi o carro que me levava",
+ "veiculos.motivo.vasilha_ocupada": "Tem outra coisa na vasilha.",
+ "veiculos.motivo.vasilha_cheia": "A vasilha está cheia.",
+ "veiculos.motivo.falta_combustivel": "Falta combustível na mão. Procure em posto, tambor de oficina ou tanque de carro parado.",
+ "veiculos.motivo.tanque_cheio": "O tanque está cheio.",
+ "veiculos.motivo.tanque_vazio": "O tanque está vazio.",
+ "veiculos.motivo.bomba_seca": "Dessa bomba não sai mais nada.",
+ "veiculos.motivo.carro_longe_bomba": "O carro está longe da bomba.",
+ "veiculos.motivo.barco_seco": "O barco está seco.",
+ "veiculos.motivo.nao_puxa": "Não dá para rebocar assim.",
+ "veiculos.motivo.pesado_demais": "Pesado demais.",
+ "veiculos.motivo.ja_reboca": "Já está puxando outro.",
+ "veiculos.motivo.ja_rebocado": "Já está preso na corda.",
+ "veiculos.motivo.engate_longe": "A traseira de um está longe da frente do outro.",
+ "veiculos.motivo.falta_corda": "Falta corda ou corrente.",
+ "veiculos.motivo.sem_reboque": "Não tem nada na corda.",
+ "veiculos.motivo.sem_roda": "Falta roda.",
+ "veiculos.motivo.ja_na_agua": "Já está na água.",
+ "veiculos.motivo.nao_empurra": "Você não está empurrando nada.",
+ "veiculos.motivo.em_pe": "Já está em pé.",
+ "veiculos.motivo.nao_atolado": "Não está atolado.",
+ "veiculos.motivo.falta_calco": "Falta tábua, papelão, pedra ou galho.",
+ "veiculos.motivo.ja_atrelado": "Já tem um atrelado.",
+ "veiculos.motivo.sem_arreio": "O arreio arrebentou.",
+ "veiculos.motivo.falta_cavalo": "Não tem cavalo por perto.",
+ "veiculos.motivo.cavalo_longe": "O cavalo está longe.",
+ "veiculos.motivo.cavalo_arisco": "Ele não deixa chegar perto.",
+ "veiculos.motivo.sem_cavalo": "Não tem cavalo atrelado.",
+ "veiculos.motivo.ja_tem_modulo": "Já tem.",
+ "veiculos.motivo.pequeno_demais": "Pequeno demais para isso.",
+ "veiculos.motivo.pegou": "o motor pegou",
+ "veiculos.motivo.batida": "a batida",
+ "veiculos.motivo.gente": "atropelei uma pessoa",
+ "veiculos.motivo.atropelo": "o barulho de um corpo no capô",
+ "veiculos.motivo.cadaver": "um morto no banco",
+ "veiculos.motivo.surpresa": "o que saiu do porta-malas",
+ "veiculos.motivo.matou_preso": "matei quem estava preso no cinto",
+ "veiculos.causa.batida": "batida ({veiculo})",
+ "veiculos.causa.barranco": "queda com o carro",
+ "veiculos.causa.fogo": "fogo no carro",
+ "veiculos.causa.queda": "queda ({veiculo})",
+ "veiculos.causa.pulou": "pulou do carro andando",
+ "veiculos.causa.vidro": "vidro do carro",
+ "veiculos.causa.oficina": "a ferramenta escapou",
+ "veiculos.aviso.parou": "Você parou no meio.",
+ "veiculos.aviso.garagem": "Garagem marcada.",
+ "veiculos.aviso.vai_levar": "{nome} vai levar assim que a rua acalmar: {veiculo}.",
+ "veiculos.aviso.levar_chegou": "{nome} deixou na garagem: {veiculo}.",
+ "veiculos.aviso.levar_bateu": "{nome} chegou à garagem com a frente amassada e sangue no capô: {veiculo}.",
+ "veiculos.aviso.levar_falhou": "{nome} desistiu. O carro não chega até lá.",
+ "veiculos.cronica.pegou": [
+  "O motor pegou: {veiculo}.",
+  "Tirei do lugar um veículo morto: {veiculo}."
+ ],
+ "veiculos.cronica.bateu": [
+  "Bati: {veiculo}.",
+  "Uma batida feia: {veiculo}."
+ ],
+ "veiculos.cronica.matou_gente": [
+  "Atropelei uma pessoa viva. Não parei a tempo.",
+  "Tinha alguém na frente do carro. Era gente."
+ ],
+ "veiculos.cronica.casa": [
+  "Pus cama num veículo: {veiculo}. Agora a casa anda."
+ ],
+ "veiculos.partida.pegou": [
+  "Pegou.",
+  "Pegou de novo.",
+  "O motor respondeu."
+ ],
+ "veiculos.partida.pegou_primeira": [
+  "Pegou. O barulho atravessa a rua inteira.",
+  "Tossiu, engasgou e pegou. Todo mundo ouviu.",
+  "O motor ligou. Faz semanas que nada nesta rua faz esse som."
+ ],
+ "veiculos.partida.sem_bateria": [
+  "Só um estalo.",
+  "A chave gira e não acontece nada.",
+  "Nem a luz do painel acende."
+ ],
+ "veiculos.partida.fraca": [
+  "Gira devagar, sem força.",
+  "O arranque geme e morre. É bateria.",
+  "Quase. A bateria não empurra."
+ ],
+ "veiculos.partida.motor_morto": [
+  "O motor nem mexe. Travou.",
+  "Um baque seco lá dentro. Esse motor acabou."
+ ],
+ "veiculos.partida.motor": [
+  "Pega, bate feio e apaga.",
+  "O motor treme todo e desiste."
+ ],
+ "veiculos.partida.seco": [
+  "Gira, gira, e não tem o que queimar.",
+  "O ponteiro está no fundo. Seco."
+ ],
+ "veiculos.partida.molhado": [
+  "Entrou água. Precisa secar.",
+  "Gargareja. Tem água lá dentro."
+ ],
+ "veiculos.partida.velas": [
+  "Gira bem e não dá faísca.",
+  "Cheiro de combustível cru. As velas não queimam."
+ ],
+ "veiculos.partida.frio": [
+  "Etanol e manhã fria. Vai ter que insistir.",
+  "Está frio demais para o álcool. Mais uma vez."
+ ],
+ "veiculos.partida.velho": [
+  "Tosse. O combustível passou do ponto.",
+  "Cheira a verniz. Esse tanque está velho."
+ ],
+ "veiculos.partida.agua": [
+  "Engasga. Tem água nesse combustível.",
+  "Pipoca e apaga. Batizaram isso."
+ ],
+ "veiculos.partida.errado": [
+  "Não é isso que ele queima.",
+  "Fuma e apaga. Puseram o combustível errado."
+ ],
+ "veiculos.partida.tosse": [
+  "Tossiu e não pegou.",
+  "Quase.",
+  "Mais uma vez."
+ ],
+ "veiculos.partida.nada": [
+  "Quase pegou.",
+  "De novo."
+ ],
+ "veiculos.morre.seco": [
+  "O motor apagou. Acabou o combustível.",
+  "Engasgou duas vezes e morreu. Tanque seco."
+ ],
+ "veiculos.morre.morreu": [
+  "Morreu.",
+  "O motor apagou sozinho.",
+  "Apagou. Agora não."
+ ],
+ "veiculos.morre.agua": [
+  "O motor engoliu água.",
+  "Um tranco e silêncio. Entrou água."
+ ],
+ "veiculos.morre.batida": [
+  "O motor apagou na pancada.",
+  "Apagou com a batida."
+ ],
+ "veiculos.morre.fundiu": [
+  "Um estouro, óleo no chão e silêncio. Fundiu.",
+  "O motor travou de vez. Fundiu."
+ ],
+ "veiculos.morre.quente": [
+  "Apagou de tão quente."
+ ],
+ "veiculos.morre.nada": [
+  "Apagou."
+ ],
+ "veiculos.engasga.motor": [
+  "O motor falha.",
+  "Bate um pino lá dentro.",
+  "Perdeu força de repente."
+ ],
+ "veiculos.engasga.velas": [
+  "Um cilindro não está queimando.",
+  "Falha. Pode ser vela."
+ ],
+ "veiculos.engasga.agua": [
+  "Pipoca. Tem água no tanque.",
+  "Engasga a cada subida."
+ ],
+ "veiculos.engasga.errado": [
+  "Fumaça preta. Combustível errado.",
+  "Ele não queima isso direito."
+ ],
+ "veiculos.engasga.velho": [
+  "O combustível velho não rende.",
+  "Tosse como quem fuma há anos."
+ ],
+ "veiculos.engasga.seco": [
+  "Está nas últimas gotas."
+ ],
+ "veiculos.engasga.molhado": [
+  "Ainda tem água lá dentro."
+ ],
+ "veiculos.engasga.nada": [
+  "Falhou."
+ ],
+ "veiculos.sinal.motor": [
+  "O motor está batendo diferente. Melhor parar e olhar.",
+  "Tem um grilo no motor que não tinha."
+ ],
+ "veiculos.sinal.radiador": [
+  "Cheiro doce de água quente. O radiador não vai longe.",
+  "Tem água pingando debaixo do painel."
+ ],
+ "veiculos.sinal.bateria": [
+  "As luzes do painel estão piscando.",
+  "A luz da bateria acendeu e não apaga."
+ ],
+ "veiculos.sinal.velas": [
+  "Deu uma engasgada. As velas estão no fim.",
+  "Está soluçando na subida. Vela ruim."
+ ],
+ "veiculos.sinal.freio": [
+  "O pedal do freio está chiando.",
+  "O freio está pegando cada vez mais embaixo."
+ ],
+ "veiculos.sinal.tanque": [
+  "Está cheirando a combustível aqui dentro.",
+  "Tem um pingo escuro onde parei."
+ ],
+ "veiculos.sinal.pneu": [
+  "Um pneu está fazendo barulho. Está careca.",
+  "O volante está tremendo. É pneu."
+ ],
+ "veiculos.sinal.farol": [
+  "Um dos faróis está falhando."
+ ],
+ "veiculos.sinal.corrente": [
+  "A corrente está estalando.",
+  "A corrente está frouxa."
+ ],
+ "veiculos.quebra.motor": [
+  "Um barulho novo no motor. Não é bom.",
+  "Algo se soltou lá dentro."
+ ],
+ "veiculos.quebra.radiador": [
+  "Vapor no capô. O radiador abriu.",
+  "A mangueira do radiador foi embora."
+ ],
+ "veiculos.quebra.bateria": [
+  "As luzes do painel caíram.",
+  "A bateria não segura mais carga."
+ ],
+ "veiculos.quebra.velas": [
+  "Começou a falhar.",
+  "Perdeu um cilindro."
+ ],
+ "veiculos.quebra.freio": [
+  "O pedal afundou.",
+  "O freio ficou comprido."
+ ],
+ "veiculos.quebra.tanque": [
+  "Cheiro forte de combustível. Está vazando.",
+  "Uma trilha escura vai ficando para trás."
+ ],
+ "veiculos.quebra.pneu": [
+  "O pneu foi.",
+  "O carro puxa para o lado. Pneu."
+ ],
+ "veiculos.quebra.farol": [
+  "Um farol apagou."
+ ],
+ "veiculos.quebra.corrente": [
+  "A corrente pulou."
+ ],
+ "veiculos.frase.pneu_furou": [
+  "Um estouro e o carro puxa para o lado.",
+  "Pneu furado.",
+  "O aro bate no chão."
+ ],
+ "veiculos.frase.vidro_estourou": [
+  "O vidro caiu no meu colo.",
+  "Estilhaço por todo lado.",
+  "O vidro estourou. Agora entra tudo: vento, chuva, mão."
+ ],
+ "veiculos.frase.batida_longe": [
+  "Metal batendo, não muito longe.",
+  "Alguma coisa pesada acabou de bater."
+ ],
+ "veiculos.frase.pancada": [
+  "Bati a testa.",
+  "Os dentes bateram.",
+  "Isso amassou."
+ ],
+ "veiculos.frase.batida_cinto": [
+  "O cinto me segurou. Dói para respirar.",
+  "O cinto cortou o ombro. Mas estou no banco."
+ ],
+ "veiculos.frase.batida_sem_cinto": [
+  "Bati a cara no volante.",
+  "Fui parar no painel. Sangue no olho.",
+  "Eu devia ter posto o cinto."
+ ],
+ "veiculos.frase.atropelou_gente": [
+  "Era gente.",
+  "Gritou antes de bater. Eles não gritam assim.",
+  "Não. Não era um deles."
+ ],
+ "veiculos.frase.primeiro_atropelo": [
+  "O corpo passou por baixo inteiro. Senti pelo volante.",
+  "O som é de saco molhado. Não paro. Não consigo parar."
+ ],
+ "veiculos.frase.atropelo": [
+  "O limpador só espalha.",
+  "Mais um.",
+  "Ficou um dedo no capô.",
+  "Tem cabelo na grade.",
+  "O carro inteiro cheira a eles."
+ ],
+ "veiculos.frase.por_cima": [
+  "Subiu, desceu. Alguma coisa quebrou embaixo.",
+  "A roda patinou em carne.",
+  "Passei por cima. Ainda mexe."
+ ],
+ "veiculos.frase.por_cima_morto": [
+  "Tinha um corpo no asfalto. Agora tem menos.",
+  "A roda passou por alguém que já estava morto. Eu acho."
+ ],
+ "veiculos.frase.quebra_mola": [
+  "Quebra-mola. Voou tudo.",
+  "Bati o fundo no quebra-mola."
+ ],
+ "veiculos.frase.buraco": [
+  "Buraco. O volante quase foi embora.",
+  "Essa rua já era ruim antes."
+ ],
+ "veiculos.frase.achou_chave": [
+  "Uma chave com chaveiro gasto ({veiculo}).",
+  "Achei a chave ({veiculo})."
+ ],
+ "veiculos.frase.alarme": [
+  "O alarme. A rua inteira ouviu.",
+  "Disparou. Eles vão vir.",
+  "Cala a boca, cala a boca."
+ ],
+ "veiculos.frase.bateria_acabou": [
+  "As luzes foram morrendo até sumir.",
+  "Acabou a bateria."
+ ],
+ "veiculos.frase.bate_na_mala": [
+  "Tem alguma coisa batendo no porta-malas.",
+  "Três batidas, por dentro da lataria. Pausa. Três batidas.",
+  "O carro balança sozinho."
+ ],
+ "veiculos.frase.preso_geme": [
+  "O cinto ainda prende aquilo no banco.",
+  "Ele me viu pelo vidro. Não sabe abrir a porta.",
+  "As unhas raspam o vidro por dentro."
+ ],
+ "veiculos.frase.preso_dentro": [
+  "Tem um deles aqui dentro, preso no cinto.",
+  "Ele estica o braço por cima do banco.",
+  "O cinto está rasgando."
+ ],
+ "veiculos.frase.preso_agarra": [
+  "Ele me pegou.",
+  "Os dedos fecharam na minha roupa."
+ ],
+ "veiculos.frase.preso_soltou": [
+  "O cinto arrebentou.",
+  "Ele se soltou."
+ ],
+ "veiculos.frase.surpresa": [
+  "Estava ali dentro no escuro esse tempo todo.",
+  "A tampa subiu sozinha.",
+  "Alguém trancou isso aí de propósito."
+ ],
+ "veiculos.frase.mala_vazia": [
+  "Vazio. Só o estepe e cheiro de mofo.",
+  "Nada. Já passaram por aqui."
+ ],
+ "veiculos.frase.cadaver_do_lado": [
+  "O morto do lado balança a cabeça em cada curva.",
+  "Tento não olhar para o banco do lado.",
+  "O cheiro entrou no estofado.",
+  "Ele parece ouvir."
+ ],
+ "veiculos.frase.tirou_corpo": [
+  "Desculpa.",
+  "Estava grudado no banco.",
+  "Pesa mais do que parece."
+ ],
+ "veiculos.frase.chave_no_morto": [
+  "A chave estava no bolso dele.",
+  "Dedos duros em volta da chave. Tive que abrir um por um."
+ ],
+ "veiculos.frase.chave_no_quebra_sol": [
+  "A chave estava no quebra-sol.",
+  "Debaixo do tapete. Muita gente fazia isso.",
+  "No porta-luvas, embaixo do manual."
+ ],
+ "veiculos.frase.revistou": [
+  "Porta-luvas, tapete, embaixo do banco.",
+  "A vida de alguém cabia num porta-luvas."
+ ],
+ "veiculos.frase.revistou_nada": [
+  "Nada que preste.",
+  "Papel de bala e recibo. Mais nada."
+ ],
+ "veiculos.frase.chave_ignicao": [
+  "A chave está na ignição.",
+  "Largaram a chave aqui. Saíram correndo."
+ ],
+ "veiculos.frase.sem_chave": [
+  "Falta a chave.",
+  "Sem chave. Pode estar por perto, no bolso de alguém."
+ ],
+ "veiculos.frase.sentou": [
+  "O banco ainda está na altura de outra pessoa.",
+  "Cheira a mofo e a cachorro.",
+  "Tem uma cadeirinha de criança atrás. Vazia."
+ ],
+ "veiculos.frase.casa_rodas": [
+  "Dá para morar aqui, se precisar."
+ ],
+ "veiculos.frase.pulou": [
+  "Rolei no chão. Perdi pele.",
+  "O asfalto me pegou."
+ ],
+ "veiculos.frase.caiu_moto": [
+  "Caí. A perna arde.",
+  "O asfalto comeu a calça e a pele.",
+  "Fui para um lado, a moto para o outro."
+ ],
+ "veiculos.frase.caiu_capacete": [
+  "O capacete rachou. Era a minha cabeça.",
+  "Bati a cabeça. O capacete aguentou."
+ ],
+ "veiculos.frase.cortou_mao": [
+  "Cortei a mão no vidro.",
+  "Devia ter enrolado um pano na mão."
+ ],
+ "veiculos.frase.porta_resistiu": [
+  "Não cedeu.",
+  "Entortou e não abriu."
+ ],
+ "veiculos.frase.porta_cedeu": [
+  "Abriu.",
+  "A trava cedeu."
+ ],
+ "veiculos.frase.direta_falhou": [
+  "Nada. Tento de novo.",
+  "Não é esse fio."
+ ],
+ "veiculos.frase.direta_faisca": [
+  "Faísca. Queimou alguma coisa.",
+  "Levei um choque e o cheiro é de plástico queimado."
+ ],
+ "veiculos.frase.direta_pegou": [
+  "O painel acendeu.",
+  "Pronto. Não precisa mais de chave."
+ ],
+ "veiculos.frase.matou_preso": [
+  "Parou. Ainda estava de aliança.",
+  "Acabou. O cinto continua segurando.",
+  "Alguém devia ter feito isso antes."
+ ],
+ "veiculos.frase.machucou_mao": [
+  "A chave escapou e levou a pele junto.",
+  "Esmaguei o dedo."
+ ],
+ "veiculos.frase.servico_ruim": [
+  "Ficou torto.",
+  "Acho que piorei."
+ ],
+ "veiculos.frase.radiador_seco": [
+  "Radiador no lugar. Agora falta água."
+ ],
+ "veiculos.frase.desmanchou": [
+  "Era um carro. Agora é um monte de ferro.",
+  "Sobrou o que presta."
+ ],
+ "veiculos.frase.combustivel_errado": [
+  "Isso não é o que ele queima.",
+  "Vai dar problema."
+ ],
+ "veiculos.frase.combustivel_velho": [
+  "Cheira a verniz. Está velho.",
+  "Passou do tempo. Talvez ainda queime."
+ ],
+ "veiculos.frase.combustivel_aguado": [
+  "Tem água misturada.",
+  "Batizado. Até no fim do mundo."
+ ],
+ "veiculos.frase.engoliu": [
+  "Engoli gasolina.",
+  "Desceu queimando. Vou vomitar."
+ ],
+ "veiculos.frase.sifonou": [
+  "Veio.",
+  "O tanque de um morto enche o meu."
+ ],
+ "veiculos.frase.bomba_tem": ["Ainda tem: {lista}.", "No visor: {lista}."],
+ "veiculos.frase.bomba_tem_sem_vasilha": ["Ainda tem: {lista}. Preciso de um galão ou do carro aqui do lado.", "Tem {lista}. Falta onde pôr: galão, balde ou garrafa vazia."],
+ "veiculos.aviso.seco": "Tanque seco. Procure em posto, tambor de oficina ou tanque de carro parado.",
+ "veiculos.frase.tambor": ["Ainda tem lá dentro.", "Cheiro forte. Serve."],
+ "veiculos.frase.tambor_acabou": ["Virei o tambor até a última gota.", "Secou. Esse não enche mais nada."],
+ "veiculos.frase.batizou": ["Três vezes fora e três vezes de volta. Vou chamar de {nome}.", "Já me trouxe para casa três vezes. {nome}. É esse o nome.", "Coisa que salva a gente merece nome. {nome}."],
+ "veiculos.frase.perdeu_batizado": ["{nome} não volta mais.", "Acabou, {nome}. Obrigado."],
+ "veiculos.cronica.batizou": ["Dei nome a um carro: {nome} ({veiculo})."],
+ "veiculos.cronica.perdeu_batizado": ["Perdi {nome}, o carro que me trazia para casa."],
+ "veiculos.batismo.carro": ["Caramelo", "Teimoso", "Jurema", "Bem-te-vi", "Sobrevida", "Dona Zefa", "Azarão", "Milagre", "Severino", "Ferrugem", "Guará", "Cansado"],
+ "veiculos.batismo.pesado": ["Baleia", "Jamanta", "Tia Nena", "Trovão", "Boiadeiro", "Casa Velha", "Muralha", "Sertanejo"],
+ "veiculos.batismo.moto": ["Mosquito", "Marimbondo", "Pé de Vento", "Cabrita", "Fiapo", "Sabiá"],
+ "veiculos.batismo.trator": ["Boi Bravo", "Seu Tonho", "Mandioca"],
+ "veiculos.batismo.barco": ["Saudade", "Maré Mansa"],
+ "veiculos.frase.bomba_seca": [
+  "A alavanca sobe e desce no seco.",
+  "Só ar."
+ ],
+ "veiculos.frase.bomba_acabou": [
+  "Chupou o fundo do tanque. Acabou."
+ ],
+ "veiculos.frase.bombeou_luz": ["A bomba ainda tem luz. Encheu num instante.", "O visor contou os litros. Ninguém cobrou."],
+ "veiculos.frase.bombeou": [
+  "Braço doendo. Mas encheu.",
+  "Foi. O barulho da bomba dá para ouvir da esquina."
+ ],
+ "veiculos.frase.vaza_combustivel": [
+  "Cheiro de combustível. Está pingando.",
+  "O tanque está furado."
+ ],
+ "veiculos.frase.ferveu": [
+  "O ponteiro está no vermelho.",
+  "Vapor saindo do capô. Tem que parar."
+ ],
+ "veiculos.frase.pegou_fogo": [
+  "Fogo. Sai. Sai.",
+  "Tem fogo no capô."
+ ],
+ "veiculos.frase.fogo_fora": [
+  "Pegou fogo.",
+  "O carro está queimando."
+ ],
+ "veiculos.frase.entrou_agua": [
+  "Água entrando pela porta.",
+  "Meu pé está molhado."
+ ],
+ "veiculos.frase.afunda": [
+  "Está afundando. Sai daqui.",
+  "A água chegou no banco."
+ ],
+ "veiculos.frase.engatou": [
+  "Amarrado.",
+  "A corda está firme. Devagar na saída."
+ ],
+ "veiculos.frase.corda_arrebentou": [
+  "A corda arrebentou.",
+  "Estalou e foi embora."
+ ],
+ "veiculos.frase.corrente_arrebentou": [
+  "A corrente partiu."
+ ],
+ "veiculos.frase.calcou": [
+  "Calço no lugar. Agora sai devagar."
+ ],
+ "veiculos.frase.atrelou": [
+  "Ele aceitou o arreio.",
+  "O cavalo bufa, mas deixa."
+ ],
+ "veiculos.frase.cavalo_nervoso": [
+  "O cavalo sentiu o cheiro deles.",
+  "Ele está de orelha para trás."
+ ],
+ "veiculos.frase.cavalo_disparou": [
+  "O cavalo disparou.",
+  "Não obedece. Segura."
+ ],
+ "veiculos.frase.cavalo_morreu": [
+  "O cavalo caiu no arreio."
+ ],
+ "veiculos.frase.cansou_bike": [
+  "As pernas não vão mais.",
+  "Peito queimando. Preciso parar de pedalar."
+ ],
+ "veiculos.frase.cansou_remo": [
+  "O braço não vai mais.",
+  "As mãos abriram em bolha."
+ ],
+ "veiculos.frase.sem_folego_empurrar": [
+  "Não aguento mais empurrar."
+ ],
+ "veiculos.frase.empurra_nada": [
+  "Não sai do lugar.",
+  "É pesado demais para mim."
+ ],
+ "veiculos.frase.empurra_atolado": [
+  "Está enterrado no barro. Precisa de calço."
+ ],
+ "veiculos.frase.virou_casa": [
+  "Agora dá para dormir com a porta trancada.",
+  "Ficou parecendo casa. Quase."
+ ],
+ "veiculos.frase.instalou": [
+  "Ficou firme.",
+  "Feio. Aguenta."
+ ],
+ "veiculos.painel.vai_quebrar": "Vai falhar: {peca}",
+ "veiculos.painel.seco": "Tanque seco",
+ "veiculos.painel.reserva": "Na reserva",
+ "veiculos.painel.quente": "Esquentando",
+ "veiculos.painel.fervendo": "Fervendo",
+ "veiculos.painel.bateria": "Bateria fraca",
+ "veiculos.painel.combustivel_ruim": "Combustível ruim",
+ "veiculos.painel.pneu": "Pneu murcho",
+ "veiculos.painel.atolado": "Atolado",
+ "veiculos.painel.solto": "Freio de mão solto",
+ "veiculos.painel.barco_agua": "Entrando água",
+ "veiculos.painel.reboca": "Puxando reboque",
+ "veiculos.leitura.queimado": "Queimou até o aro. Não tem o que aproveitar além do ferro.",
+ "veiculos.leitura.faltam": "Falta: {pecas}.",
+ "veiculos.leitura.murcho": "Um pneu no chão.",
+ "veiculos.leitura.murchos": "{n} pneus no chão.",
+ "veiculos.leitura.chave_ignicao": "A chave ficou na ignição.",
+ "veiculos.leitura.chave_dono": "Sem chave. Quem dirigia não deve ter ido longe.",
+ "veiculos.leitura.chave_quartel": "Sem chave. A tropa guardava as chaves na barraca, no bloqueio.",
+ "veiculos.leitura.chave_casa": "Sem chave. Parado na porta: o dono morava por aqui.",
+ "veiculos.leitura.chave_cabine": "Sem chave à vista. Tem gente que escondia no carro.",
+ "veiculos.leitura.chave_sumiu": "A chave não está em lugar nenhum.",
+ "veiculos.leitura.motor_morto": "O motor travou. Só trocando.",
+ "veiculos.leitura.motor_ruim": "O motor bate, mas talvez ande.",
+ "veiculos.leitura.motor_vai": "O motor parece inteiro.",
+ "veiculos.leitura.tanque_fura": "Tem uma mancha embaixo do tanque.",
+ "veiculos.leitura.combustivel_velho": "O combustível tem uns {dias} dias. Está passando do ponto.",
+ "veiculos.leitura.tanque_seco": "O tanque está seco.",
+ "veiculos.leitura.bateria_morta": "A bateria morreu.",
+ "veiculos.leitura.mala_mexe": "O porta-malas mexeu.",
+ "veiculos.leitura.preso": "Tem um deles dentro, preso no cinto.",
+ "veiculos.leitura.cadaver": "Tem um morto no banco.",
+ "veiculos.historia.abandonado": [
+  "Mofo no volante e folha seca no para-brisa.",
+  "Largaram no meio da pista, com a porta encostada.",
+  "Cadeirinha de criança atrás, com o cinto fechado.",
+  "Um bilhete no painel, ilegível de tanta umidade.",
+  "Malas no banco de trás. Iam para algum lugar.",
+  "O banco do motorista está todo arranhado por dentro.",
+  "O para-brisa tem uma marca de testa.",
+  "Terço no retrovisor e sangue seco no volante."
+ ],
+ "veiculos.historia.estacionado": [
+  "Bem estacionado, vidro fechado, poeira grossa.",
+  "O dono estacionou direito. Achava que ia voltar.",
+  "Tem um recado no limpador: \"volto já\".",
+  "Vaga de sempre, dono que não veio mais.",
+  "Alguém passou o dedo no vidro sujo e escreveu um nome."
+ ],
+ "veiculos.historia.inteiro": [
+  "Está inteiro. Isso não é sorte, alguém cuidava.",
+  "Poeira fina e nenhum arranhão. Esquisito.",
+  "Lavado faz pouco. Pouco para os tempos de hoje.",
+  "Alguém guardou este para fugir e não fugiu."
+ ],
+ "veiculos.historia.batido": [
+  "A frente entrou no motor. O volante entrou em alguém.",
+  "Bateu em cheio. O cinto está cortado a faca.",
+  "Marcas de freio que não adiantaram.",
+  "Tem cabelo preso na trinca do vidro.",
+  "Bateu fugindo. Dá para ver de quê pelas mãos na porta."
+ ],
+ "veiculos.historia.saqueado": [
+  "Abriram tudo e levaram o que prestava.",
+  "Porta-luvas no chão, banco rasgado.",
+  "Já passaram aqui, e com pressa."
+ ],
+ "veiculos.historia.depenado": [
+  "Em cima de tijolo. Levaram até o espelho.",
+  "Só a casca. Depenaram com calma.",
+  "Desmancharam aqui mesmo, na rua."
+ ],
+ "veiculos.historia.queimado": [
+  "Queimou com alguém dentro. As mãos ainda estão no volante.",
+  "Queimou até o aro. O asfalto derreteu embaixo.",
+  "Os botões do banco fundiram num corpo."
+ ],
+ "veiculos.estado.motor.sem": [
+  "O vão do motor está vazio."
+ ],
+ "veiculos.estado.motor.morta": [
+  "Travado. Esse acabou.",
+  "Fundido. Óleo queimado por todo lado."
+ ],
+ "veiculos.estado.motor.pessima": [
+  "Bate, vaza e cheira mal."
+ ],
+ "veiculos.estado.motor.ruim": [
+  "Falha e perde força."
+ ],
+ "veiculos.estado.motor.gasta": [
+  "Rodado, mas gira."
+ ],
+ "veiculos.estado.motor.boa": [
+  "Redondo."
+ ],
+ "veiculos.estado.radiador.sem": [
+  "Levaram o radiador."
+ ],
+ "veiculos.estado.radiador.morta": [
+  "Aberto de fora a fora."
+ ],
+ "veiculos.estado.radiador.pessima": [
+  "Pinga por três lugares."
+ ],
+ "veiculos.estado.radiador.ruim": [
+  "Tem furo. Vai ferver."
+ ],
+ "veiculos.estado.radiador.gasta": [
+  "Velho, segura a água."
+ ],
+ "veiculos.estado.radiador.boa": [
+  "Segura bem."
+ ],
+ "veiculos.estado.radiador.seco": [
+  "Inteiro, mas seco."
+ ],
+ "veiculos.estado.bateria.sem": [
+  "Só sobraram os cabos."
+ ],
+ "veiculos.estado.bateria.morta": [
+  "Estufada e vazando."
+ ],
+ "veiculos.estado.bateria.pessima": [
+  "Quase não segura carga."
+ ],
+ "veiculos.estado.bateria.ruim": [
+  "Segura pouca carga."
+ ],
+ "veiculos.estado.bateria.gasta": [
+  "Usada. Ainda gira."
+ ],
+ "veiculos.estado.bateria.boa": [
+  "Boa."
+ ],
+ "veiculos.estado.bateria.descarregada": [
+  "Descarregada.",
+  "Sem carga nenhuma."
+ ],
+ "veiculos.estado.velas.sem": [
+  "Levaram as velas."
+ ],
+ "veiculos.estado.velas.morta": [
+  "Queimadas."
+ ],
+ "veiculos.estado.velas.pessima": [
+  "Pretas de carvão."
+ ],
+ "veiculos.estado.velas.ruim": [
+  "Falham."
+ ],
+ "veiculos.estado.velas.gasta": [
+  "Gastas, dão faísca."
+ ],
+ "veiculos.estado.velas.boa": [
+  "Limpas."
+ ],
+ "veiculos.estado.corrente.sem": [
+  "Sem corrente."
+ ],
+ "veiculos.estado.corrente.morta": [
+  "Arrebentada."
+ ],
+ "veiculos.estado.corrente.pessima": [
+  "Ferrugem pura."
+ ],
+ "veiculos.estado.corrente.ruim": [
+  "Frouxa, pula."
+ ],
+ "veiculos.estado.corrente.gasta": [
+  "Seca, mas roda."
+ ],
+ "veiculos.estado.corrente.boa": [
+  "Esticada e com graxa."
+ ],
+ "veiculos.estado.freio.sem": [
+  "Sem freio."
+ ],
+ "veiculos.estado.freio.morta": [
+  "O pedal vai até o fundo."
+ ],
+ "veiculos.estado.freio.pessima": [
+  "Freia quando quer."
+ ],
+ "veiculos.estado.freio.ruim": [
+  "Demora a segurar."
+ ],
+ "veiculos.estado.freio.gasta": [
+  "Range, mas segura."
+ ],
+ "veiculos.estado.freio.boa": [
+  "Segura firme."
+ ],
+ "veiculos.estado.tanque.sem": [
+  "Sem tanque."
+ ],
+ "veiculos.estado.tanque.morta": [
+  "Rasgado."
+ ],
+ "veiculos.estado.tanque.pessima": [
+  "Vaza sem parar."
+ ],
+ "veiculos.estado.tanque.ruim": [
+  "Tem furo."
+ ],
+ "veiculos.estado.tanque.gasta": [
+  "Amassado, não vaza."
+ ],
+ "veiculos.estado.tanque.boa": [
+  "Inteiro."
+ ],
+ "veiculos.estado.pneu.sem": [
+  "Sem roda. Está no tijolo.",
+  "Levaram a roda."
+ ],
+ "veiculos.estado.pneu.morta": [
+  "Murcho no aro.",
+  "Rasgado."
+ ],
+ "veiculos.estado.pneu.pessima": [
+  "Lona aparecendo."
+ ],
+ "veiculos.estado.pneu.ruim": [
+  "Careca."
+ ],
+ "veiculos.estado.pneu.gasta": [
+  "Meia-vida."
+ ],
+ "veiculos.estado.pneu.boa": [
+  "Tem borracha ainda."
+ ],
+ "veiculos.estado.pneu_leve.sem": [
+  "Sem roda."
+ ],
+ "veiculos.estado.pneu_leve.morta": [
+  "Murcho."
+ ],
+ "veiculos.estado.pneu_leve.pessima": [
+  "Rachado."
+ ],
+ "veiculos.estado.pneu_leve.ruim": [
+  "Careca."
+ ],
+ "veiculos.estado.pneu_leve.gasta": [
+  "Gasto."
+ ],
+ "veiculos.estado.pneu_leve.boa": [
+  "Cheio."
+ ],
+ "veiculos.estado.roda.sem": [
+  "Sem roda."
+ ],
+ "veiculos.estado.roda.morta": [
+  "Partida."
+ ],
+ "veiculos.estado.roda.pessima": [
+  "Raio solto, balança."
+ ],
+ "veiculos.estado.roda.ruim": [
+  "Rachada."
+ ],
+ "veiculos.estado.roda.gasta": [
+  "Gasta."
+ ],
+ "veiculos.estado.roda.boa": [
+  "Firme."
+ ],
+ "veiculos.estado.arreio.sem": [
+  "Sem arreio."
+ ],
+ "veiculos.estado.arreio.morta": [
+  "Arrebentado."
+ ],
+ "veiculos.estado.arreio.pessima": [
+  "Preso por um fio."
+ ],
+ "veiculos.estado.arreio.ruim": [
+  "Couro ressecado."
+ ],
+ "veiculos.estado.arreio.gasta": [
+  "Usado."
+ ],
+ "veiculos.estado.arreio.boa": [
+  "Firme."
+ ],
+ "veiculos.estado.vidro.sem": [
+  "Sem vidro."
+ ],
+ "veiculos.estado.vidro.morta": [
+  "Estilhaçado."
+ ],
+ "veiculos.estado.vidro.pessima": [
+  "Lona no lugar do vidro."
+ ],
+ "veiculos.estado.vidro.ruim": [
+  "Trincado inteiro."
+ ],
+ "veiculos.estado.vidro.gasta": [
+  "Uma trinca no canto."
+ ],
+ "veiculos.estado.vidro.boa": [
+  "Inteiro."
+ ],
+ "veiculos.estado.porta.sem": [
+  "Arrancaram a porta."
+ ],
+ "veiculos.estado.porta.morta": [
+  "Pendurada."
+ ],
+ "veiculos.estado.porta.pessima": [
+  "Presa com arame."
+ ],
+ "veiculos.estado.porta.ruim": [
+  "Empenada."
+ ],
+ "veiculos.estado.porta.gasta": [
+  "Amassada, fecha."
+ ],
+ "veiculos.estado.porta.boa": [
+  "Fecha bem."
+ ],
+ "veiculos.estado.farol.sem": [
+  "Só o buraco."
+ ],
+ "veiculos.estado.farol.morta": [
+  "Quebrado."
+ ],
+ "veiculos.estado.farol.pessima": [
+  "Acende quando quer."
+ ],
+ "veiculos.estado.farol.ruim": [
+  "Trincado, luz torta."
+ ],
+ "veiculos.estado.farol.gasta": [
+  "Embaçado."
+ ],
+ "veiculos.estado.farol.boa": [
+  "Claro."
+ ],
+ "veiculos.estado.casco.sem": [
+  "Sem casco."
+ ],
+ "veiculos.estado.casco.morta": [
+  "Aberto. Não boia."
+ ],
+ "veiculos.estado.casco.pessima": [
+  "Entra água por todo lado."
+ ],
+ "veiculos.estado.casco.ruim": [
+  "Faz água."
+ ],
+ "veiculos.estado.casco.gasta": [
+  "Remendado, seguro."
+ ],
+ "veiculos.estado.casco.boa": [
+  "Seco por dentro."
+ ],
+ "veiculos.estado.remo.sem": [
+  "Sem remo. Só com a mão."
+ ],
+ "veiculos.estado.remo.morta": [
+  "Partido ao meio."
+ ],
+ "veiculos.estado.remo.pessima": [
+  "Rachado."
+ ],
+ "veiculos.estado.remo.ruim": [
+  "Lascado."
+ ],
+ "veiculos.estado.remo.gasta": [
+  "Gasto."
+ ],
+ "veiculos.estado.remo.boa": [
+  "Firme."
+ ],
+ "veiculos.modulo.sirene": "sirene no teto",
+ "veiculos.modulo.armario": "armário",
+ "veiculos.modulo.fogareiro": "fogareiro",
+ "veiculos.opcao.armar_fogareiro": "Armar o fogareiro no chão",
+ "veiculos.opcao.guardar_fogareiro": "Guardar o fogareiro no veículo",
+ "veiculos.fazendo.armar_fogareiro": "Armando o fogareiro",
+ "veiculos.fazendo.guardar_fogareiro": "Guardando o fogareiro",
+ "veiculos.motivo.sem_fogareiro": "Não tem fogareiro neste.",
+ "veiculos.motivo.ja_tem_fogareiro": "Já tem um fogareiro aí dentro.",
+ "veiculos.motivo.fogareiro_quente": "Está aceso.",
+ "veiculos.motivo.fogareiro_ocupado": "Tem panela em cima.",
+ "veiculos.motivo.sem_chao_livre": "Não tem chão livre aqui.",
+ "veiculos.frase.beco_moto": [
+  "O guidão não passa aqui.",
+  "Beco estreito demais para a moto. Só a pé.",
+  "Entalou o guidão na parede. Daqui para a frente, a pé.",
+  "A moto fica. O beco não deixa."
+ ],
+ "veiculos.frase.armou_fogareiro": [
+  "Fogo no chão, porta do carro aberta. Já morei pior.",
+  "Cozinha montada. O cheiro vai longe, isso me preocupa.",
+  "Uma boca de fogo e a lataria nas costas."
+ ],
+  "veiculos.opcao.entrar_com": "{faz}: {estado}",
+  "veiculos.opcao.desvirar": "Desvirar o carro",
+  "veiculos.opcao.forcar_cofre": "Arrombar o cofre",
+  "veiculos.opcao.abrir_cofre": "Abrir o cofre",
+  "veiculos.opcao.busca": "Ligar o farol de busca",
+  "veiculos.opcao.apagar_busca": "Apagar o farol de busca",
+  "veiculos.opcao.arrancar_buzina": "Arrancar o fio da buzina",
+  "veiculos.opcao.sirene_fora": "Ligar a sirene e largar",
+  "veiculos.opcao.sirene_fora_off": "Desligar a sirene",
+  "veiculos.opcao.dormir_dentro": "Dormir trancado aqui",
+  "veiculos.situacao.anda": "só falta dar a partida",
+  "veiculos.situacao.anda_seu": "anda",
+  "veiculos.situacao.chave": "inteiro, falta a chave",
+  "veiculos.situacao.motor": "motor travado, dá para consertar",
+  "veiculos.situacao.bateria": "sem bateria, dá para trocar",
+  "veiculos.situacao.carga": "bateria arriada, troque ou pegue no tranco",
+  "veiculos.situacao.velas": "vela queimada, dá para trocar",
+  "veiculos.situacao.roda": "falta uma roda, dá para pôr",
+  "veiculos.situacao.pneu": "pneu no chão, dá para trocar",
+  "veiculos.situacao.seco": "tanque seco, dá para abastecer",
+  "veiculos.situacao.tombado": "tombado, dá para desvirar",
+  "veiculos.situacao.dois": "{a} e {b}, dá para consertar",
+  "veiculos.situacao.muitos": "{a}, {b} e mais {n}, muito conserto",
+  "veiculos.situacao.morto_queimado": "morto de vez, só a carcaça",
+  "veiculos.situacao.morto_batido": "morto de vez, só serve para peça",
+  "veiculos.situacao.curto_motor": "motor travado",
+  "veiculos.situacao.curto_bateria": "sem bateria",
+  "veiculos.situacao.curto_carga": "bateria arriada",
+  "veiculos.situacao.curto_velas": "vela queimada",
+  "veiculos.situacao.curto_roda": "sem roda",
+  "veiculos.situacao.curto_pneu": "pneu no chão",
+  "veiculos.situacao.curto_seco": "tanque seco",
+  "veiculos.situacao.curto_tombado": "tombado",
+  "veiculos.conserto.motor": "Consertar o motor",
+  "veiculos.conserto.bateria": "Pôr uma bateria",
+  "veiculos.conserto.carga": "Trocar a bateria",
+  "veiculos.conserto.velas": "Trocar a vela",
+  "veiculos.conserto.roda": "Pôr a roda que falta",
+  "veiculos.conserto.pneu": "Trocar o pneu",
+  "veiculos.conserto.seco": "Abastecer",
+  "veiculos.conserto.morto": "Ver se sobrou peça",
+  "veiculos.motivo.vidro_blindado": "Vidro blindado. Não quebra na mão.",
+  "veiculos.motivo.porta_blindada": "Porta blindada. Só com pé de cabra.",
+  "veiculos.motivo.cofre_fechado": "O cofre está trancado.",
+  "veiculos.motivo.falta_para_cofre": "Precisa de pé de cabra ou marreta.",
+  "veiculos.motivo.perda_total": "O motor virou parte da lataria. Esse acabou.",
+  "veiculos.motivo.pesado_desvirar": "Pesado demais para desvirar.",
+  "veiculos.motivo.falta_para_desvirar": "Sozinho, só com pé de cabra de alavanca.",
+  "veiculos.motivo.sem_busca": "Não tem farol de busca.",
+  "veiculos.motivo.buzina_quieta": "A buzina está quieta.",
+  "veiculos.motivo.capotou": "o carro capotando",
+  "veiculos.fazendo.forcar_cofre": "Arrombando o cofre",
+  "veiculos.fazendo.desvirar": "Desvirando o carro",
+  "veiculos.fazendo.arrancar_buzina": "Arrancando o fio da buzina",
+  "veiculos.frase.capotou": ["O mundo virou de lado.", "Chão, céu, chão. Preciso sair daqui.", "Estou de cabeça para baixo. O cinto segurou."],
+  "veiculos.frase.buzina_presa": ["A buzina travou. Todo mundo está ouvindo isso.", "A buzina não para. Preciso arrancar esse fio."],
+  "veiculos.frase.buzina_calou": ["Silêncio. Tarde demais, talvez.", "Calou. Agora é sair daqui."],
+  "veiculos.frase.perda_total": ["O motor entrou na cabine. Esse carro acabou.", "Acabou. Só serve para peça."],
+  "veiculos.frase.busca_cegou": ["A luz pega na cara e eles se perdem.", "Ficam tontos com a luz. Dá uns segundos."],
+  "veiculos.frase.primeiro_carro": ["Esse aqui ainda tem jeito.", "Esse está inteiro. Falta pouco para andar."],
+  "veiculos.frase.cofre_abriu": ["O cofre cedeu. O barulho foi longe.", "Abriu. Meio bairro ouviu."],
+  "veiculos.frase.chave_cofre": ["A chave do cofre estava com o vigilante.", "No cinto dele, a chave do cofre."],
+  "veiculos.frase.desvirou": ["Voltou para as rodas.", "De pé outra vez. Falta ver se anda."],
+  "veiculos.frase.puxaram_da_moto": ["Me puxaram da moto.", "Uma mão no casaco e o chão."],
+  "veiculos.frase.jogado_moto": ["Voei por cima do guidão.", "O asfalto levou um pedaço de mim."],
+  "veiculos.causa.capotou": "capotou com {veiculo}",
+  "veiculos.cronica.capotou": "Capotei com {veiculo} e saí andando.",
+  "veiculos.chave_cofre": "chave do cofre ({veiculo})",
+  "veiculos.historia.jabuti": ["Riscos de unha até a altura do vidro. Nenhum entrou.", "Alguém contou os dias a giz na parede de dentro.", "Seis bancos, cinco capacetes. Um saiu.", "O rádio ainda chia, pedindo posição."],
+  "veiculos.historia.carro_forte": ["Dois vigilantes e um malote. O dinheiro não salvou ninguém.", "A escotilha está marcada de sangue por dentro.", "Prancheta no painel, com a última entrega sem assinar."],
+  "veiculos.historia.caminhao_exercito": ["Lona rasgada de dentro para fora.", "Caixas marcadas para um abrigo que não abriu.", "Botas enfileiradas na caçamba. Só as botas."],
+  "veiculos.historia.onibus_blindado": ["Soldaram chapa, puseram fogão, pintaram VIVOS no teto.", "Trinta nomes a caneta na parede. Doze riscados.", "Colchões no corredor e um varal de roupa de criança."],
+  "veiculos.historia.moto_policia": ["A sirene está rouca, mas a moto está inteira.", "Luva dobrada no guidão. Ia voltar.", "Bloco de ocorrência aberto na página errada."],
+  "veiculos.historia.buggy": ["Areia até o banco. O verão parou aqui.", "Prancha partida ao meio e uma toalha dura de sangue.", "Protetor solar no painel, derretido."],
+  "veiculos.historia.engavetamento": ["Bateram atrás dele, e atrás, e atrás. Ninguém freou.", "O carro da frente parou para ajudar alguém. Foi o primeiro erro.", "Portas abertas dos dois lados. Correram para o mato.", "Cadeirinha vazia, cinto cortado. Alguém conseguiu.", "O vidro foi quebrado de dentro, com o pé.", "Um mapa no painel, com a praia marcada a caneta.", "O pisca-alerta ficou ligado até a bateria morrer.", "Mãos marcadas no vidro de trás. Muitas."],
+ "veiculos.frase.quase_tomba": ["Os pneus de dentro saíram do chão.", "Isso aqui não é carro de passeio. Vai tombar.", "A carroceria joga para o lado e demora a voltar."],
+ "veiculos.frase.hidrante": ["O hidrante voou. A água sobe mais alto que o carro.", "Água para todo lado. O asfalto inteiro molha."]
+}

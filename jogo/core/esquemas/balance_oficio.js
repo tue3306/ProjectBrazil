@@ -1,0 +1,28 @@
+// Esquema de data/balance/oficio.json: cozinha, cura, oficina, prazos, conserto, armadilhas e as funções de ingrediente.
+const N = 'numero', P = 'numero>0', Z = 'numero>=0', U = 'numero0a1';
+const campos = (tipo, ...nomes) => Object.fromEntries(nomes.map((n) => [n, tipo]));
+const capricho = { tempo: P, material: P, base: U, teto: U, erro: U }; const material = { volta: 'mapa:numero>0', ferramentas: 'lista:texto', minutos_vida: P, som: 'texto?' };
+export default {
+  forma: 'objeto',
+  campos: {
+    alcance_m: P, cond_min: U, divide: 'lista:id:itens', xp: campos(P, 'por_hora', 'minimo', 'maximo'),
+    cozinha: {
+      podre: U, velho: U, bocas: 'mapa:inteiro', forno: 'lista:id:moveis', chapa: 'lista:id:moveis', calor: Object.fromEntries(['gas', 'lenha', 'alcool'].map((k) => [k, { forca: P, graus: P, prazer: N }])), ...campos(P, 'aquece', 'massa_fogao', 'esfria_min', 'cozinha_de', 'frita_de', 'ferve_de', 'evapora_l_min', 'evapora_pressao', 'pressao_rapidez', 'pressao_solta', 'passa_seco', 'queima_min', 'queima_grudado', 'queimado', 'carvao', 'fogo_forca', 'avisa_m', 'avisa_queimado_m'), fogo_oleo_min: U,
+      ponto: campos(P, 'cru', 'quase', 'passa', 'desmancha'), mexer: campos(P, 'gruda_min', 'solta', 'segundos'), estoura: { queimou: P, chance_min: U, raio_m: P, alcance_som: P, queimadura: 'lista:numero' }, qualidade: campos(Z, 'base', 'nivel', 'abaixo', 'escuro', 'cansaco', 'panico', 'sorte', 'chute'), erro: { base: U, abaixo: U, nivel: U, prazer: N }, aproveita: campos(P, 'base', 'nivel', 'porcoes'),
+      prazer: campos(N, 'tempero', 'sem_tempero', 'gordura', 'mistura', 'troca', 'troca_max', 'qualidade', 'duro', 'passado', 'grudou', 'lata', 'requentado', 'velho', 'min', 'max'), contamina: campos(U, 'velho', 'podre', 'fogo_mata', 'cru', 'agua_crua', 'agua_turva', 'sujo', 'quimica'), brava: campos(U, 'cozida', 'crua'), apito: campos(P, 'graus', 'cada_min', 'alcance'), queimada_kcal: U, queimada_prazer: N,
+      prato: campos(P, 'sai_a', 'esfria_min', 'ambiente', 'quente', 'morno'), requentar: { minutos: P, graus: P, mata: U }, porcoes_escala: 'lista:numero', gosto: campos(Z, 'estresse', 'tedio', 'tristeza'), lavar: campos(P, 'litros', 'segundos'), cheiro: campos(Z, 'cozinhando', 'fritura', 'carne', 'queimado', 'cafe', 'agua', 'varal', 'raio_m', 'sei_m'),
+    },
+    cura: campos(Z, 'varal_kg', 'jirau_kg', 'sol', 'vento', 'umido_de', 'umido_ate', 'coberto', 'chuva_volta', 'fumaca', 'fumaca_m', 'mosca_h', 'mosca_salgado', 'mofo_de', 'mofo_h', 'conservar', 'recolher_s', 'pendurar_s'),
+    capricho: { gambiarra: capricho, bem_feito: capricho }, qualidade: campos(N, 'nivel', 'abaixo', 'bancada', 'sem_bancada', 'escuro', 'escuro_de', 'cansaco', 'cansaco_de', 'dor', 'panico', 'cercado', 'ferramenta', 'material', 'sorte', 'min'), tempo: campos(P, 'nivel', 'falta', 'minimo', 'bancada', 'escuro', 'serra'), erro: campos(U, 'base', 'abaixo', 'nivel', 'escuro', 'cansaco', 'cercado', 'panico', 'max', 'perde', 'salva', 'pior'),
+    escuro_nao_da: U, cercado_m: P, projeto_min: P, projeto_volta: U, prazo: { base: P, qualidade: P, avisa: U, sobra: U, pancada_h: P }, ferramenta_gasta_h: U, esforco: { folego: U, kcal_h: P }, acerto: campos(U, 'estresse', 'tedio'), rasgar: { retalho_kg: P, rende: U, sem_corte: U, segundos: P, max: P },
+    desmontar: { motor_w: P, perde_cond: U, obra: U, fator_vida: P, minutos_devolve: P, minutos_max: P, materiais: 'mapa:um:madeira|metal|tecido', madeira: material, metal: material, tecido: material, eletrico: { volta: 'mapa:numero>0' }, max: 'mapa:numero>0' },
+    partes: { conjuntos: 'mapa:qualquer', itens: 'mapa:texto', conserta: 'mapa:qualquer', fora: 'lista:id:receitas', doador_min: P, troca: 'mapa:qualquer' },
+    conserto: campos(P, 'bem_feito', 'gambiarra', 'gambiarra_perda', 'nivel', 'teto_min', 'pequeno'), brasa: { minutos: P, chuva: P, aviso: U }, filtro: { segundos_l: P, tira_turva: U, contato: U, coador: U }, apito_isca: campos(P, 'espera_min', 'toca_s', 'cada_s', 'alcance_m'),
+    armadilhas: { cada_s: P, armar_s: P, recolher_s: P, pregos: { usos: P }, laco: { raio: P, segura_s: 'lista:numero', gasta: U, dano: P }, caca: { chance_h: U, isca: P, mato: P, dentro: Z, noite: P, gente_m: P, laco: P, foge_h: P } }, funcoes: 'mapa:qualquer',
+  },
+  extra(d, tudo, erro) {
+    const itens = tudo.itens || {}; const tem = (e) => Object.values(itens).some((i) => i.etiquetas?.includes(e)); for (const [id, f] of Object.entries(d.funcoes || {})) { if (!Array.isArray(f.medidas) || !f.medidas.length) { erro(`funcoes › ${id}`, 'precisa de medidas'); continue; } for (const m of f.medidas) { const q = /^(#?)([a-z0-9_]+)(\*\d+(\.\d+)?(kg|l|u)?)?$/.exec(m); if (!q) erro(`funcoes › ${id}`, `"${m}" está mal escrito`); else if (q[1] ? !tem(q[2]) : !itens[q[2]]) erro(`funcoes › ${id}`, `"${q[2]}" não existe`); } for (const m of f.menos || []) if (!itens[m]) erro(`funcoes › ${id} › menos`, `"${m}" não existe`); }
+    for (const [id, c] of Object.entries(d.partes?.itens || {})) { if (!itens[id]) erro('partes › itens', `"${id}" não existe em itens.json`); if (!d.partes.conjuntos[c]) erro('partes › itens', `conjunto "${c}" não existe`); }
+    for (const k in d.cozinha?.bocas || {}) if (k !== 'padrao' && !tudo.moveis?.[k]) erro('cozinha › bocas', `"${k}" não existe em moveis.json`); const C = d.capricho; if (C && !(C.gambiarra.tempo < C.bem_feito.tempo && C.gambiarra.material < C.bem_feito.material)) erro('capricho', 'a gambiarra tem de levar menos tempo e menos material'); for (const m of ['madeira', 'metal', 'tecido']) for (const k in d.desmontar?.[m]?.volta || {}) if (!itens[k]) erro(`desmontar › ${m}`, `"${k}" não existe em itens.json`);
+  },
+};

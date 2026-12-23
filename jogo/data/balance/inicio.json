@@ -1,0 +1,44 @@
+{
+ "celular": {
+  "tela_min": 540, "parado_min": 7200, "poupa_gasto": 0.45, "flash_min": 200, "nasce_carga": [0.62, 0.9], "aviso": [0.2, 0.08],
+  "molha": 0.55, "seca": 0.2, "margem": { "rua": 4, "teto": 13, "temporal": 7, "por_dia": 0.12, "max": 60 }, "chegou_m": 14, "refaz_m": 45, "detalhe_m": 90, "refaz_s": 4,
+  "rota": { "passo_m": 32, "liga_m": 20, "entra_m": 420, "reto_m": 110, "fora_da_via": 1.7, "volta_m": 900, "ponta_m": 120, "ligas": [
+   [[2718, 1636], [2722, 1604], [2742, 1566], [2752, 1524], [2746, 1482], [2752, 1448], [2742, 1416], [2718, 1386], [2700, 1364]],
+   [[2718, 1636], [2722, 1604], [2742, 1566], [2782, 1568], [2826, 1572], [2858, 1556], [2870, 1522], [2908, 1508], [2940, 1480], [2964, 1466]],
+   [[2964, 1466], [2940, 1480], [2908, 1508], [2870, 1522], [2842, 1514], [2814, 1476], [2784, 1452], [2752, 1448], [2714, 1458], [2676, 1478], [2636, 1488], [2600, 1498], [2570, 1501], [2542, 1502]],
+   [[2700, 976], [2738, 1010], [2776, 1022], [2806, 1040], [2820, 1072], [2812, 1100], [2792, 1130], [2760, 1146], [2728, 1160], [2716, 1186], [2728, 1216], [2744, 1238], [2772, 1262], [2786, 1300], [2770, 1338], [2736, 1360], [2700, 1364], [2718, 1386], [2742, 1416], [2752, 1448], [2746, 1482], [2752, 1524], [2742, 1566], [2722, 1604], [2718, 1636]],
+   [[4072, 6146], [4224, 6144]], [[4072, 6146], [4224, 6144], [4352, 6144]],
+   [[1950, 5988], [1950, 6172]], [[2018, 5988], [2018, 6172]] ] }, "luz": { "cor": "#9db8d8", "alcance": 3.2, "forca": 0.28, "flash_cor": "#dfe8f2", "flash_m": 7.5, "flash_forca": 0.62, "flash_abre": 0.95 },
+  "carga": { "tomada_min": 150, "carro_min": 210, "bolso_enche": 1.5, "bolso_vem": [0.15, 0.95], "bolso_tomada_min": 260, "manivela_s": 14, "manivela_da": 0.05, "sol_min": 620, "sol_de": 0.3 },
+  "rede": { "casas": { "casa": 0.42, "barraco": 0.2, "casa_morro": 0.38, "palafita": 0.12, "mansao": 0.95, "bloco_superquadra": 0.7, "predio_orla": 0.75, "predio_comercial": 0.9, "lan_house": 1, "escola": 0.6, "biblioteca": 0.9, "hotel": 0.9, "ministerio": 0.95, "hospital": 0.8, "delegacia": 0.7 }, "antena": 0.07, "bairro_m": 512, "dura_d": [9, 40], "senha_s": 7, "cada_h": 9, "acerta_d": 3, "olha_m": 190, "lugares": 3, "alivia": 0.06, "uteis": ["farmacia", "posto_gasolina", "mercadinho", "posto_saude", "delegacia", "hospital", "distribuidora", "padaria", "oficina", "deposito_construcao"] },
+  "toque": { "minima": 0.06, "arma_s": 2.6, "espera_min": 5, "toca_min": 40, "cada_s": 2.6, "alcance": 34, "gasta": 0.004, "pisa_m": 0.8, "pisa": 0.09, "estraga": 0.22, "por_hora": 0.05, "descansa_h": 30, "longe_m": [12, 42], "bolso_min": 14 },
+  "mensagens": { "perto_m": 90, "longe_m": 420 }
+ },
+ "album": { "familias": 6, "retratos": 4, "chance": 0.8, "puxa": 1.4, "casa_m": [70, 460], "guardou": [[["antibiotico", 1], ["bandagem", 4], ["analgesico", 1]], [["municao_revolver", 12], ["pilha", 4]], [["feijao_cru_1kg", 2], ["arroz_1kg", 2], ["cafe_po", 1]], [["corda", 1], ["lanterna", 1], ["bateria_bolso", 1]]] },
+ "casa": { "acalma": 0.12 },
+ "mochila": {
+  "arma_de_fogo": 0.05,
+  "kits": {
+   "cozinha": { "peso": 4, "leva": [["faca_cozinha", 1], ["sardinha_lata", 2], ["bolacha", 1], ["agua_mineral", 2], ["vela", 2], ["fosforo", 1], ["bandagem", 1]], "surpresa": [["cafe_po", 1], ["goiabada", 1], ["garrafa_termica", 1], ["abridor_lata", 1]] },
+   "oficina": { "peso": 3, "leva": [["chave_inglesa", 1], ["lanterna", 1], ["pilha", 2], ["barra_cereal", 3], ["energetico", 1], ["agua_mineral", 2], ["bandagem", 1]], "surpresa": [["pe_de_cabra", 1], ["bateria_bolso", 1], ["luva_couro", 1], ["fita_isolante", 1]] },
+   "roca": { "peso": 3, "leva": [["facao", 1], ["rapadura", 2], ["carne_seca", 1], ["agua_mineral", 2], ["corda", 1], ["isqueiro", 1], ["bandagem", 1]], "surpresa": [["estilingue", 1], ["chapeu_palha", 1], ["lamparina", 1], ["cantil", 1]] },
+   "vigia": { "peso": 2, "leva": [["cassetete", 1], ["lanterna", 1], ["apito", 1], ["salgadinho", 2], ["agua_mineral", 2], ["bandagem", 1]], "surpresa": [["spray_pimenta", 1], ["radio_comunicador", 1], ["bateria_bolso", 1], ["arma_choque", 1]] },
+   "socorro": { "peso": 2, "leva": [["tesoura", 1], ["gaze_esteril", 2], ["esparadrapo", 1], ["alcool_70", 1], ["analgesico", 1], ["barra_cereal", 3], ["agua_mineral", 2], ["lanterna", 1]], "surpresa": [["antibiotico", 1], ["soro_oral", 2], ["kit_primeiros", 1]] },
+   "pescaria": { "peso": 2, "leva": [["peixeira", 1], ["vara_pesca", 1], ["farinha_mandioca", 1], ["carne_seca", 1], ["agua_mineral", 2], ["isqueiro", 1], ["bandagem", 1]], "surpresa": [["sinalizador", 1], ["capa_chuva", 1], ["lanterna_cabeca", 1]] }
+  },
+  "fogo": [["revolver", "municao_revolver", 4], ["garrucha", "cartucho", 2]]
+ },
+ "tarefas": {
+  "hora": 6, "primeira_min": 90, "alivio": 0.12,
+  "quanto": { "revistar": [8, 14], "lugares": [2, 3], "calado": [2, 4], "longe": [260, 420], "agua": [2, 3], "cozinhar": [1, 1], "reforco": [1, 2], "conversa": [1, 1], "ler": [1, 2], "enterrar": [1, 1], "fabricar": [1, 2], "inteiro": [1, 1], "combustivel": [1, 1], "radio": [1, 1] },
+  "premio": { "bolsa": "sacola", "de_m": 60, "ate_m": 260, "temas": {
+   "remedio": [["antibiotico", 1], ["bandagem", 2], ["analgesico", 1], ["soro_oral", 2]],
+   "comida": [["feijoada_lata", 2], ["sardinha_lata", 3], ["agua_mineral", 3], ["pacoca", 2]],
+   "arma": [["municao_revolver", 6], ["cartucho", 4], ["faca_combate", 1]],
+   "luz": [["lanterna", 1], ["pilha", 4], ["bateria_bolso", 1], ["isqueiro", 1]],
+   "obra": [["prego", 30], ["martelo", 1], ["fita_silver", 1], ["corda", 1]]
+  } }
+ },
+ "jeitos": { "folego": "primeira_viagem", "sobreviver": "padrao", "sufoco": "sem_choro" },
+ "jeito_fica": ["mes", "minutosPorDia", "modo", "ondas", "familia", "mochila", "celular", "morte_permanente", "heranca", "ciclo", "banheiro", "painel_para"]
+}

@@ -1,0 +1,66 @@
+{
+  "alcance_m": 2.1,
+  "chao_m": 1.8,
+  "mao": { "kg": 26, "l": 80 },
+  "bolsos": { "kg": 2.6, "item_kg": 1.2, "item_l": 0.62 },
+  "cintura": { "n": 2, "n_cinto": 4, "item_kg": 2.4, "item_l": 1.7 },
+  "atravessado": { "kg": 6, "min_l": 0.6, "max_l": 9 },
+  "bolsa": { "kg_por_l": 0.62, "aperta": 1.05, "vazia": 0.25, "max_dentro": 3 },
+  "movel": { "kg_por_l": 0.9, "kg_min": 6 },
+  "carga": { "base_kg": 15, "aguenta": 2, "folga_l": 6 },
+  "tempo": { "base_s": 0.32, "por_kg_s": 0.17, "por_l_s": 0.05, "fundo_s": 0.32, "escuro": 1.7, "escuro_abaixo": 0.14, "min_s": 0.22, "max_s": 6, "por_unidade_s": 0.03, "vidro_quebra": 0.4, "som_cada": 2.2 },
+  "abrir": { "base_s": 0.7, "por_l_s": 0.012, "max_s": 3.4, "corpo_s": 1.6, "revirar": 4, "revirar_som": 7 },
+  "forcar": { "segundos": 11, "chance": 0.55, "por_nivel": 0.05, "gasta": 0.06, "corta": 0.12, "grade_som": 85, "ferramentas": ["alavanca", "martelo", "marreta", "chave_fenda", "machado"], "fator": { "alavanca": 1.45, "marreta": 1.2, "machado": 1.1, "martelo": 0.85, "chave_fenda": 0.8 } },
+  "vestir_s": { "padrao": 2.4, "cabeca": 1, "olhos": 0.8, "rosto": 1.2, "pescoco": 1, "maos": 1.8, "pes": 4.5, "pernas": 4, "tronco": 2.6, "casaco": 3, "costas": 1.4, "ombro": 1, "cintura": 1.6, "pulso": 1, "dedo": 0.8, "canelas": 3, "bracos": 2.6, "cintura_roupa": 2 },
+  "frescor": { "ref_c": 24, "q10": 2, "congela_c": -2, "congelado": 0.02, "geladeira_c": 4, "freezer_c": -16, "isopor": 0.55, "mofo": 4, "molhada": 4, "molhada_de": 0.35, "lata": 1, "lata_quente_c": 38, "aberta_dias": 2, "vira_massa": 2.4, "niveis": [0.78, 0.5, 0.25, 0.08], "sol": 6 },
+  "umidade": { "chuva_min": 0.02, "bolsa": 0.22, "bolsa_impermeavel": 0, "seca_min": 0.0035, "seca_dentro": 0.0009, "chao_chuva_h": 0.7, "papel_estraga_h": 0.09, "papel_de": 0.4, "silica": 0.5, "silica_dia": 0.12, "silica_de": 0.5 },
+  "ferrugem": { "de": 0.25, "por_h": 0.0025, "maresia": 1.7, "piso": 0.12 },
+  "luz": { "pilha_min": 420, "aviso": 0.12, "por_item": { "lanterna": 420, "lanterna_cabeca": 600, "lanterna_moto": 900, "luz_solar": 660, "oculos_noturnos": 240, "radio_comunicador": 720, "radio_pilha": 900 }, "chuva_apaga": 0.3, "vento_apaga": 0.55, "pilha_nova": [0.55, 1], "medo_apagou": 0.12, "medo_escuro_abaixo": 0.2 },
+  "comer": { "s_por_kg": 22, "min_s": 1.6, "max_s": 14, "abrir_s": 3.5, "abrir_faca_s": 8, "abrir_chao_s": 26, "abrir_chao_perde": 0.25, "corte_chance": 0.16, "corte_faca": 0.05, "corte_grav": 0.12, "faca_gasta": 0.03, "junta_min": 0.12 },
+  "beber": { "s_por_l": 9, "min_s": 1.1, "gole_l": 0.5, "direto_l": 0.6, "direto_s": 5 },
+  "encher": { "s_por_l": 3.2, "min_s": 1, "max_s": 60, "despejar_s": 1.2 },
+  "ler": { "papel_s": 3.5, "pagina_min": 26, "luz_min": 0.2, "usos_por_pagina": 7, "dificuldade": 0.45, "tedio": 0.05, "relido": 0.35 },
+  "som": { "vasculhar": 5, "largar": 4, "largar_metal": 9, "lata_no_chao": 16 },
+  "cheiro": { "podre": 0.35, "sangue": 0.25, "sujo": 0.1, "fechado": 0.35, "max": 1 },
+  "roupa": { "rasgo": [0.75, 0.5, 0.25], "sujo": [0.25, 0.55, 0.85], "sangue": [0.12, 0.4, 0.75] },
+  "cond": [0.8, 0.55, 0.3, 0.1],
+  "inicial": {
+    "roupas": [
+      { "tronco": ["camiseta", "camisa_social", "regata"], "pernas": ["calca_jeans", "calca_moletom", "bermuda"], "pes": ["tenis", "sandalia", "chinelo"] }
+    ],
+    "bolsos": [ ["chave", 1], ["dinheiro", 0.7], ["isqueiro", 0.25], ["documento", 0.8] ],
+    "casa": [ ["bolacha", 0.35] ]
+  },
+  "nomes": {
+    "f": ["Aparecida", "Rosângela", "Marlene", "Tereza", "Jussara", "Neide", "Cícera", "Luana", "Débora", "Raimunda", "Ivone", "Patrícia", "Sueli", "Vanessa", "Iracema", "Lurdes", "Kelly", "Francisca", "Dalva", "Simone"],
+    "m": ["Valdir", "Josué", "Cleiton", "Raimundo", "Osvaldo", "Edson", "Wellington", "Severino", "Ademir", "Gilberto", "Nélson", "Jair", "Robson", "Damião", "Ivan", "Márcio", "Benedito", "Everton", "Lourival", "Rogério"],
+    "sobrenomes": ["da Silva", "dos Santos", "Oliveira", "Souza", "Pereira", "Ferreira", "Alves", "Lima", "Gomes", "Ribeiro", "Martins", "Carvalho", "Rocha", "Nascimento", "Araújo", "Barbosa", "Moreira", "Teixeira", "Cardoso", "Batista"]
+  },
+  "saque": {
+    "dias_antes": 11,
+    "taxa_dia": {"padrao":0.018,"mercadinho":0.085,"farmacia":0.1,"hospital":0.08,"posto_saude":0.075,"posto_gasolina":0.075,"distribuidora":0.08,"padaria":0.055,"bar":0.045,"restaurante":0.045,"quiosque_praia":0.05,"feira_coberta":0.07,"comercio_quadra":0.05,"predio_comercial":0.03,"loja":0.035,"salao_beleza":0.02,"lan_house":0.03,"oficina":0.028,"oficina_moto":0.03,"borracharia":0.025,"deposito_construcao":0.03,"banca":0.03,"escola":0.022,"creche":0.03,"igreja":0.014,"igrejinha":0.01,"delegacia":0.09,"quartel":0.012,"base_tropa":0.012,"posto_rodoviario":0.05,"loja_caca_pesca":0.09,"associacao":0.02,"biblioteca":0.006,"ministerio":0.015,"palacio":0.03,"galpao":0.03,"armazem":0.05,"frigorifico":0.05,"estaleiro":0.02,"estacao_trem":0.04,"hotel":0.03,"motel":0.025,"pedagio":0.05,"curral":0.01,"clube":0.025,"necroterio":0.012,"escola_samba":0.012,"torre_teleferico":0.02,"esconderijo":0.002,"casa_simples":0.017,"casa_media":0.018,"sobrado":0.022,"barraco":0.014,"casa_morro":0.015,"mansao":0.036,"casa_sitio":0.007,"palafita":0.01,"sobrado_colonial":0.018,"bloco_superquadra":0.02,"predio_orla":0.026},
+    "rua_dia": 0.05,
+    "corpo_dia": 0.03,
+    "fator_macro": {},
+    "sobra": { "comida": 0.11, "bebida": 0.12, "medico": 0.09, "remedio": 0.07, "arma": 0.1, "municao": 0.03, "luz": 0.12, "pilha": 0.08, "bolsa": 0.35, "combustivel": 0.08, "tabaco": 0.15, "ferramenta": 0.45, "material": 0.75, "roupa": 0.75, "dinheiro": 0.5, "outros": 0.85 },
+    "por_estado": { "habitada": 1.15, "nova": 1.1, "abandonada": 0.72, "saqueada": 0.95, "mofada": 0.7, "queimada": 0.25, "ruina": 0.35 },
+    "por_renda": [0.72, 1, 1.15, 1.3],
+    "ajuste": 0.86,
+    "nasce_dias": { "pe": [0, 3], "habitada": [0, 6], "comida": [2, 26], "padrao": [0, 40] },
+    "cond": { "habitada": [0.55, 1], "abandonada": [0.3, 0.95], "saqueada": [0.2, 0.85], "mofada": [0.15, 0.75], "queimada": [0.05, 0.4], "padrao": [0.3, 0.95] },
+    "chave_casa": 0.3,
+    "volta": { "horas_min": 18, "taxa_dia": 0.05 },
+    "leva_npc_kg": 6, "aberto": 0.92, "aberto_resta": [0.1, 0.6], "max_rolos": 14,
+    "inicio":{"kcal":3600,"agua_l":1.5,"dano":12,"raio_m":26,"max":7,"grupos":{"despensa":3,"enlatado":4,"biscoito":2},"armas":{"faca_cozinha":3,"cabo_vassoura":3,"martelo":1,"panela":1}},"comeram": { "macro": { "planalto": 0.36, "serra": 1.4, "litoral": 0.75 }, "casa": 0.55, "loja": 0.65, "cena": 1.6, "enche_kcal": 700, "enche_pesa": 0.8, "enche_lim": [0.15, 1.6], "cena_kcal": 350, "habitada": 0.45, "casa_dia": 0.02, "loja_dia": 0.028, "casas": ["casa_simples","casa_media","sobrado","barraco","casa_morro","mansao","casa_sitio","palafita","sobrado_colonial","bloco_superquadra","predio_orla"] },
+    "corpo_vestido": 0.8,
+    "grupo_por_renda": { "valor": [0.4, 0.8, 1.5, 2.6], "eletro": [0.6, 1, 1.3, 1.6], "livro": [0.6, 1, 1.3, 1.6], "remedio_casa": [0.8, 1, 1.1, 1.3], "alcool": [0.9, 1, 1, 1.4], "fe": [1.4, 1, 0.8, 0.6], "arma_fogo": [0.4,0.45,0.65,1], "enlatado": [1.1, 1, 0.95, 0.8], "roupa_trabalho": [1.6, 1, 0.5, 0.2] },
+    "grupo_por_macro": { "litoral": { "pesca": 1.6, "praia": 1.5, "peixaria": 1.4, "roupa_frio": 0.5 }, "serra": { "roupa_frio": 1.5, "lenha": 1.3 }, "planalto": { "roupa_frio": 1.2, "jardim": 1.2 } },
+    "grupo_por_regiao": {
+      "superquadras": { "remedio_casa": 2.2, "farmacia": 1.8, "hospital": 1.6, "livro": 1.5, "ferramenta": 0.3, "mecanica": 0.25, "obra": 0.3, "eletrica": 0.4, "combustivel": 0.5, "jardim": 0.5 },
+      "cidade_satelite": { "ferramenta": 2, "mecanica": 2.2, "obra": 1.8, "hidraulica": 1.6, "eletrica": 1.4, "remedio_casa": 0.4, "farmacia": 0.35, "hospital": 0.45, "policia": 0.5 },
+      "esplanada": { "eletro": 2.2, "eletrica": 2, "sala_controle": 2, "policia": 1.6, "escritorio": 1.4, "despensa": 0.4, "enlatado": 0.5, "ferramenta": 0.4, "remedio_casa": 0.5, "farmacia": 0.5 },
+      "sol_da_chapada": {"material":1.8,"obra":2,"jardim":1.8,"animal":1.6,"lenha":1.5,"despensa":1.8,"enlatado":1.3,"louca":1.3,"ferramenta":1.4,"remedio_casa":0.6,"farmacia":0.35,"eletro":0.5},
+      "cerrado": { "jardim": 1.6, "animal": 1.6, "mapa": 1.4, "farmacia": 0.4, "eletro": 0.4 }
+    }, "bolsa_cheia": 0.35, "agua_chance": 0.32, "gasolina_chance": 0.4, "pilha_morta": 0.35, "suja": 0.16
+  }
+}

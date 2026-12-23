@@ -1,0 +1,204 @@
+{
+ "grade": {
+  "lado": 64,
+  "larg": 96,
+  "alt": 128,
+  "regioes": [
+   "agua",
+   "cerrado",
+   "superquadras",
+   "esplanada",
+   "cidade_satelite",
+   "sol_da_chapada",
+   "serra_mata",
+   "suburbio",
+   "centro_porto",
+   "orla",
+   "morro_da_alvorada",
+   "rural",
+   "minas_vila",
+   "minas_mina",
+   "minas_favela",
+   "garoa_centro",
+   "garoa_fabril",
+   "garoa_periferia"
+  ],
+  "mapa": "32b24g26h14a32b24g27h13a32b24g27h13a20b7e5b24g28h12a18b11e3b24g28h12a18b12e2b24g28h12a17b13e2b24g29h11a17b13e2b13g8l3g29h11a18b11e3b12g10l2g28h12a20b8e4b11g12lg29h11a32b11g12lg29h11a32b11g12lg10h5k14h11a32b11g12lg8h9k12h11a32b12g10l2g6h12k11h11a32b14g7l3g6h12k11h11a32b9g4o11g5h13k11h11a21b3a8b8g5o11g5h14k10h11a7b8e5b5a7b8g5o11g5h13k11h11a7b8e5b6a6b9g4o11g6h12k11h11a7b8e5b6a6b8g5m11g6h11k13h10a7b8e4b7a6bg5n2g6m10g7h9k14h10a7b8e4b8a5bg5n2g6m10g9h5k16h10a18b9a5bg6ng6m10g30h10a18b10a4bg6ng6m10g30h10a18b10a4bg5n2g6m10g29h11a18b10a4b2g4n4g3m11g17h7a5h11a18b10a4b24g15h11a2h12a18b10a4b24g14h26a6b7l4b11a4b24g13h27a5b9l3b11a4b24g13h27a5b10l2b11a4b24g13h27a5b10l3b10a4b24g10h3i27a18b10a4b24g6h8i26a18b10a4b24g5h10i25a18b10a4b24g4h12i24a18b9a5b24g3h15i5h17a19b8a5b24g3h15i5h17a19b8a5b24g3h15ih4j17a19b7a6b24g3h15ih3j18a19b7a6b24g4h13i2h3j18a19b6a7b24g4h12i2h4j18a19b6a7b24g6h9i3h4j18a20b4a8b24g8h5i5h3j19a21b3a8b24g18hj2g19a32b24g17h4g19a32b24g17h4g19a32bg6l17g17h4g19a32b9l15g17h5g18a31b10l15g17h5g18a30b12l14g18h4g18a4b8e8b7f3b12l14g15h3gj2g19a3b10e6b9f2b13l13g14h5g3j18a2b12e4b11fb12l14g14h6g2j18a2b12e4b11fb12l14g13h7g2j18a2b12e4b11f2b11l14g14h6g3j17a2b12e4b11f3b9l15g14h5g4j17a2b11e6b9f4bg6l17g20h3j17a3b10e6b8f5b24g19h5j16a5b6e10b5f6b24g16h3j2g4j15a32b24g16h2j4g3j15a32b24g16h2j4g4j14a32b24g15h12j13a32b24g15h2j4a6j13a32b24g15h2j5a8j10a32b24g15h17j8a32b24g15h17j8a32b24g15h14j11a32b24g16h2g9j13a17b3e12c24g14h3g23a17b3e12c24g14h3g23a18b3e11c2b23g13h3g23a18b3e12c3a22g12h3g23a19b2e12c5a2b22g8h3g23a19b3e11c2b5a4b21g5h4g22a19b3e12c2b5a7b28g20a19b3e14cb6a9b26g18a2b5e13b3e13c2b6a12b25g15ab7e12b3e13c3b6a14b24g13ab7e13b2e14c3b6a16b22g12ab7e13b3e13c4b6a17b21g11ab7e13b3e13c4b8a15b20g12ab7e13b3e13c5b7a15b19g13a2b5e15b2e13c6b7a7ba6b18g14a22b3e12c7b7a5b2a6b17g15a22b3e13c6b8a3b3a6b15gh16a22b3e13c7b8ab3a7b15g17a23b2e13c8b10a6b10p7g17a23b2e13c9b9a6b10p7g17a14b4d6b16d7b9a6b10p6gh17a14b4d6b16d8b8a6b10p7g17a14b4d2b24d4b8a6b10p7g17a14b4d2b24d5b8a5b10p7g17a14b34db8a5b10p8g16a14b34d2b8a4b10p8g16a12b36d2b8a4b10q8g16a12b36d2b8a4b10q8gh15a14b34d2b8a4b10q9g15a14b34d2b8a4b10q8g16a16b28d6b8a4b10q8g16a16b28d6b7a5b10q8g16a16b24d10b7a7b5r11g16a16b24d9b8a6b7r10g16a23b2e13c11b8a6b7r10g16a23b2e13c10b8a7b7r9g17a22b3e13c10b8a7b7r9g17a22b3e13c9b8a8b7r9g17a22b3e12c10b7a9b7r9g17a22b2e13c9b7a11b5r9g18a21b3e13c8b8a11b14g18a21b3e13c8b9a10b14g18a2b6e13b3e13c7b11a9b15g17ab8e12b2e14c6b6a2b4a9b15g17ab8e11b3e13c6b7a3b4a8b15gh16ab8e11b3e13c6b6a6b2a8b16g16ab8e10b3e14c5b6a8b2a7b17g15ab8e10b3e14c4b6a9b2a7b17g15ab8e10b3e13c4b6a11b2a6b17g15ab8e10b2e14c4b5a20b17g15a2b6e10b3e14c3b5a21b17g15a18b3e14c2b4a23b17g15a17b3e14c3b4a23b17g15a17b3e14c2b3a25b17g15a36b2a26b16g16a35b2a27b16g16a35ba28b16g16a64b16g16a64b15gh16a64b16g16a"
+ },
+ "bairros": {
+  "poco_alto": {
+   "regiao": "cidade_satelite",
+   "x": 1490,
+   "z": 416,
+   "raio": 420
+  },
+  "vila_candanga": {
+   "regiao": "cidade_satelite",
+   "x": 500,
+   "z": 3456,
+   "raio": 420
+  },
+  "asa_do_cerrado": {
+   "regiao": "superquadras",
+   "x": 800,
+   "z": 1230,
+   "raio": 520,
+   "mapa_2": {
+    "x": 1860,
+    "z": 4992,
+    "raio": 640
+   }
+  },
+  "asa_do_cerrado_sul": {
+   "regiao": "superquadras",
+   "x": 780,
+   "z": 2570,
+   "raio": 520,
+   "mapa_2": {
+    "x": 1860,
+    "z": 7168,
+    "raio": 640
+   }
+  },
+  "esplanada": {
+   "regiao": "esplanada",
+   "x": 620,
+   "z": 1920,
+   "raio": 560,
+   "mapa_2": {
+    "x": 1990,
+    "z": 6080,
+    "raio": 620
+   }
+  },
+  "guariroba": {
+   "regiao": "cidade_satelite",
+   "x": 288,
+   "z": 5088,
+   "raio": 300
+  },
+  "buriti": {
+   "regiao": "cidade_satelite",
+   "x": 320,
+   "z": 7328,
+   "raio": 330
+  },
+  "sol_da_chapada": {
+   "regiao": "sol_da_chapada",
+   "x": 1490,
+   "z": 3480,
+   "raio": 360
+  },
+  "sitios_do_norte": {
+   "regiao": "rural",
+   "x": 3140,
+   "z": 700,
+   "raio": 400
+  },
+  "sitios_do_acude": {
+   "regiao": "rural",
+   "x": 2310,
+   "z": 3300,
+   "raio": 420
+  },
+  "morro_da_alvorada": {
+   "regiao": "morro_da_alvorada",
+   "x": 4340,
+   "z": 1050,
+   "raio": 460
+  },
+  "centro_porto": {
+   "regiao": "centro_porto",
+   "x": 4270,
+   "z": 2370,
+   "raio": 500
+  },
+  "praia_do_farol": {
+   "regiao": "orla",
+   "x": 5010,
+   "z": 3500,
+   "raio": 620
+  },
+  "suburbio_do_trem": {
+   "regiao": "suburbio",
+   "x": 3860,
+   "z": 3100,
+   "raio": 600
+  },
+  "enseada_do_desterro": {
+   "regiao": "orla",
+   "x": 4960,
+   "z": 4200,
+   "raio": 400,
+   "mapa": 2
+  },
+  "arraial_do_sino": {
+   "regiao": "minas_vila",
+   "x": 2752,
+   "z": 1430,
+   "raio": 230,
+   "mapa": 2
+  },
+  "alto_da_pedreira": {
+   "regiao": "minas_favela",
+   "x": 2736,
+   "z": 1094,
+   "raio": 180,
+   "mapa": 2
+  },
+  "serra_funda": {
+   "regiao": "minas_mina",
+   "x": 2290,
+   "z": 1470,
+   "raio": 210,
+   "mapa": 2
+  },
+  "centro_da_garoa": {
+   "regiao": "garoa_centro",
+   "x": 4288,
+   "z": 5760,
+   "raio": 360,
+   "mapa": 2
+  },
+  "baixada_dos_apitos": {
+   "regiao": "garoa_fabril",
+   "x": 4288,
+   "z": 6208,
+   "raio": 340,
+   "mapa": 2
+  },
+  "jardim_nova_aurora": {
+   "regiao": "garoa_periferia",
+   "x": 4256,
+   "z": 6656,
+   "raio": 250,
+   "mapa": 2
+  }
+ },
+ "grade_1": {
+  "lado": 64,
+  "larg": 96,
+  "alt": 128,
+  "regioes": [
+   "agua",
+   "cerrado",
+   "superquadras",
+   "esplanada",
+   "cidade_satelite",
+   "sol_da_chapada",
+   "serra_mata",
+   "suburbio",
+   "centro_porto",
+   "orla",
+   "morro_da_alvorada",
+   "rural",
+   "minas_vila",
+   "minas_mina",
+   "minas_favela",
+   "garoa_centro",
+   "garoa_fabril",
+   "garoa_periferia"
+  ],
+  "mapa": "32b24g26h14a32b24g27h13a32b24g27h13a20b7e5b24g28h12a18b11e3b24g28h12a18b12e2b24g28h12a17b13e2b24g29h11a17b13e2b13g8l3g29h11a18b11e3b12g10l2g28h12a20b8e4b11g12lg29h11a32b11g12lg29h11a32b11g12lg10h5k14h11a32b11g12lg8h9k12h11a32b12g10l2g6h12k11h11a10b6c16b14g7l3g6h12k11h11a7b11c14b24g5h13k11h11a6b14cb3a8b24g5h14k10h11a5b15c5a7b24g5h13k11h11a5b15c6a6b24g6h12k11h11a5b15c6a6b24g6h11k13h10a5b14c7a6b24g7h9k14h10a5b14c8a5b24g9h5k16h10a6b12c9a5b24g30h10a8b10c10a4b24g30h10a14bc3b10a4b24g29h11a18b10a4b24g17h7a5h11a18b10a4b24g15h11a2h12a3b14db10a4b24g14h26a3b14d11a4b24g13h27a3b14d11a4b24g13h27a3b14d11a4b24g13h27a3b14db10a4b24g10h3i27a18b10a4b24g6h8i26a18b10a4b24g5h10i25a18b10a4b24g4h12i24a10b7cb9a5b24g3h15i5h17a7b11c9a5b24g3h15i5h17a6b13c8a5b24g3h15ih4j17a5b14c7a6b24g3h15ih3j18a4b15c7a6b24g4h13i2h3j18a4b15c6a7b24g4h12i2h4j18a5b14c6a7b24g6h9i3h4j18a5b15c4a8b24g8h5i5h3j19a7b12c2b3a8b24g18hj2g19a9b8c15b24g17h4g19a32b24g17h4g19a32bg6l17g17h4g19a32b9l15g17h5g18a31b10l15g17h5g18a30b12l14g18h4g18a4b8e8b7f3b12l14g15h3gj2g19a3b10e6b9f2b13l13g14h5g3j18a2b12e4b11fb12l14g14h6g2j18a2b12e4b11fb12l14g13h7g2j18a2b12e4b11f2b11l14g14h6g3j17a2b12e4b11f3b9l15g14h5g4j17a2b11e6b9f4bg6l17g20h3j17a3b10e6b8f5b24g20h4j16a5b6e10b5f6b24g21h4j15a32b24g21h4j15a32b24g21h5j14a32b24g21h6j13a32b24g22h5j13a32b24g22h6j12a32b24g23h5j12a32b24g23h5j12a32b24g23h5j12a32b24g23h5j12a17b3e12c24g23h5j12a17b3e12c24g23h5j12a18b3e11c2b23g22h5j12a18b3e12c3a22g21h6j11a19b2e12c5a2b22g18h5j11a19b3e11c2b5a4b21g15h5j11a19b3e12c2b5a7b24g2hg5h5j11a19b3e14cb6a9b24g5h4j11a2b5e13b3e13c2b6a12b25ghg2j11ab7e12b3e13c3b6a14b25g12ab7e13b2e14c3b6a16b22gh11ab7e13b3e13c4b6a17b21g11ab7e13b3e13c4b8a15b20g12ab7e13b3e13c5b7a15b19g13a2b5e15b2e13c6b7a7ba6b18g14a22b3e12c7b7a5b2a6b17g15a22b3e13c6b8a3b3a6b15gh16a22b3e13c7b8ab3a7b15g17a23b2e13c8b10a8b15g17a23b2e13c9b9a8b15g17a14b4d6b16d7b9a8b14gh17a14b4d6b16d8b8a8b15g17a14b4d2b24d4b8a8b15g17a14b4d2b24d5b8a7b15g17a14b34db8a7b16g16a14b34d2b8a6b16g16a12b36d2b8a6b16g16a12b36d2b8a6b16gh15a14b34d2b8a6b17g15a14b34d2b8a6b16g16a16b28d6b8a6b16g16a16b28d6b7a7b16g16a16b24d10b7a7b16g16a16b24d9b8a7b16g16a23b2e13c11b8a7b16g16a23b2e13c10b8a8b15g17a22b3e13c10b8a8b15g17a22b3e13c9b8a9b15g17a22b3e12c10b7a10b15g17a22b2e13c9b7a11b14g18a21b3e13c8b8a11b14g18a21b3e13c8b9a10b14g18a2b6e13b3e13c7b11a9b15g17ab8e12b2e14c6b6a2b4a9b15g17ab8e11b3e13c6b7a3b4a8b15gh16ab8e11b3e13c6b6a6b2a8b16g16ab8e10b3e14c5b6a8b2a7b17g15ab8e10b3e14c4b6a9b2a7b17g15ab8e10b3e13c4b6a11b2a6b17g15ab8e10b2e14c4b5a20b17g15a2b6e10b3e14c3b5a21b17g15a18b3e14c2b4a23b17g15a17b3e14c3b4a23b17g15a17b3e14c2b3a25b17g15a36b2a26b16g16a35b2a27b16g16a35ba28b16g16a64b16g16a64b15gh16a64b16g16a"
+ }
+}

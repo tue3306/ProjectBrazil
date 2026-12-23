@@ -1,0 +1,55 @@
+// Conferência de escada: acha degrau vizinho de outro em altura diferente sem patamar nem mureta, emenda de larguras, lances que se cruzam, lance que não leva a lugar nenhum e mureta cortada.
+// conferirEscadas(setor) roda na bancada, em cima do que gerarSetor devolve, e serve de régua para quem mexer em qualquer gerador que ponha degrau.
+import { TAM, AREA, DX, DZ, PISOS, PAREDE, PAREDES } from '../tabelas.js';
+const DEGRAU = Uint8Array.from(PISOS, (n) => (n.startsWith('degrau') ? 1 : 0)), OP = [2, 3, 0, 1], ANDA = 0.8001, CORRE = Uint8Array.from(PAREDES, (p) => (['mureta', 'guarda_corpo', 'cerca'].includes(p.nome) ? 1 : 0));
+/** Arremate do setor pronto: degrau de fora encostado em degrau fica na mesma altura e o corrimão ou mureta que existe num pedaço do lance vai do primeiro ao último degrau. */
+export function arrematarEscadas(s) {
+  const viz = (i, l) => { const x = (i & 127) + DX[l], z = (i >> 7) + DZ[l]; return x < 0 || z < 0 || x >= TAM || z >= TAM ? -1 : z * TAM + x; };
+  const c0 = s.camadas[0]; /* muro de quintal que atravessou uma casa por dentro cortava a escada dela */ for (let i = 0; i < AREA; i++) { const m = c0.comodo[i]; if (!m) continue; for (let l = 0; l < 4; l++) { const t = (c0.parede[i] >> (l * 4)) & 15; if (t !== PAREDE.muro && t !== PAREDE.cerca) continue; const j = viz(i, l); if (j >= 0 && c0.comodo[j] && s.comodos[c0.comodo[j]]?.predio === s.comodos[m]?.predio) { c0.parede[i] &= ~(15 << (l * 4)); if (((c0.parede[j] >> (OP[l] * 4)) & 15) === t) c0.parede[j] &= ~(15 << (OP[l] * 4)); } } }
+  for (const nome of Object.keys(s.camadas)) {
+    const k = +nome, c = s.camadas[k], h = c.altura, deg = (i) => i >= 0 && DEGRAU[c.piso[i]] === 1 && h[i] === h[i] && !c.comodo[i], par = (i, l) => (c.parede[i] >> (l * 4)) & 15; const lista = []; for (let i = 0; i < AREA; i++) if (deg(i)) lista.push(i); if (!lista.length) continue;
+    /* vizinhos de lado quase na mesma altura viram um lance só */ for (const i of lista) for (const l of [1, 2]) { const j = viz(i, l); if (!deg(j) || par(i, l) || par(j, OP[l])) continue; const d = Math.abs(h[i] - h[j]); if (d < 0.02 || d > 0.27) continue; const m = (h[i] + h[j]) / 2, ok = [i, j].every((q) => [0, 1, 2, 3].every((v) => { const a = viz(q, v); return a < 0 || !(Math.abs(h[a] - h[q]) <= ANDA) || Math.abs(h[a] - m) <= ANDA; })); if (ok) h[i] = h[j] = m; }
+    const eixoDe = (i) => { const f = (l) => { const j = viz(i, l); return j >= 0 && h[j] === h[j] && Math.abs(h[j] - h[i]) <= ANDA ? h[j] - h[i] : 0; }; const a = Math.abs(f(1) - f(3)), b = Math.abs(f(2) - f(0)); return a < 0.06 && b < 0.06 ? -1 : a > b ? 0 : 1; }; const feito = new Set();
+    /* corrimão atravessado no topo ou no pé do lance abre: escada dá sempre em algum lugar */ for (const i of lista) { const e = eixoDe(i); if (e < 0) continue; for (const l of e ? [0, 2] : [1, 3]) { const j = viz(i, l); if (j < 0 || !(Math.abs(h[j] - h[i]) <= ANDA)) continue; if (CORRE[par(i, l)]) c.parede[i] &= ~(15 << (l * 4)); if (CORRE[par(j, OP[l])]) c.parede[j] &= ~(15 << (OP[l] * 4)); } }
+    for (const i0 of lista) { const e = eixoDe(i0); if (e < 0) continue; const vai = e ? 2 : 1; for (const l of e ? [3, 1] : [0, 2]) {
+      if (feito.has(i0 * 4 + l)) continue; const lance = []; let i = i0; for (let v = viz(i, OP[vai]); deg(v) && eixoDe(v) === e && Math.abs(h[v] - h[i]) <= ANDA; v = viz(i, OP[vai])) i = v; for (;;) { lance.push(i); feito.add(i * 4 + l); const v = viz(i, vai); if (!deg(v) || eixoDe(v) !== e || Math.abs(h[v] - h[i]) > ANDA) break; i = v; }
+      let tipo = 0, acab = 0; for (const q of lance) if (CORRE[par(q, l)]) { tipo = par(q, l); acab = c.acab[q]; break; } if (!tipo) continue;
+      for (const q of lance) { if (par(q, l)) continue; const j = viz(q, l); if (j < 0 || deg(j) || par(j, OP[l])) continue; if (Math.abs(h[j] - h[q]) <= ANDA && !temVolta(c, viz, q, j)) continue; c.parede[q] |= tipo << (l * 4); if (!c.acab[q]) c.acab[q] = acab; }
+    } }
+  }
+}
+/** Última passada, só no mapa 2: usa a própria régua. Degrau remendado de terra volta a ser degrau, virada sem descanso ganha patamar, degrau alto demais vai para o meio e o corrimão que faltou aparece. */
+export function consertarEscadas(s) {
+  const viz = (i, l) => { const x = (i & 127) + DX[l], z = (i >> 7) + DZ[l]; return x < 0 || z < 0 || x >= TAM || z >= TAM ? -1 : z * TAM + x; }, cimento = PISOS.indexOf('cimento'); let n = 0;
+  for (let volta = 0; volta < 3; volta++) {
+    const lista = conferirEscadas(s).filter((d) => !s.camadas[d.k].comodo[(d.z - s.sz * TAM) * TAM + d.x - s.sx * TAM]); if (!lista.length) break;
+    for (const d of lista) {
+      const c = s.camadas[d.k], h = c.altura, i = (d.z - s.sz * TAM) * TAM + d.x - s.sx * TAM; if (!DEGRAU[c.piso[i]]) continue; n++;
+      if (d.tipo === 'emenda') { /* o lance inteiro ganha a largura toda: vizinho na mesma altura e sem parede é degrau também */ const fila = [i], visto = new Set(fila); while (fila.length && visto.size < 400) { const a = fila.pop(); for (let l = 0; l < 4; l++) { const j = viz(a, l); if (j < 0 || visto.has(j) || c.comodo[j] || ((c.parede[a] >> (l * 4)) & 15) || ((c.parede[j] >> (OP[l] * 4)) & 15) || h[j] !== h[j]) continue; const v = Math.abs(h[j] - h[a]); if (DEGRAU[c.piso[j]] ? v > ANDA : v > 0.03) continue; if (!DEGRAU[c.piso[j]]) c.piso[j] = c.piso[a]; else if (v < 0.12) h[j] = h[a]; visto.add(j); fila.push(j); } } continue; }
+      if (d.tipo === 'mureta') { for (let l = 0; l < 4; l++) { const j = viz(i, l); if (j < 0 || DEGRAU[c.piso[j]] || Math.abs(h[j] - h[i]) <= ANDA || ((c.parede[i] >> (l * 4)) & 15) || ((c.parede[j] >> (OP[l] * 4)) & 15)) continue; c.parede[i] |= PAREDE.guarda_corpo << (l * 4); } continue; }
+      if (d.tipo === 'solta') { /* sobe alto demais de um lado só: vai para o meio da subida */ let baixo = NaN, cima = NaN; for (let l = 0; l < 4; l++) { const j = viz(i, l); if (j < 0 || h[j] !== h[j] || ((c.parede[i] >> (l * 4)) & 15) || ((c.parede[j] >> (OP[l] * 4)) & 15)) continue; const v = h[j] - h[i]; if (v < -0.04 && v >= -ANDA && !(h[j] < baixo)) baixo = h[j]; if (v > ANDA && v < 1.5 && !(h[j] > cima)) cima = h[j]; } if (cima - baixo <= ANDA * 2) { h[i] = (cima + baixo) / 2; continue; } }
+      let fechou = false; if (d.tipo === 'cruza') for (const q of [i, viz(i, 1), viz(i, 2)]) for (let l = 0; l < 4 && q >= 0 && DEGRAU[c.piso[q]]; l++) { /* a ponta do lance ficou sem o corrimão que o resto tem */ const j = viz(q, l); if (j < 0 || DEGRAU[c.piso[j]] || Math.abs(h[j] - h[q]) < 0.3 || ((c.parede[q] >> (l * 4)) & 15)) continue; for (const m of [(l + 1) & 3, (l + 3) & 3]) { const v = viz(q, m), t = v >= 0 && DEGRAU[c.piso[v]] ? (c.parede[v] >> (l * 4)) & 15 : 0; if (CORRE[t]) { c.parede[q] |= t << (l * 4); fechou = true; break; } } } if (fechou) continue;
+      c.piso[i] = cimento; // virada: quadrado de patamar na mesma cota
+    }
+  } return n;
+}
+/** Tirando a passagem direta de a para b, ainda se vai de um ao outro por perto? */
+function temVolta(c, viz, a, b) { const h = c.altura, visto = new Set([a]), fila = [[a, 0]]; for (let n = 0; n < fila.length; n++) { const [i, d] = fila[n]; if (d > 9) return false; for (let l = 0; l < 4; l++) { const j = viz(i, l); if (j < 0 || visto.has(j) || (i === a && j === b) || !(Math.abs(h[j] - h[i]) <= ANDA) || !PAREDES[(c.parede[i] >> (l * 4)) & 15].anda || !PAREDES[(c.parede[j] >> (OP[l] * 4)) & 15].anda) continue; if (j === b) return true; visto.add(j); fila.push([j, d + 1]); } } return false; }
+/** Devolve [{ tipo, x, z, k, dif }]. tipo: lado (lances paralelos desencontrados), cruza (perpendiculares sem patamar), emenda (larguras diferentes sem patamar), solta (não chega a lugar nenhum), mureta (cortada no meio do lance). */
+export function conferirEscadas(s) {
+  const achados = [], ks = Object.keys(s.camadas).map(Number), X = s.sx * TAM, Z = s.sz * TAM; const viz = (i, l) => { const x = (i & 127) + DX[l], z = (i >> 7) + DZ[l]; return x < 0 || z < 0 || x >= TAM || z >= TAM ? -1 : z * TAM + x; };
+  const muro = (c, i, l) => { const j = viz(i, l), a = (c.parede[i] >> (l * 4)) & 15; if (a !== PAREDE.nada && a !== PAREDE.porta) return true; const b = j < 0 ? 0 : (c.parede[j] >> (OP[l] * 4)) & 15; return b !== PAREDE.nada && b !== PAREDE.porta; };
+  for (const k of ks) {
+    const c = s.camadas[k], deg = (i) => i >= 0 && DEGRAU[c.piso[i]] === 1 && c.altura[i] === c.altura[i]; /* altura do vizinho para onde se pisa de verdade (outra camada vale), ou NaN se há parede */ const perto = (i, l, h) => { const j = viz(i, l); if (j < 0) return NaN; let v = NaN, d = ANDA, onde = k; for (const q of [k, ...ks]) { const a = s.camadas[q].altura[j], e = Math.abs(a - h); if (e < d) { d = e; v = a; onde = q; } } if (v !== v) return v; const t1 = (c.parede[i] >> (l * 4)) & 15, t2 = (s.camadas[onde].parede[j] >> (OP[l] * 4)) & 15; return PAREDES[t1].anda && PAREDES[t2].anda ? v : NaN; };
+    const eixo = new Int8Array(AREA).fill(-1), sobe = new Int8Array(AREA); // eixo 0: anda em x; 1: anda em z. sobe: lado para onde sobe
+    for (let i = 0; i < AREA; i++) { if (!deg(i)) continue; const h = c.altura[i]; let nota = 0.06; for (let e = 0; e < 2; e++) { const [a, b] = e ? [0, 2] : [3, 1]; const va = perto(i, a, h), vb = perto(i, b, h); const da = va === va ? h - va : NaN, db = vb === vb ? vb - h : NaN; const v = da === da && db === db ? (da * db < -0.001 ? 0 : (da + db) / 2) : da === da ? da * 0.8 : db === db ? db * 0.8 : 0; if (Math.abs(v) > nota) { nota = Math.abs(v); eixo[i] = e; sobe[i] = v > 0 ? b : a; } } }
+    const larg = (i) => { const [a, b] = eixo[i] === 1 ? [3, 1] : [0, 2], h = c.altura[i]; const vai = (l) => { let n = 0, q = i; for (;;) { const j = viz(q, l); if (!deg(j) || muro(c, q, l) || Math.abs(c.altura[j] - h) > 0.05 || eixo[j] !== eixo[i]) return n; q = j; if (++n > 40) return n; } }; return [vai(a), vai(b)]; };
+    const por = (tipo, i, dif = 0) => achados.push({ tipo, x: X + (i & 127), z: Z + (i >> 7), k, dif: +dif.toFixed(2) });
+    for (let i = 0; i < AREA; i++) {
+      if (!deg(i)) continue; const h = c.altura[i], e = eixo[i]; if (e < 0) { por('solta', i); continue; }
+      for (const l of [1, 2]) { const j = viz(i, l); if (!deg(j) || muro(c, i, l)) continue; const d = Math.abs(c.altura[j] - h), aoLongo = (l === 1) === (e === 0); if (eixo[j] >= 0 && eixo[j] !== e) { if (d > 0.05) por('cruza', i, d); continue; } if (!aoLongo) { if (d > 0.05) por('lado', i, d); continue; } if (d > 0.05) { const a = larg(i), b = larg(j); if (a[0] !== b[0] || a[1] !== b[1]) por('emenda', i, d); } }
+      for (const l of [sobe[i], OP[sobe[i]]]) { const j = viz(i, l); if (j < 0) continue; const v = perto(i, l, h); if (v !== v) por('solta', i); }
+      if (k === 0 && !c.comodo[i]) for (const l of e === 1 ? [3, 1] : [0, 2]) { const j = viz(i, sobe[i]); if (!deg(j) || eixo[j] !== e) continue; const a = viz(i, l), b = viz(j, l); if (a < 0 || b < 0 || deg(a) || deg(b)) continue; /* porta e portão que abrem no lance contam como fechamento */ const tem = (q, v) => ((c.parede[q] >> (l * 4)) & 15) || ((c.parede[v] >> (OP[l] * 4)) & 15); if (!tem(i, a) !== !tem(j, b)) por('mureta', i); }
+    }
+  } return achados;
+}

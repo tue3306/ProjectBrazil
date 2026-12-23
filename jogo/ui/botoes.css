@@ -1,0 +1,76 @@
+/* Tudo o que se clica, numa família só. Regras, estados e onde usar cada peça: docs/PADROES_DE_TELA.md.
+   Duas matérias: no escuro (menus, HUD, abas) a peça é osso à luz de vela; no papel (folhas dos painéis) é tinta. A forma, a letra e os estados são os mesmos. */
+:root, .folha:is(.cimento, .azulejo), .no-escuro {
+  --p-texto: #ece8dc; --p-fraco: #b4b0a2; --p-fundo: rgba(236, 232, 220, .07); --p-fio: rgba(236, 232, 220, .36); --p-cheio: #ece8dc; --p-cheio-2: #fffdf4; --p-cheio-texto: #15110c; --p-toque: rgba(255, 157, 80, .13); --p-marca: #ff9d50; --p-foco: #ff9d50; --p-luz: rgba(255, 150, 66, .34); --p-motivo: #ffc488; --p-ruim: #f3a898; --p-ruim-fio: rgba(214, 92, 74, .75); --p-ruim-cheio: #8c1c14;
+}
+.folha, .menu-acoes, .papel-claro {
+  --p-texto: #1b1713; --p-fraco: #4a3f31; --p-fundo: rgba(255, 250, 235, .3); --p-fio: rgba(27, 23, 19, .5); --p-cheio: #211b16; --p-cheio-2: #000; --p-cheio-texto: #f6efdc; --p-toque: rgba(27, 23, 19, .11); --p-marca: #8c1c14; --p-foco: #8c1c14; --p-luz: rgba(27, 23, 19, .3); --p-motivo: #7d1f18; --p-ruim: #7d1f18; --p-ruim-fio: rgba(125, 31, 24, .7); --p-ruim-cheio: #7d1f18;
+}
+:focus-visible { outline: .16rem solid var(--p-foco); outline-offset: .2rem; border-radius: .22rem }
+
+/* ---- botão ---- */
+.botao { position: relative; display: inline-flex; flex-wrap: wrap; align-items: center; gap: .1rem .65rem; min-height: 2.6rem; padding: .48rem 1.15rem; border: .08rem solid var(--p-fio); border-radius: .22rem; color: var(--p-texto); background: var(--p-fundo); font: 600 1.06rem/1.2 var(--letra); transition: background-color .1s, color .1s, border-color .1s, box-shadow .16s, transform .07s }
+.botao:is(:hover, :focus-visible):not(.impedido) { color: var(--p-cheio-texto); background: var(--p-cheio); border-color: var(--p-cheio); box-shadow: 0 0 1.5rem var(--p-luz) }
+.botao:active:not(.impedido) { transform: translateY(.08rem) scale(.98); box-shadow: none }
+/* a ação principal da folha: cheia desde o começo */
+.botao.forte:not(.impedido) { color: var(--p-cheio-texto); background: var(--p-cheio); border-color: var(--p-cheio) } .botao.forte:is(:hover, :focus-visible):not(.impedido) { background: var(--p-cheio-2); border-color: var(--p-cheio-2); box-shadow: 0 0 0 .1rem var(--p-marca), 0 0 1.8rem var(--p-luz) }
+/* o que não tem volta: contorno de sangue seco, e sempre pergunta antes */
+.botao.perigo:not(.impedido) { color: var(--p-ruim); border-color: var(--p-ruim-fio); background: none } .botao.perigo:is(:hover, :focus-visible, .forte):not(.impedido) { color: #fff3e8; background: var(--p-ruim-cheio); border-color: var(--p-ruim-cheio); box-shadow: 0 0 1.5rem rgba(140, 28, 20, .5) }
+.botao.pequeno { min-height: 2.05rem; padding: .26rem .75rem; font-size: .98rem } .botao.claro { background: none; border-color: transparent; padding-inline: .9rem } .botao.claro:first-child { margin-left: -.9rem } .botao.claro:is(:hover, :focus-visible):not(.impedido) { background: var(--p-cheio); border-color: var(--p-cheio) }
+.botao .desenho { width: 1.35em; height: 1.35em }
+.botao-sub, .botao-motivo { flex-basis: 100%; font: 400 var(--t-peq)/1.28 var(--letra) } .botao-sub { opacity: .82 } .botao-motivo:empty { display: none } .botao-motivo { color: var(--p-motivo) }
+/* não dá agora: tracejado, e o porquê escrito embaixo */
+.botao.impedido { color: var(--p-fraco); background: none; border-style: dashed; cursor: not-allowed }
+.nega { animation: nega .28s } @keyframes nega { 25% { transform: translateX(-.35rem) } 60% { transform: translateX(.28rem) } 85% { transform: translateX(-.12rem) } }
+
+/* ---- tecla ---- */
+.tecla { display: inline-grid; place-content: center; min-width: 1.75em; min-height: 1.6em; padding: .08em .42em; border-radius: .24em; background: #ece8dc; color: #15110c; font: 600 .86em/1.2 var(--letra); text-align: center; white-space: nowrap; box-shadow: 0 0 0 .07em rgba(0, 0, 0, .45) }
+.folha .tecla, .menu-acoes .tecla { background: #211b16; color: #f6efdc; box-shadow: none } .botao .tecla { margin-left: .15rem; background: none; color: inherit; box-shadow: inset 0 0 0 .09em currentColor; opacity: .78 }
+
+/* ---- escolher um entre poucos: uma tira só, o escolhido fica cheio ---- */
+.escolha { display: inline-flex; flex-wrap: wrap; gap: .14rem; width: fit-content; max-width: 100%; padding: .16rem; border: .08rem solid var(--p-fio); border-radius: .3rem; background: var(--p-fundo) }
+.escolha-op { min-height: 2.05rem; padding: .26rem .85rem; border-radius: .17rem; color: var(--p-fraco); font: 600 1.02rem/1.2 var(--letra); transition: background-color .1s, color .1s } .escolha-op:hover { color: var(--p-texto); background: var(--p-toque) } .escolha-op.atual { color: var(--p-cheio-texto); background: var(--p-cheio) } .escolha-op:focus-visible { outline-offset: .1rem }
+
+/* ---- ligado e desligado ---- */
+.interruptor { display: inline-flex; align-items: center; gap: .75rem; width: fit-content; min-height: 2.4rem; padding: .2rem .2rem; border-radius: .3rem; color: var(--p-texto) } .interruptor-texto:empty { display: none }
+.chave-luz { flex: none; position: relative; width: 3rem; height: 1.6rem; border: .1rem solid var(--p-fraco); border-radius: 1rem; background: none; transition: background-color .15s, border-color .15s } .chave-luz i { position: absolute; left: .19rem; top: 50%; width: 1.02rem; height: 1.02rem; margin-top: -.51rem; border-radius: 50%; background: var(--p-fraco); transition: transform .15s ease-in-out, background-color .15s, box-shadow .2s }
+.interruptor:hover .chave-luz { border-color: var(--p-texto); background: var(--p-toque) } [aria-checked=true] > .chave-luz { border-color: var(--p-cheio); background: var(--p-cheio) } .interruptor[aria-checked=true]:hover .chave-luz { background: var(--p-cheio-2) } [aria-checked=true] > .chave-luz i { transform: translateX(1.38rem); background: #ff8a34; box-shadow: 0 0 .5rem .1rem rgba(255, 138, 52, .8) }
+.interruptor-estado { font: 600 1.02rem/1.2 var(--letra) } [aria-checked=false] > .interruptor-estado { color: var(--p-fraco) }
+
+/* ---- régua: o trecho cheio mostra quanto, e o número diz ---- */
+.deslizante { display: flex; align-items: center; gap: 1rem; min-width: 12rem }
+.regua { --parte: .5; flex: 1; min-width: 0; appearance: none; height: 2.2rem; margin: 0; border-radius: .22rem; cursor: pointer; background: linear-gradient(90deg, var(--p-cheio) calc(.6rem + var(--parte) * (100% - 1.2rem)), var(--p-fio) 0) 0 50%/100% .2rem no-repeat }
+.regua::-webkit-slider-thumb { appearance: none; width: 1.2rem; height: 1.2rem; border: 0; border-radius: 50%; background: var(--p-cheio); box-shadow: 0 0 0 .22rem var(--p-anel, #0b0e0d); transition: box-shadow .12s, transform .12s } .regua::-moz-range-thumb { width: 1.2rem; height: 1.2rem; border: 0; border-radius: 50%; background: var(--p-cheio) } .folha { --p-anel: #c9bb95 }
+.regua:hover::-webkit-slider-thumb { transform: scale(1.12) } .regua:focus-visible { outline: 0 } .regua:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 .22rem var(--p-foco) } .regua:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 .22rem var(--p-foco) }
+.regua-valor { min-width: 4.2rem; color: var(--p-texto); font: 600 1.02rem/1.2 var(--letra); font-variant-numeric: tabular-nums; white-space: nowrap }
+
+/* ---- setas para listas longas ---- */
+.seletor { display: inline-flex; align-items: stretch; width: fit-content; max-width: 100%; border: .08rem solid var(--p-fio); border-radius: .3rem; background: var(--p-fundo); color: var(--p-texto) }
+.seletor .seta { display: grid; place-content: center; width: 2.5rem; min-height: 2.35rem; font-size: 0; border-radius: .22rem; transition: background-color .1s, color .1s } .seletor .seta::before { content: ''; width: .58rem; height: .58rem; border: solid currentColor; border-width: 0 0 .15rem .15rem; transform: translateX(.12rem) rotate(45deg) } .seletor .seta:last-child::before { transform: translateX(-.12rem) rotate(-135deg) } .seletor .seta:is(:hover, :focus-visible) { color: var(--p-cheio-texto); background: var(--p-cheio) } .seletor .seta:active { transform: scale(.94) }
+.seletor-valor { display: grid; grid-auto-flow: column; place-content: center; align-items: center; min-width: 10rem; padding: .2rem .4rem; text-align: center; font: 600 1.02rem/1.2 var(--letra) } .seletor-valor.com-amostra::before { content: ''; width: 1.05em; height: 1.05em; margin-right: .5em; border-radius: 50%; background: var(--amostra); box-shadow: 0 0 0 .1em rgba(0, 0, 0, .5) }
+
+/* ---- abas ---- */
+.aba { position: relative; min-height: 2.4rem; padding: .45rem 1rem .5rem; color: var(--p-fraco); font: 600 1.08rem/1.2 var(--letra); transition: color .1s, background-color .1s } .aba:hover { color: var(--p-texto); background: var(--p-toque) } .aba.atual { color: var(--p-texto) }
+.aba::after, .moc-folha::after { content: ''; position: absolute; left: .5rem; right: .5rem; bottom: 0; height: .22rem; background: var(--p-marca); clip-path: polygon(0 40%, 22% 8%, 48% 44%, 74% 0, 100% 34%, 97% 78%, 70% 60%, 44% 100%, 20% 62%, 1% 92%); transform: scaleX(0); transform-origin: 0 50%; transition: transform .2s cubic-bezier(.3, .7, .2, 1) } :is(.aba, .moc-folha).atual::after { transform: none } .aba:focus-visible { outline-offset: -.16rem }
+.moc-aba { position: relative; display: flex; align-items: center; gap: .7rem; min-height: 3rem; padding: .5rem 1.35rem; border-radius: .3rem .3rem 0 0; color: #c6c2b4; background: rgba(8, 11, 11, .9); font: 600 1.32rem/1.1 var(--letra); transition: background-color .1s, color .1s } .moc-aba .tecla, .moc-aba kbd { padding: .16rem .42rem; border-radius: .24em; font: 600 var(--t-mini)/1.1 var(--letra); color: inherit; background: none; box-shadow: inset 0 0 0 .08rem currentColor; opacity: .7 } .moc-aba:hover { color: #15110c; background: #c6c2b4 } .moc-aba.atual { color: #15110c; background: var(--papel-claro) }
+.moc-folha { position: relative; min-height: 2.6rem; padding: .5rem 1rem .55rem; border-radius: .3rem .3rem 0 0; color: #c6c2b4; background: rgba(8, 11, 11, .86); font: 600 1.06rem/1.2 var(--letra); transition: background-color .1s, color .1s } .moc-folha:hover { color: #15110c; background: #c6c2b4 } .moc-folha.atual { color: #fff; background: rgba(8, 11, 11, .94) }
+
+/* ---- fechar a folha ---- */
+.painel-fechar { position: absolute; right: .3rem; top: .3rem; z-index: 5; display: flex; align-items: center; justify-content: center; gap: .5rem; width: 2.5rem; height: 2.5rem; border-radius: .22rem; color: #ece8dc; background: rgba(8, 11, 11, .92); font: 500 1.5rem/1 var(--letra); transition: background-color .1s, color .1s } .painel-fechar small { display: none; font: 600 1.06rem/1.2 var(--letra) } .painel-fechar:is(:hover, :focus-visible) { color: #15110c; background: #ece8dc } .painel-fechar:active { transform: translateY(.08rem) scale(.98) } .painel.mochila .painel-fechar { top: 0; right: 0; width: auto; height: 2.75rem; padding: 0 1.1rem 0 .95rem } .painel.mochila .painel-fechar small { display: block }
+
+/* ---- linhas de lista ---- */
+.linha { position: relative; padding: .5rem .8rem; border-radius: .18rem; cursor: pointer; transition: background-color .1s } .linha:hover { background: var(--p-toque) } .linha.escolhido { background: var(--p-toque); box-shadow: inset .24rem 0 0 var(--p-marca) } .linha:focus-visible { outline-offset: -.16rem }
+
+/* ---- escolhas miúdas: etiquetas de filtro, lugares, camas ---- */
+.chip, .aba-lugar, .cama { min-height: 2.05rem; padding: .28rem .75rem; border: .08rem solid var(--p-fio); border-radius: .22rem; color: var(--p-texto); font: 600 var(--t-peq)/1.25 var(--letra); transition: background-color .1s, color .1s } :is(.chip, .aba-lugar, .cama):hover { background: var(--p-toque); border-color: var(--p-texto) } .chip.atual, .aba-lugar.atual, .cama.escolhido { color: var(--p-cheio-texto); background: var(--p-cheio); border-color: var(--p-cheio) }
+
+/* ---- lista que abre, campo de escrever ---- */
+select.ordem { min-height: 2.05rem; padding: .28rem 2rem .28rem .75rem; border: .08rem solid var(--p-fio); border-radius: .22rem; color: var(--p-texto); background: var(--p-fundo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1.500 1.500 6 6l4.500-4.500' fill='none' stroke='%231b1713' stroke-width='1.800'/%3E%3C/svg%3E") right .7rem center/.75rem no-repeat; appearance: none; font: 600 var(--t-peq)/1.25 var(--letra); max-width: 100%; cursor: pointer } select.ordem:hover { border-color: var(--p-texto) }
+.busca { position: relative; display: flex } .busca-campo { flex: 1; width: 100%; min-width: 0; min-height: 2.3rem; padding: .3rem 2.2rem .3rem .75rem; border: .08rem solid var(--p-fio); border-radius: .22rem; color: var(--p-texto); background: var(--p-fundo); font: 500 1.02rem/1.3 var(--letra); user-select: text; -webkit-user-select: text; appearance: none; caret-color: var(--p-marca) } .busca-campo:hover { border-color: var(--p-texto) } .busca-campo:focus { outline: 0; border-color: var(--p-marca); box-shadow: 0 0 0 .08rem var(--p-marca) } .busca-campo::placeholder { color: var(--p-fraco); opacity: 1 } .busca-campo::-webkit-search-cancel-button { display: none }
+.busca-limpar { position: absolute; right: .25rem; top: 50%; transform: translateY(-50%); width: 1.8rem; height: 1.8rem; border-radius: .18rem; text-align: center; font-size: 1.3rem; line-height: 1; visibility: hidden } .busca-limpar:hover { background: var(--p-toque) } .busca.cheia .busca-limpar { visibility: visible }
+
+/* ---- pergunta: a tela para, e a saída segura já vem escolhida ---- */
+.pergunta.folha { width: min(34rem, 92vw); padding: 1.9rem 2.1rem 1.7rem; transform: none; color: #ece8dc; border-radius: .3rem; background: #0d1110; box-shadow: 0 0 0 .08rem rgba(236, 232, 220, .2), 0 2rem 5rem rgba(0, 0, 0, .8); --p-texto: #ece8dc; --p-fraco: #b4b0a2; --p-fundo: rgba(236, 232, 220, .07); --p-fio: rgba(236, 232, 220, .36); --p-cheio: #ece8dc; --p-cheio-2: #fffdf4; --p-cheio-texto: #15110c; --p-marca: #ff9d50; --p-foco: #ff9d50; --p-luz: rgba(255, 150, 66, .34); --p-ruim: #f3a898; --p-ruim-fio: rgba(214, 92, 74, .75); --p-ruim-cheio: #8c1c14 } .pergunta.folha::before, .pergunta.folha::after { display: none } .pergunta .cartaz { margin: 0 0 .7rem; font: 600 1.55rem/1.2 var(--letra); text-transform: none; letter-spacing: 0 } .pergunta p { color: #c6c2b4; font-size: 1.08rem; line-height: 1.5 } .pergunta-botoes { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem }
+
+/* ---- acessibilidade ---- */
+html[data-contraste=sim] { --p-fio: #fff; --p-fraco: #fff } html[data-contraste=sim] .folha { --p-fio: #000; --p-fraco: #000 } html[data-contraste=sim] .botao { border-width: .14rem }

@@ -1,0 +1,1138 @@
+{
+ "grupos": [
+  {
+   "id": "tempo",
+   "nome": "pessoa.opcao.grupo.tempo"
+  },
+  {
+   "id": "ameaca",
+   "nome": "pessoa.opcao.grupo.ameaca"
+  },
+  {
+   "id": "corpo",
+   "nome": "pessoa.opcao.grupo.corpo"
+  },
+  {
+   "id": "mundo",
+   "nome": "pessoa.opcao.grupo.mundo"
+  },
+  {
+   "id": "gente",
+   "nome": "pessoa.opcao.grupo.gente"
+  }
+ ],
+ "padrao": "padrao",
+ "tabela": {
+  "minutosPorDia": {
+   "nome": "pessoa.opcao.minutosPorDia",
+   "texto": "pessoa.opcao.minutosPorDia.texto",
+   "grupo": "tempo",
+   "tipo": "escolha",
+   "padrao": 60,
+   "valores": [
+    {
+     "v": 30,
+     "nome": "pessoa.opcao.minutosPorDia.30"
+    },
+    {
+     "v": 45,
+     "nome": "pessoa.opcao.minutosPorDia.45"
+    },
+    {
+     "v": 60,
+     "nome": "pessoa.opcao.minutosPorDia.60"
+    },
+    {
+     "v": 90,
+     "nome": "pessoa.opcao.minutosPorDia.90"
+    },
+    {
+     "v": 120,
+     "nome": "pessoa.opcao.minutosPorDia.120"
+    },
+    {
+     "v": 180,
+     "nome": "pessoa.opcao.minutosPorDia.180"
+    }
+   ]
+  },
+  "mes": {
+   "nome": "pessoa.opcao.mes",
+   "texto": "pessoa.opcao.mes.texto",
+   "grupo": "tempo",
+   "tipo": "escolha",
+   "padrao": 6,
+   "valores": [
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.mes.1"
+    },
+    {
+     "v": 2,
+     "nome": "pessoa.opcao.mes.2"
+    },
+    {
+     "v": 3,
+     "nome": "pessoa.opcao.mes.3"
+    },
+    {
+     "v": 4,
+     "nome": "pessoa.opcao.mes.4"
+    },
+    {
+     "v": 5,
+     "nome": "pessoa.opcao.mes.5"
+    },
+    {
+     "v": 6,
+     "nome": "pessoa.opcao.mes.6"
+    },
+    {
+     "v": 7,
+     "nome": "pessoa.opcao.mes.7"
+    },
+    {
+     "v": 8,
+     "nome": "pessoa.opcao.mes.8"
+    },
+    {
+     "v": 9,
+     "nome": "pessoa.opcao.mes.9"
+    },
+    {
+     "v": 10,
+     "nome": "pessoa.opcao.mes.10"
+    },
+    {
+     "v": 11,
+     "nome": "pessoa.opcao.mes.11"
+    },
+    {
+     "v": 12,
+     "nome": "pessoa.opcao.mes.12"
+    }
+   ]
+  },
+  "populacao": {
+   "nome": "pessoa.opcao.populacao",
+   "texto": "pessoa.opcao.populacao.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.populacao.0"
+    },
+    {
+     "v": 0.35,
+     "nome": "pessoa.opcao.populacao.0_35"
+    },
+    {
+     "v": 0.7,
+     "nome": "pessoa.opcao.populacao.0_7"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.populacao.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.populacao.1_6"
+    },
+    {
+     "v": 2.5,
+     "nome": "pessoa.opcao.populacao.2_5"
+    }
+   ]
+  },
+  "velocidade_serenados": {
+   "nome": "pessoa.opcao.velocidade_serenados",
+   "texto": "pessoa.opcao.velocidade_serenados.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0.7,
+     "nome": "pessoa.opcao.velocidade_serenados.0_7"
+    },
+    {
+     "v": 0.85,
+     "nome": "pessoa.opcao.velocidade_serenados.0_85"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.velocidade_serenados.1"
+    },
+    {
+     "v": 1.15,
+     "nome": "pessoa.opcao.velocidade_serenados.1_15"
+    },
+    {
+     "v": 1.35,
+     "nome": "pessoa.opcao.velocidade_serenados.1_35"
+    }
+   ]
+  },
+  "resistencia_serenados": {
+   "nome": "pessoa.opcao.resistencia_serenados",
+   "texto": "pessoa.opcao.resistencia_serenados.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0.6,
+     "nome": "pessoa.opcao.resistencia_serenados.0_6"
+    },
+    {
+     "v": 0.8,
+     "nome": "pessoa.opcao.resistencia_serenados.0_8"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.resistencia_serenados.1"
+    },
+    {
+     "v": 1.3,
+     "nome": "pessoa.opcao.resistencia_serenados.1_3"
+    },
+    {
+     "v": 1.7,
+     "nome": "pessoa.opcao.resistencia_serenados.1_7"
+    }
+   ]
+  },
+  "influencia_umidade": {
+   "nome": "pessoa.opcao.influencia_umidade",
+   "texto": "pessoa.opcao.influencia_umidade.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.influencia_umidade.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.influencia_umidade.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.influencia_umidade.1"
+    },
+    {
+     "v": 1.4,
+     "nome": "pessoa.opcao.influencia_umidade.1_4"
+    }
+   ]
+  },
+  "variacoes": {
+   "nome": "pessoa.opcao.variacoes",
+   "texto": "pessoa.opcao.variacoes.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.variacoes.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.variacoes.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.variacoes.1"
+    },
+    {
+     "v": 1.7,
+     "nome": "pessoa.opcao.variacoes.1_7"
+    }
+   ]
+  },
+  "ameaca_crescente": {
+   "nome": "pessoa.opcao.ameaca_crescente",
+   "texto": "pessoa.opcao.ameaca_crescente.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.ameaca_crescente.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.ameaca_crescente.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.ameaca_crescente.1"
+    },
+    {
+     "v": 1.8,
+     "nome": "pessoa.opcao.ameaca_crescente.1_8"
+    }
+   ]
+  },
+  "reposicao": {
+   "nome": "pessoa.opcao.reposicao",
+   "texto": "pessoa.opcao.reposicao.texto",
+   "grupo": "ameaca",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.reposicao.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.reposicao.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.reposicao.1"
+    },
+    {
+     "v": 2,
+     "nome": "pessoa.opcao.reposicao.2"
+    }
+   ]
+  },
+  "modo": {
+   "nome": "pessoa.opcao.modo",
+   "texto": "pessoa.opcao.modo.texto",
+   "grupo": "ameaca",
+   "tipo": "escolha",
+   "padrao": "vida",
+   "valores": [
+    {
+     "v": "vida",
+     "nome": "pessoa.opcao.modo.vida"
+    },
+    {
+     "v": "cerco",
+     "nome": "pessoa.opcao.modo.cerco"
+    }
+   ]
+  },
+  "ondas": {
+   "nome": "pessoa.opcao.ondas",
+   "texto": "pessoa.opcao.ondas.texto",
+   "grupo": "ameaca",
+   "tipo": "escolha",
+   "padrao": "irregulares",
+   "valores": [
+    {
+     "v": "desligadas",
+     "nome": "pessoa.opcao.ondas.desligadas"
+    },
+    {
+     "v": "irregulares",
+     "nome": "pessoa.opcao.ondas.irregulares"
+    },
+    {
+     "v": "marcadas",
+     "nome": "pessoa.opcao.ondas.marcadas"
+    }
+   ]
+  },
+  "letalidade": {
+   "nome": "pessoa.opcao.letalidade",
+   "texto": "pessoa.opcao.letalidade.texto",
+   "grupo": "corpo",
+   "tipo": "escolha",
+   "padrao": "sempre",
+   "valores": [
+    {
+     "v": "sempre",
+     "nome": "pessoa.opcao.letalidade.sempre"
+    },
+    {
+     "v": "raros_casos",
+     "nome": "pessoa.opcao.letalidade.raros_casos"
+    },
+    {
+     "v": "desligada",
+     "nome": "pessoa.opcao.letalidade.desligada"
+    }
+   ]
+  },
+  "fome": {
+   "nome": "pessoa.opcao.fome",
+   "texto": "pessoa.opcao.fome.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.fome.0"
+    },
+    {
+     "v": 0.6,
+     "nome": "pessoa.opcao.fome.0_6"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.fome.1"
+    },
+    {
+     "v": 1.35,
+     "nome": "pessoa.opcao.fome.1_35"
+    }
+   ]
+  },
+  "sede": {
+   "nome": "pessoa.opcao.sede",
+   "texto": "pessoa.opcao.sede.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.sede.0"
+    },
+    {
+     "v": 0.6,
+     "nome": "pessoa.opcao.sede.0_6"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.sede.1"
+    },
+    {
+     "v": 1.35,
+     "nome": "pessoa.opcao.sede.1_35"
+    }
+   ]
+  },
+  "sono": {
+   "nome": "pessoa.opcao.sono",
+   "texto": "pessoa.opcao.sono.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.sono.0"
+    },
+    {
+     "v": 0.7,
+     "nome": "pessoa.opcao.sono.0_7"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.sono.1"
+    },
+    {
+     "v": 1.2,
+     "nome": "pessoa.opcao.sono.1_2"
+    }
+   ]
+  },
+  "doencas": {
+   "nome": "pessoa.opcao.doencas",
+   "texto": "pessoa.opcao.doencas.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.doencas.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.doencas.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.doencas.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.doencas.1_6"
+    }
+   ]
+  },
+  "banheiro": {
+   "nome": "pessoa.opcao.banheiro",
+   "texto": "pessoa.opcao.banheiro.texto",
+   "grupo": "corpo",
+   "tipo": "liga",
+   "padrao": false,
+   "valores": [
+    {
+     "v": false,
+     "nome": "pessoa.opcao.banheiro.false"
+    },
+    {
+     "v": true,
+     "nome": "pessoa.opcao.banheiro.true"
+    }
+   ]
+  },
+  "ciclo": {
+   "nome": "pessoa.opcao.ciclo",
+   "texto": "pessoa.opcao.ciclo.texto",
+   "grupo": "corpo",
+   "tipo": "liga",
+   "padrao": false,
+   "valores": [
+    {
+     "v": false,
+     "nome": "pessoa.opcao.ciclo.false"
+    },
+    {
+     "v": true,
+     "nome": "pessoa.opcao.ciclo.true"
+    }
+   ]
+  },
+  "aprendizado": {
+   "nome": "pessoa.opcao.aprendizado",
+   "texto": "pessoa.opcao.aprendizado.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.aprendizado.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.aprendizado.1"
+    },
+    {
+     "v": 1.5,
+     "nome": "pessoa.opcao.aprendizado.1_5"
+    },
+    {
+     "v": 2.5,
+     "nome": "pessoa.opcao.aprendizado.2_5"
+    }
+   ]
+  },
+  "esquecimento": {
+   "nome": "pessoa.opcao.esquecimento",
+   "texto": "pessoa.opcao.esquecimento.texto",
+   "grupo": "corpo",
+   "tipo": "multiplicador",
+   "padrao": 0,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.esquecimento.0"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.esquecimento.1"
+    },
+    {
+     "v": 2,
+     "nome": "pessoa.opcao.esquecimento.2"
+    }
+   ]
+  },
+  "morte_permanente": {
+   "nome": "pessoa.opcao.morte_permanente",
+   "texto": "pessoa.opcao.morte_permanente.texto",
+   "grupo": "corpo",
+   "tipo": "liga",
+   "padrao": true,
+   "valores": [
+    {
+     "v": true,
+     "nome": "pessoa.opcao.morte_permanente.true"
+    },
+    {
+     "v": false,
+     "nome": "pessoa.opcao.morte_permanente.false"
+    }
+   ]
+  },
+  "heranca": {
+   "nome": "pessoa.opcao.heranca",
+   "texto": "pessoa.opcao.heranca.texto",
+   "grupo": "corpo",
+   "tipo": "escolha",
+   "padrao": "anotacoes",
+   "valores": [
+    {
+     "v": "nada",
+     "nome": "pessoa.opcao.heranca.nada"
+    },
+    {
+     "v": "anotacoes",
+     "nome": "pessoa.opcao.heranca.anotacoes"
+    },
+    {
+     "v": "anotacoes_e_aprendizado",
+     "nome": "pessoa.opcao.heranca.anotacoes_e_aprendizado"
+    }
+   ]
+  },
+  "saque": {
+   "nome": "pessoa.opcao.saque",
+   "texto": "pessoa.opcao.saque.texto",
+   "grupo": "mundo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0.35,
+     "nome": "pessoa.opcao.saque.0_35"
+    },
+    {
+     "v": 0.65,
+     "nome": "pessoa.opcao.saque.0_65"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.saque.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.saque.1_6"
+    },
+    {
+     "v": 2.5,
+     "nome": "pessoa.opcao.saque.2_5"
+    }
+   ]
+  },
+  "queda_energia": {
+   "nome": "pessoa.opcao.queda_energia",
+   "texto": "pessoa.opcao.queda_energia.texto",
+   "grupo": "mundo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.queda_energia.0"
+    },
+    {
+     "v": 0.4,
+     "nome": "pessoa.opcao.queda_energia.0_4"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.queda_energia.1"
+    },
+    {
+     "v": 2.5,
+     "nome": "pessoa.opcao.queda_energia.2_5"
+    },
+    {
+     "v": 100,
+     "nome": "pessoa.opcao.queda_energia.100"
+    }
+   ]
+  },
+  "queda_agua": {
+   "nome": "pessoa.opcao.queda_agua",
+   "texto": "pessoa.opcao.queda_agua.texto",
+   "grupo": "mundo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.queda_agua.0"
+    },
+    {
+     "v": 0.4,
+     "nome": "pessoa.opcao.queda_agua.0_4"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.queda_agua.1"
+    },
+    {
+     "v": 2.5,
+     "nome": "pessoa.opcao.queda_agua.2_5"
+    },
+    {
+     "v": 100,
+     "nome": "pessoa.opcao.queda_agua.100"
+    }
+   ]
+  },
+  "clima": {
+   "nome": "pessoa.opcao.clima",
+   "texto": "pessoa.opcao.clima.texto",
+   "grupo": "mundo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.clima.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.clima.1"
+    },
+    {
+     "v": 1.5,
+     "nome": "pessoa.opcao.clima.1_5"
+    }
+   ]
+  },
+  "fogo": {
+   "nome": "pessoa.opcao.fogo",
+   "texto": "pessoa.opcao.fogo.texto",
+   "grupo": "mundo",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.fogo.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.fogo.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.fogo.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.fogo.1_6"
+    }
+   ]
+  },
+  "cheiro": {
+   "nome": "pessoa.opcao.cheiro",
+   "texto": "pessoa.opcao.cheiro.texto",
+   "grupo": "mundo",
+   "tipo": "escolha",
+   "padrao": "completo",
+   "valores": [
+    {
+     "v": "desligado",
+     "nome": "pessoa.opcao.cheiro.desligado"
+    },
+    {
+     "v": "sutil",
+     "nome": "pessoa.opcao.cheiro.sutil"
+    },
+    {
+     "v": "completo",
+     "nome": "pessoa.opcao.cheiro.completo"
+    }
+   ]
+  },
+  "familia": {
+   "nome": "pessoa.opcao.familia",
+   "texto": "pessoa.opcao.familia.texto",
+   "grupo": "gente",
+   "tipo": "escolha",
+   "padrao": "ninguem",
+   "valores": [
+    {
+     "v": "ninguem",
+     "nome": "pessoa.opcao.familia.ninguem"
+    },
+    {
+     "v": "um",
+     "nome": "pessoa.opcao.familia.um"
+    },
+    {
+     "v": "varios",
+     "nome": "pessoa.opcao.familia.varios"
+    }
+   ]
+  },
+  "npcs": {
+   "nome": "pessoa.opcao.npcs",
+   "texto": "pessoa.opcao.npcs.texto",
+   "grupo": "gente",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.npcs.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.npcs.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.npcs.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.npcs.1_6"
+    }
+   ]
+  },
+  "hostis": {
+   "nome": "pessoa.opcao.hostis",
+   "texto": "pessoa.opcao.hostis.texto",
+   "grupo": "gente",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.hostis.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.hostis.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.hostis.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.hostis.1_6"
+    }
+   ]
+  },
+  "eventos": {
+   "nome": "pessoa.opcao.eventos",
+   "texto": "pessoa.opcao.eventos.texto",
+   "grupo": "gente",
+   "tipo": "multiplicador",
+   "padrao": 1,
+   "valores": [
+    {
+     "v": 0,
+     "nome": "pessoa.opcao.eventos.0"
+    },
+    {
+     "v": 0.5,
+     "nome": "pessoa.opcao.eventos.0_5"
+    },
+    {
+     "v": 1,
+     "nome": "pessoa.opcao.eventos.1"
+    },
+    {
+     "v": 1.6,
+     "nome": "pessoa.opcao.eventos.1_6"
+    }
+   ]
+  },
+  "painel_para": {
+   "nome": "pessoa.opcao.painel_para",
+   "texto": "pessoa.opcao.painel_para.texto",
+   "grupo": "tempo",
+   "tipo": "escolha",
+   "padrao": "nada",
+   "valores": [
+    {
+     "v": "nada",
+     "nome": "pessoa.opcao.painel_para.nada"
+    },
+    {
+     "v": "leitura",
+     "nome": "pessoa.opcao.painel_para.leitura"
+    },
+    {
+     "v": "tudo",
+     "nome": "pessoa.opcao.painel_para.tudo"
+    }
+   ]
+  },
+  "mochila": {
+   "nome": "inicio.opcao.mochila",
+   "texto": "inicio.opcao.mochila.texto",
+   "grupo": "mundo",
+   "tipo": "liga",
+   "padrao": true,
+   "valores": [
+    {
+     "v": true,
+     "nome": "inicio.sim"
+    },
+    {
+     "v": false,
+     "nome": "inicio.nao"
+    }
+   ]
+  },
+  "celular": {
+   "nome": "inicio.opcao.celular",
+   "texto": "inicio.opcao.celular.texto",
+   "grupo": "mundo",
+   "tipo": "liga",
+   "padrao": true,
+   "valores": [
+    {
+     "v": true,
+     "nome": "inicio.sim"
+    },
+    {
+     "v": false,
+     "nome": "inicio.nao"
+    }
+   ]
+  }
+ },
+ "predefinicoes": {
+  "padrao": {
+   "nome": "pessoa.predef.padrao",
+   "texto": "pessoa.predef.padrao.texto",
+   "opcoes": {
+    "familia": "ninguem",
+    "hostis": 1,
+    "minutosPorDia": 60,
+    "mes": 6,
+    "populacao": 1,
+    "velocidade_serenados": 1,
+    "resistencia_serenados": 1,
+    "influencia_umidade": 1,
+    "variacoes": 1,
+    "ameaca_crescente": 1,
+    "reposicao": 1,
+    "modo": "vida",
+    "ondas": "irregulares",
+    "letalidade": "sempre",
+    "fome": 1,
+    "sede": 1,
+    "sono": 1,
+    "doencas": 1,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 1,
+    "esquecimento": 0,
+    "morte_permanente": true,
+    "heranca": "anotacoes",
+    "saque": 1,
+    "queda_energia": 1,
+    "queda_agua": 1,
+    "clima": 1,
+    "fogo": 1,
+    "cheiro": "completo",
+    "npcs": 1,
+    "eventos": 1,
+    "painel_para": "tudo",
+    "mochila": true,
+    "celular": true
+   }
+  },
+  "primeira_viagem": {
+   "nome": "pessoa.predef.primeira_viagem",
+   "texto": "pessoa.predef.primeira_viagem.texto",
+   "opcoes": {
+    "familia": "um",
+    "hostis": 0.5,
+    "minutosPorDia": 90,
+    "mes": 6,
+    "populacao": 0.35,
+    "velocidade_serenados": 0.85,
+    "resistencia_serenados": 0.8,
+    "influencia_umidade": 1,
+    "variacoes": 1,
+    "ameaca_crescente": 0.5,
+    "reposicao": 0.5,
+    "modo": "vida",
+    "ondas": "desligadas",
+    "letalidade": "raros_casos",
+    "fome": 0.6,
+    "sede": 0.6,
+    "sono": 0.7,
+    "doencas": 0.5,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 1.5,
+    "esquecimento": 0,
+    "morte_permanente": true,
+    "heranca": "anotacoes_e_aprendizado",
+    "saque": 1.6,
+    "queda_energia": 2.5,
+    "queda_agua": 2.5,
+    "clima": 1,
+    "fogo": 1,
+    "cheiro": "sutil",
+    "npcs": 1,
+    "eventos": 1,
+    "painel_para": "tudo",
+    "mochila": true,
+    "celular": true
+   }
+  },
+  "vida_dura": {
+   "nome": "pessoa.predef.vida_dura",
+   "texto": "pessoa.predef.vida_dura.texto",
+   "opcoes": {
+    "familia": "ninguem",
+    "hostis": 1,
+    "minutosPorDia": 60,
+    "mes": 6,
+    "populacao": 1,
+    "velocidade_serenados": 1,
+    "resistencia_serenados": 1,
+    "influencia_umidade": 1,
+    "variacoes": 1,
+    "ameaca_crescente": 1,
+    "reposicao": 1,
+    "modo": "vida",
+    "ondas": "irregulares",
+    "letalidade": "sempre",
+    "fome": 1,
+    "sede": 1,
+    "sono": 1,
+    "doencas": 1,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 1,
+    "esquecimento": 0,
+    "morte_permanente": true,
+    "heranca": "anotacoes",
+    "saque": 1,
+    "queda_energia": 1,
+    "queda_agua": 1,
+    "clima": 1,
+    "fogo": 1,
+    "cheiro": "completo",
+    "npcs": 1,
+    "eventos": 1,
+    "painel_para": "nada",
+    "mochila": true,
+    "celular": true
+   }
+  },
+  "sem_choro": {
+   "nome": "pessoa.predef.sem_choro",
+   "texto": "pessoa.predef.sem_choro.texto",
+   "opcoes": {
+    "familia": "ninguem",
+    "hostis": 1.6,
+    "minutosPorDia": 60,
+    "mes": 9,
+    "populacao": 1.6,
+    "velocidade_serenados": 1.15,
+    "resistencia_serenados": 1.3,
+    "influencia_umidade": 1.4,
+    "variacoes": 1.7,
+    "ameaca_crescente": 1.8,
+    "reposicao": 2,
+    "modo": "vida",
+    "ondas": "irregulares",
+    "letalidade": "sempre",
+    "fome": 1.35,
+    "sede": 1.35,
+    "sono": 1.2,
+    "doencas": 1.6,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 0.5,
+    "esquecimento": 1,
+    "morte_permanente": true,
+    "heranca": "nada",
+    "saque": 0.35,
+    "queda_energia": 0,
+    "queda_agua": 0.4,
+    "clima": 1.5,
+    "fogo": 1.6,
+    "cheiro": "completo",
+    "npcs": 0.5,
+    "eventos": 1.6,
+    "painel_para": "nada",
+    "mochila": true,
+    "celular": true
+   }
+  },
+  "construcao": {
+   "nome": "pessoa.predef.construcao",
+   "texto": "pessoa.predef.construcao.texto",
+   "opcoes": {
+    "familia": "varios",
+    "hostis": 0,
+    "minutosPorDia": 120,
+    "mes": 6,
+    "populacao": 0.35,
+    "velocidade_serenados": 0.7,
+    "resistencia_serenados": 0.8,
+    "influencia_umidade": 1,
+    "variacoes": 0.5,
+    "ameaca_crescente": 0,
+    "reposicao": 0,
+    "modo": "vida",
+    "ondas": "desligadas",
+    "letalidade": "desligada",
+    "fome": 0.6,
+    "sede": 0.6,
+    "sono": 0.7,
+    "doencas": 0.5,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 1.5,
+    "esquecimento": 0,
+    "morte_permanente": false,
+    "heranca": "anotacoes_e_aprendizado",
+    "saque": 2.5,
+    "queda_energia": 1,
+    "queda_agua": 1,
+    "clima": 1,
+    "fogo": 0.5,
+    "cheiro": "sutil",
+    "npcs": 1,
+    "eventos": 0.5,
+    "painel_para": "leitura",
+    "mochila": true,
+    "celular": true
+   }
+  },
+  "cerco": {
+   "nome": "pessoa.predef.cerco",
+   "texto": "pessoa.predef.cerco.texto",
+   "opcoes": {
+    "familia": "ninguem",
+    "hostis": 1,
+    "minutosPorDia": 60,
+    "mes": 6,
+    "populacao": 0.35,
+    "velocidade_serenados": 1,
+    "resistencia_serenados": 1,
+    "influencia_umidade": 1,
+    "variacoes": 1,
+    "ameaca_crescente": 0,
+    "reposicao": 0,
+    "modo": "cerco",
+    "ondas": "desligadas",
+    "letalidade": "sempre",
+    "fome": 0.6,
+    "sede": 0.6,
+    "sono": 0.7,
+    "doencas": 1,
+    "banheiro": false,
+    "ciclo": false,
+    "aprendizado": 1,
+    "esquecimento": 0,
+    "morte_permanente": true,
+    "heranca": "anotacoes",
+    "saque": 1,
+    "queda_energia": 1,
+    "queda_agua": 1,
+    "clima": 1,
+    "fogo": 1,
+    "cheiro": "completo",
+    "npcs": 0.5,
+    "eventos": 0.5,
+    "painel_para": "nada",
+    "mochila": false,
+    "celular": false
+   }
+  }
+ }
+}

@@ -1,0 +1,6 @@
+// Superfícies: cada nome é uma camada da textura em lista. A cor vem do vértice; a textura dá grão, junta, veio e relevo.
+// Só acrescente no fim: outros arquivos guardam o número.
+export const SUPERFICIES = ['liso', 'tijolo', 'bloco', 'reboco', 'reboco_descascado', 'concreto', 'madeira', 'tabua_velha', 'metal', 'metal_enferrujado', 'zinco', 'telha', 'pano', 'malha', 'jeans', 'couro', 'pele', 'cabelo', 'carne', 'osso', 'sangue', 'azulejo', 'ceramica', 'pastilha', 'taco', 'marmore', 'carpete', 'asfalto', 'terra', 'grama', 'areia', 'lama', 'paralelepipedo', 'pedra_portuguesa', 'calcada', 'brita', 'pedra', 'casca', 'folha', 'palha', 'plastico', 'borracha', 'vidro', 'papel', 'papelao', 'lona', 'mofo', 'entulho', 'agua', 'cobogo', 'laje', 'tela_malha', 'ferrugem_pintura', 'pelo', 'comida', 'fungo',
+  'piso_ceramica', 'chapisco', 'pichacao', 'folhico', 'lataria',
+  'gasto', 'folha_ramo', 'folha_miuda', 'flor_cacho', 'folha_tapete', 'farol']; // as cinco últimas são desenho com lugar marcado (superfície + 300, lugar em aux.yz): copa em texturas_folha.js e modelos/_folhagem.js, com a = onde há folha; farol e lanterna em texturas_carro.js. gasto não é matéria: r = distância à trinca comprida, g = distância à trinca miúda (couro de jacaré), a = casca de tinta que solta (material_fora.js)
+export const SUP = Object.fromEntries(SUPERFICIES.map((n, i) => [n, i]));

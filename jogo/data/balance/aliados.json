@@ -1,0 +1,30 @@
+{
+ "indole": {
+  "pesos": { "firme": 7, "interesseiro": 2, "falso": 1 },
+  "colapso": { "firme": -2.2, "interesseiro": 1.4, "falso": 1.2 },
+  "fama": { "firme": 1.4, "interesseiro": -0.8, "falso": -0.7 },
+  "minimo": 0.25,
+  "deduz": { "falso": 0.27, "interesseiro": 0.42 },
+  "tracos": {
+   "firme": { "honestidade": [0.6, 0.95], "lealdade": [0.55, 0.95], "bondade": [0.45, 0.9] },
+   "interesseiro": { "honestidade": [0.32, 0.6], "lealdade": [0.25, 0.52] },
+   "falso": { "honestidade": [0.05, 0.3], "lealdade": [0.05, 0.3], "bondade": [0.1, 0.42] }
+  }
+ },
+ "fama": { "divide": 9, "mau": 1.6 },
+ "assobio": { "alcance_m": 32, "ouve_m": 40, "espera_h": 5, "vem": 0.45, "folga_s": 3 },
+ "chamar": { "conf": 0.42, "anda_m_min": 55, "demora_min": [12, 45], "max_min": 260, "fica_h": 10, "folga_h": 40, "custo_h": 3, "custo_dias": 3, "gasta_carga": 0.06, "escuta": 0.07, "escuta_colapso": 0.22, "recado_h": [7, 10], "desiste_dias": 3, "aparece_m": [15, 40] },
+ "trato": { "comida_dias": 2, "parte_dias": 3, "parte_dia_h": 2.5, "interesseiro_cobra": 1.8, "fome": 0.62, "falha_conf": 0.06, "fica_conf": 0.4 },
+ "trama": {
+  "firme": { "chance": 0.35, "sinais": [1, 1], "primeiro_h": [18, 90], "dias": [99, 99] },
+  "interesseiro": { "chance": 1, "sinais": [2, 3], "primeiro_h": [6, 26], "dias": [4, 8] },
+  "falso": { "chance": 1, "sinais": [3, 4], "primeiro_h": [4, 18], "dias": [3, 6] },
+  "entre_h": [7, 26], "minimo": 2, "perto_m": 6, "costas": 1.6, "vigia_dias": 2, "vigia_basta": 0.3, "denuncia": 0.5,
+  "leva": { "interesseiro": 2, "falso": 6 }, "comparsas": [2, 3], "longe_m": 30, "longe_vive_m": 280, "exige": 0.5, "volta_dias": [3, 8]
+ },
+ "teste": { "horas": [10, 16], "falha": { "firme": 0.02, "interesseiro": 0.5, "falso": 0.85 }, "passou_conf": 0.05, "respiro_dias": 2 },
+ "confronto": { "base": 0.18, "por_sinal": 0.13, "por_conversa": 0.03, "prova": 0.4, "medo": 0.25, "ofende": 0.08, "apressa_h": 20 },
+ "perdao": { "vira": { "firme": 1, "interesseiro": 0.6, "falso": 0.25 }, "ajuda": 0.22, "por_conversa": 0.025, "repete": 0.3, "conf": 0.5 },
+ "amigo": { "salva_m": 4.6, "salva_conf": 0.5, "salva_chance": 0.45, "salva_dias": 3, "salva_mordido": 0.22, "divide_dias": 1.5, "divide_fome": 0.55, "divide_conf": 0.4, "volta_conf": 0.52, "volta_dias": 5, "volta_chance": 0.55, "volta_m": [12, 26], "volta_fica_h": 8 },
+ "tarefas": { "cobre_m": 1.7, "cobre_ve_m": 9, "cobre_avisa_s": 9, "cobre_ataque_s": 14, "porta_m": 8, "porta_dano": 0.3, "porta_cansa": 0.004, "carga_kg": 16 }
+}

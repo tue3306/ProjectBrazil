@@ -1,0 +1,13 @@
+{
+ "miudeza": { "vezes": 1, "beirada": 2.1, "aberto": 0.62, "vento": 1.7 },
+ "sangue": { "vezes": 1 },
+ "carros": { "vezes": 1, "queimado": 0.22, "batido": 0.6 },
+ "plantas": { "vezes": 1 },
+ "favela": { "degrau_m": 0.75 },
+ "inicio": { "raio_m": 130, "acaso": 0.35, "tentativas": 24 },
+ "desgaste": {
+  "ate_dia": 1825, "pressa": 1.5, "longe_m": 26, "chao_por_setor": 420, "chao_dia": 12, "terra_dia": 420, "por_predio": 70, "area_por_ponto": 7,
+  "pesos": { "reboco": 4, "vidro": 2.4, "telhado": 1.4, "mato": 1.6, "mofo": 1.6 }, "dia": { "reboco": 40, "vidro": 20, "telhado": 200, "mato": 150, "mofo": 60 },
+  "erosao": { "chuva_min": 0.35, "horas_por_sulco": 5, "max_por_setor": 26, "comprimento": 18, "corte_m": 0.11, "fundo_m": 0.24 }
+ }
+}

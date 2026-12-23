@@ -1,0 +1,193 @@
+/* ProjectBrazil: papel manchado, etiqueta de feira, lambe-lambe rasgado e azulejo rachado.
+   Para quem faz painel: use as variáveis abaixo e as classes .folha.papel, .folha.bloco, .folha.lambe, .folha.azulejo, .folha.cimento, .etiqueta, .botao, .lista, .abas, .barra, .cartaz (título), .mao (letra de mão), .urgente, .fraco, .vazio, .rolagem.
+   As texturas (--tx-*, --m-*) são pintadas em ui/papelaria.js quando o jogo abre; toda classe tem cor lisa de reserva. */
+@font-face { font-family: 'Plex'; src: url(/assets/fontes/plex-400.woff2) format('woff2'); font-weight: 400; font-display: swap }
+@font-face { font-family: 'Plex'; src: url(/assets/fontes/plex-500.woff2) format('woff2'); font-weight: 500; font-display: swap }
+@font-face { font-family: 'Plex'; src: url(/assets/fontes/plex-600.woff2) format('woff2'); font-weight: 600; font-display: swap }
+@font-face { font-family: 'Plex'; src: url(/assets/fontes/plex-700.woff2) format('woff2'); font-weight: 700; font-display: swap }
+:root {
+  --escala: 1;
+  /* cores: a base é a paleta "Interface" das referências; as de uso saem dela, puxadas para sujo e escuro */
+  --base-fundo: #17221f; --base-papel: #f1e9d2; --base-etiqueta: #e0a526; --base-azulejo: #1f4f4b; --base-urgente: #a8433a;
+  --fundo: color-mix(in srgb, var(--base-fundo) 40%, #010000); --fundo-2: #121816; --fundo-3: #1b2320; --noite: rgba(6, 9, 8, .82);
+  --papel: color-mix(in srgb, var(--base-papel) 70%, #5b3c00); --papel-claro: color-mix(in srgb, var(--base-papel) 86%, #633600); --papel-escuro: #9a8b69; --tinta: #1b1713; --tinta-2: #453b2f; --tinta-fraca: #453a2c;
+  --osso: #e2d8bf; --osso-fraco: #b9b098; --cinza: #6d6f66;
+  --etiqueta: color-mix(in srgb, var(--base-etiqueta) 88%, #200000); --etiqueta-escura: #8d5f10; --azulejo: color-mix(in srgb, var(--base-azulejo) 89%, #000); --azulejo-claro: #3d7a72; --azulejo-escuro: #0f2725; --rejunte: #0b1413;
+  --urgente: var(--base-urgente); --urgente-papel: #8a231c; --sangue: #4d0c0a; --sangue-fresco: #96170f; --ferrugem: #7a3c22; --mofo: #56613f; --gota: #49b8a0; --bom: #5f8a55; --bom-papel: #3c5a33; --alerta: #c98f1e; --alerta-papel: #875708;
+  /* menus: osso à luz de vela */
+  --cera: #ece8dc; --cera-2: #c6c2b4; --cera-3: #98958a; --vela: #ff9d50; --carvao: #15110c;
+  /* letras */
+  --letra: 'Plex', 'IBM Plex Sans', system-ui, sans-serif; --letra-cartaz: 'Lambe', 'Plex', Impact, sans-serif; --letra-mao: 'Garrancho', 'Plex', sans-serif;
+  --t-mini: .905rem; --t-peq: .95rem; --t: 1rem; --t-medio: 1.2rem; --t-grande: 1.65rem; --t-cartaz: 2.6rem; --t-manchete: 4.4rem;
+  /* o miolo do papel é limpo: mancha, rasgo e sangue ficam na borda, nunca embaixo do texto */
+  --limpo: radial-gradient(ellipse 63% 63% at 50% 50%, var(--papel-claro) 70%, color-mix(in srgb, var(--papel-claro) 70%, transparent) 84%, transparent 104%);
+  /* medidas */
+  --vao: .75rem; --sombra: 0 .5rem 1.4rem rgba(0, 0, 0, .6); --rapido: .12s;
+  /* texturas: papelaria.js troca */
+  --tx-papel: none; --tx-lambe: none; --tx-azulejo: none; --tx-cimento: none; --tx-etiqueta: none; --tx-tinta: none; --tx-sangue: none; --tx-respingo: none; --tx-fita: none; --m-rasgo: none; --m-tinta: none; --m-tira: none;
+}
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--fundo); color: var(--osso) }
+html { font-size: calc(clamp(13.6px, .5vw + .55vh + 2.2px, 34px) * var(--escala)); -webkit-text-size-adjust: 100% }
+body { font: 400 var(--t)/1.4 var(--letra); user-select: none; -webkit-user-select: none; -webkit-font-smoothing: antialiased }
+#mundo { position: fixed; inset: 0 }
+#mundo canvas { display: block }
+#tela { position: fixed; inset: 0; pointer-events: none; overflow: hidden; isolation: isolate }
+#tela > * { pointer-events: auto }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit }
+button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit }
+p, h1, h2, h3, h4, ul, ol, dl, dd, figure { margin: 0; padding: 0 }
+ul, ol { list-style: none }
+[hidden] { display: none !important }
+::selection { background: var(--sangue-fresco); color: var(--osso) }
+:focus { outline: none }
+
+/* ---------- letras ---------- */
+.cartaz { font: 400 var(--t-cartaz)/.92 var(--letra-cartaz); text-transform: uppercase; letter-spacing: .02em }
+.mao { font: 400 var(--t-medio)/1.35 var(--letra-mao) }
+.fraco { opacity: .86 }
+.urgente { color: var(--urgente-papel); font-weight: 600 }
+.vazio { padding: 1.2rem .8rem; opacity: .9; font: 400 var(--t-medio)/1.4 var(--letra-mao) }
+/* ---------- folhas ---------- */
+.folha { position: relative; isolation: isolate; color: var(--tinta); padding: 1.4rem 1.6rem }
+.folha::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse 72% 74% at 50% 46%, transparent 62%, rgba(44, 28, 12, .16) 86%, rgba(34, 20, 8, .42)), var(--limpo), var(--tx-papel) var(--onde, 0 0)/64rem, var(--papel); -webkit-mask-box-image: var(--m-rasgo) 40 fill / 1rem / 0 stretch; filter: drop-shadow(0 .4rem .6rem rgba(0, 0, 0, .7)) }
+.folha.bloco { padding: 2.1rem 1.4rem 1.2rem 1.6rem }
+.folha.bloco::before { background: radial-gradient(circle at 50% 50%, var(--fundo) 0 .26rem, rgba(0, 0, 0, .28) .28rem .34rem, transparent .36rem) .2rem .35rem/1.7rem 1.2rem repeat-x, repeating-linear-gradient(transparent 0 1.52rem, rgba(52, 74, 96, .2) 1.54rem 1.6rem) 0 2.05rem, var(--limpo), var(--tx-papel) var(--onde, 0 0)/64rem, var(--papel) }
+/* sangue seco que escorreu por cima da folha */
+.folha.suja::after { content: ''; position: absolute; inset: .3rem; z-index: -1; pointer-events: none; background: var(--tx-sangue) var(--jorro, right -9rem bottom -7rem)/34rem no-repeat; mix-blend-mode: multiply; opacity: .78 }
+.opcoes-folha { --jorro: left -7rem bottom -10.5rem } .controles-folha { --jorro: left -5rem bottom -5rem } .creditos { --jorro: right -5rem bottom -5rem } .pausa-folha { --jorro: right -13rem bottom -9rem } .regras-folha { --jorro: right -13rem bottom -12.5rem } .atestado { --jorro: left -9rem bottom -8rem }
+.folha.lambe::before { background: var(--tx-lambe) center/cover, var(--papel-escuro) }
+.folha.azulejo { color: var(--osso) }
+.folha.azulejo::before { background: var(--tx-azulejo) 0 0/16rem, var(--azulejo); -webkit-mask-box-image: none }
+.folha.cimento { color: var(--osso) }
+.folha.cimento::before { background: var(--tx-cimento) 0 0/32rem, var(--fundo-3) }
+.folha.etiqueta, .etiqueta { color: var(--tinta) }
+.folha.etiqueta { padding: .7rem 1.2rem .8rem 2.6rem }
+.folha.etiqueta::before { background: radial-gradient(circle at 1.45rem 50%, var(--fundo) .34rem, rgba(0, 0, 0, .35) .37rem .46rem, transparent .48rem), var(--tx-etiqueta) center/24rem, var(--etiqueta); -webkit-mask-box-image: none; clip-path: polygon(1.3rem 0, 100% 0, 100% 100%, 1.3rem 100%, 0 50%) }
+.risco { border: 0; height: .18rem; margin: .8rem 0; background: currentColor; opacity: .55; -webkit-mask-box-image: var(--m-tinta) 20 fill / .3rem stretch }
+
+/* ---------- listas, abas, busca ---------- */
+.rolagem, .lista, .abas-corpo { overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(120, 104, 74, .8) transparent }
+.lista { display: flex; flex-direction: column; gap: .15rem }
+.abas { display: flex; flex-direction: column; min-height: 0 }
+.abas-linha { display: flex; flex-wrap: wrap; gap: .25rem; padding: 0 .6rem; margin-bottom: -.1rem; z-index: 1 }
+.abas-corpo { flex: 1; min-height: 0 }
+/* ---------- barra, régua, chave, escolha ---------- */
+.barra { position: relative; height: 1.5rem; overflow: hidden; background: rgba(0, 0, 0, .34); isolation: isolate }
+.barra-cheio { position: absolute; inset: 0; z-index: -1; transform-origin: 0 50%; background: var(--tx-tinta) center/16rem, var(--papel-escuro) }
+.barra-texto { position: absolute; inset: 0; padding: 0 .6rem; font: 600 var(--t-peq)/1.5rem var(--letra); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.barra.tom-bom .barra-cheio { background-color: var(--bom) } .barra.tom-ruim .barra-cheio { background-color: var(--sangue-fresco) } .barra.tom-agua .barra-cheio { background-color: var(--azulejo-claro) } .barra.tom-alerta .barra-cheio { background-color: var(--etiqueta) }
+/* ---------- miniatura, dica, pergunta ---------- */
+.miniatura { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; flex: none }
+.miniatura img { width: 100%; height: 100%; object-fit: contain; -webkit-user-drag: none }
+.miniatura b { font: 400 1.7rem/1 var(--letra-cartaz); opacity: .6 }
+.dica { position: fixed; z-index: 90; left: 0; top: 0; max-width: min(24rem, 90vw); padding: .55rem .8rem .6rem; background: #0d1110; color: var(--osso); border-left: .28rem solid var(--etiqueta); font-size: var(--t-peq); line-height: 1.4; pointer-events: none !important; opacity: 0; visibility: hidden; box-shadow: var(--sombra) }
+.dica.visivel { opacity: 1; visibility: visible; transition: opacity .1s }
+.veu { position: absolute; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(3, 5, 4, .74) }
+.pergunta-veu { z-index: 92 } /* acima da espera: abrir um mundo pode ter de perguntar */
+/* ---------- acessibilidade ---------- */
+html[data-contraste=sim] { --papel: #efe6cc; --papel-claro: #fff8e4; --papel-escuro: #d8cba6; --tinta: #000; --tinta-2: #14100c; --tinta-fraca: #2a241c; --osso: #fffaf0; --osso-fraco: #e6dfcd; --fundo: #000; --fundo-2: #060807; --fundo-3: #0d1211; --azulejo: #06302c; --urgente-papel: #8b0000; --tx-papel: none !important; --tx-lambe: none !important; --tx-azulejo: none !important; --tx-cimento: none !important; --tx-tinta: none !important; --tx-etiqueta: none !important }
+html[data-contraste=sim] .suja::after { opacity: .28 }
+html[data-contraste=sim] :is(.fraco, small) { opacity: 1 }
+html[data-cores=protanopia] { --urgente: #d9822b; --urgente-papel: #7a3300; --sangue-fresco: #b85a00; --bom: #3f7fb5; --bom-papel: #1d4f7c; --gota: #7cc4ff; --alerta: #e8c14a; --alerta-papel: #6b5600 }
+html[data-cores=deuteranopia] { --urgente: #d55e00; --urgente-papel: #8f2f00; --sangue-fresco: #b03a00; --bom: #2f78b0; --bom-papel: #14507e; --gota: #56b4e9; --alerta: #e6c229; --alerta-papel: #6d5a00 }
+html[data-cores=tritanopia] { --urgente: #d0343a; --urgente-papel: #951018; --etiqueta: #d8809a; --etiqueta-escura: #9b4960; --alerta: #d8809a; --alerta-papel: #8c2f4a; --bom: #2c8f8a; --bom-papel: #145a56; --gota: #62d2c8 }
+html[data-letra=simples] { --letra-cartaz: 'Plex', sans-serif; --letra-mao: 'Plex', sans-serif; --t-cartaz: 2.1rem; --t-manchete: 3.2rem }
+html[data-letra=simples] .cartaz { font-weight: 700; letter-spacing: 0 }
+html[data-parado=sim] *, html[data-parado=sim] *::before, html[data-parado=sim] *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important }
+
+/* ==================== camadas ==================== */
+.fundo-menu { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0 }
+#tela > .hud { position: absolute; inset: 0; z-index: 10; pointer-events: none }
+.camada-painel { position: absolute; inset: 0; z-index: 30; display: grid; place-items: center; pointer-events: none !important }
+.camada-painel.escurece { background: rgba(4, 6, 5, .62); pointer-events: auto !important }
+.camada-menu { position: absolute; inset: 0; z-index: 40; overflow: hidden }
+.camada-menu.sobre-jogo { background: rgba(4, 6, 5, .8) }
+.camada-menu.sobre-jogo.pagina-pausa { background: linear-gradient(90deg, rgba(4, 6, 5, .92), rgba(4, 6, 5, .5) 60%, rgba(4, 6, 5, .35)) }
+.recados { position: absolute; z-index: 78; right: 1.2rem; top: 1.2rem; width: min(28rem, calc(100vw - 2.4rem)); display: grid; gap: .6rem; pointer-events: none !important }
+.recado-erro { pointer-events: auto; padding: .9rem 1.1rem; background: #1a0c0a; border-left: .35rem solid var(--urgente); box-shadow: var(--sombra); user-select: text }
+.recado-erro b { font: 400 1.4rem/1 var(--letra-cartaz); text-transform: uppercase }
+.recado-erro p { margin: .4rem 0 .6rem; overflow-wrap: anywhere }
+.recado-erro small { display: block; color: var(--osso-fraco); overflow-wrap: anywhere; margin-bottom: .6rem }
+.recado-erro button { text-decoration: underline; font-weight: 600 }
+
+/* ---------- carimbo, amostras de cor ---------- */
+@keyframes pisca { 50% { opacity: .55 } }
+.carimbo { display: inline-block; padding: .22rem .6rem .16rem; border: .16rem solid currentColor; color: var(--urgente-papel); font: 400 1.15rem/1 var(--letra-cartaz); text-transform: uppercase; letter-spacing: .06em; transform: rotate(-4deg); mix-blend-mode: multiply; -webkit-mask-box-image: var(--m-tinta) 20 fill / .4rem stretch }
+.carimbo.dif-0, .carimbo.dif-1 { color: var(--bom-papel) }
+.carimbo.dif-2 { color: var(--alerta-papel) }
+.vale b { color: var(--bom-papel) }
+.amostras { display: flex; flex-wrap: wrap; gap: .3rem }
+.amostra { width: 1.8rem; height: 1.8rem; box-shadow: inset 0 0 0 .09rem rgba(0, 0, 0, .5) }
+.amostra.atual { box-shadow: inset 0 0 0 .09rem #000, 0 0 0 .16rem var(--papel), 0 0 0 .36rem var(--urgente-papel) }
+@keyframes escurece { from { background-color: transparent; opacity: 0 } }
+.epilogo { font-size: var(--t-peq) }
+@keyframes surge { from { opacity: 0; transform: translateY(.5rem) } }
+
+/* ==================== HUD ==================== */
+.hud > * { position: absolute }
+.hud button { pointer-events: auto }
+.hud.morto > :not([class^=borda]):not(.respingos):not(.palpebras) { visibility: hidden }
+[class^=borda-], .respingos, .palpebras { inset: 0; pointer-events: none; opacity: 0 }
+.respingos { opacity: 1; overflow: hidden } .respingos canvas { position: absolute }
+.borda-dor { background: radial-gradient(ellipse 76% 78% at 50% 50%, transparent 58%, rgba(104, 12, 8, .55) 84%, rgba(60, 4, 3, .92)) }
+.borda-sangue { background: radial-gradient(ellipse 74% 74% at 50% 48%, transparent 44%, rgba(22, 2, 2, .5) 74%, rgba(8, 0, 0, .95)) }
+.borda-panico { background: radial-gradient(ellipse 66% 68% at 50% 50%, transparent 46%, rgba(2, 3, 4, .62) 74%, #010203); inset: -4% }
+.borda-frio { background: radial-gradient(ellipse 80% 80% at 50% 50%, transparent 62%, rgba(140, 170, 176, .22) 86%, rgba(176, 200, 204, .5)) }
+.borda-calor { background: radial-gradient(ellipse 80% 80% at 50% 50%, transparent 56%, rgba(150, 84, 24, .2) 82%, rgba(140, 60, 14, .5)) }
+.borda-folego { background: radial-gradient(ellipse 72% 72% at 50% 50%, transparent 60%, rgba(8, 10, 12, .5) 88%, rgba(4, 5, 6, .8)) }
+.palpebras { opacity: 1; --fecho: 0 } .palpebras.abertas { visibility: hidden } .palpebras i { position: absolute; left: -12%; right: -12%; height: 62%; background: #030404; box-shadow: 0 0 6vh 5vh #030404 } .palpebras i:first-child { bottom: 100%; border-radius: 0 0 50% 50% / 0 0 26% 26%; transform: translateY(calc(var(--fecho) * 100%)) } .palpebras i:last-child { top: 100%; border-radius: 50% 50% 0 0 / 26% 26% 0 0; transform: translateY(calc(var(--fecho) * -100%)) } .palpebras i { visibility: inherit } .palpebras:not(.abertas) i:first-child { bottom: calc(100% + 11vh * (1 - var(--fecho))) } .palpebras:not(.abertas) i:last-child { top: calc(100% + 11vh * (1 - var(--fecho))) }
+@keyframes entra { from { transform: translateX(-1rem); opacity: 0 } }
+/* tudo que o HUD escreve por cima da cena é bloco de tinta mal impresso, nunca caixa lisa */
+.hud-acao::before, .hud-preso::before, .fala::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(var(--bloco), var(--bloco)), var(--tx-tinta) center/20rem; -webkit-mask-box-image: var(--m-tinta) 20 fill / .5rem stretch }
+.hud-alvo { position: relative; isolation: isolate; --bloco: rgba(10, 12, 11, .88); display: flex; align-items: center; gap: .7rem; padding: .46rem 1rem .48rem .7rem; color: var(--osso) } .alvo-textos { display: grid; line-height: 1.2 } .alvo-faz { font-weight: 600; margin-right: .5rem } .alvo-nome { color: var(--osso-fraco) } .alvo-nome:empty { display: none } .alvo-motivo { font-size: var(--t-peq); color: #e6b25a } .alvo-motivo:empty { display: none } .nao-da .alvo-faz { opacity: .6 } .alvo-mais { padding: .18rem .5rem; font-size: var(--t-mini); font-weight: 600; color: var(--osso-fraco); box-shadow: inset 0 0 0 .07rem currentColor; white-space: nowrap } .alvo-mais:hover { color: var(--osso) }
+.hud-acao { position: relative; display: flex; align-items: center; gap: .8rem; min-width: 20rem; padding: .46rem .6rem .46rem 1rem; --bloco: rgba(10, 12, 11, .9); isolation: isolate; font-weight: 600 } .hud-acao > i { position: absolute; inset: .12rem .2rem; z-index: -1; background: var(--tx-tinta) center/20rem, #7d1a12; transform-origin: 0 50% } .acao-nome { flex: 1 } .hud-acao button { padding: .3rem .5rem; font-size: var(--t-mini); line-height: 1; border: .07rem solid rgba(226, 216, 191, .45) }
+.hud-preso { display: grid; justify-items: center; gap: .2rem; position: relative; isolation: isolate; padding: .7rem 1.8rem .8rem; --bloco: rgba(98, 10, 6, .82); animation: aperta .32s infinite alternate } .hud-preso .cartaz { font-size: 2.2rem } @keyframes aperta { to { transform: scale(1.05) } }
+/* sons e vozes */
+.hud-sons, .hud-vozes { inset: 0; pointer-events: none } .som { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: .45rem; padding: .12rem .5rem; color: var(--osso); font-size: var(--t-peq); font-weight: 500; background: rgba(6, 9, 8, .6); white-space: nowrap } .som.a-esquerda { flex-direction: row } .som:not(.a-esquerda) { flex-direction: row-reverse } .som-perigo { color: #f0a08f } .som-arcos { position: relative; width: 1.1rem; height: 1.1rem; flex: none } .som-arcos i { position: absolute; inset: 0; border: .13rem solid transparent; border-right-color: currentColor; border-radius: 50% } .som-arcos i:nth-child(2) { inset: .2rem } .som-arcos i:nth-child(3) { inset: .4rem }
+.fala { position: absolute; left: 0; top: 0; max-width: 19rem; isolation: isolate; padding: .42rem .9rem .46rem; --bloco: rgba(10, 12, 11, .9); color: var(--osso); font-weight: 500; line-height: 1.3 } .fala b { display: block; font-size: var(--t-mini); color: var(--etiqueta) } .fala b:empty { display: none } .fala.fora { opacity: .75 }
+/* menu de opções */
+#tela .hud-menu { position: absolute; z-index: 5; min-width: 15rem; max-width: 25rem; padding: .7rem .5rem .6rem; color: var(--tinta); isolation: isolate; pointer-events: auto } .hud-menu::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--tx-papel) 30% 20%/56rem, var(--papel); -webkit-mask-box-image: var(--m-rasgo) 40 fill / .7rem / 0 stretch; filter: drop-shadow(0 .4rem .7rem #000) } .menu-titulo { display: block; padding: 0 .7rem .35rem; font: 400 1.3rem/1.05 var(--letra-cartaz); text-transform: uppercase } .menu-op { display: grid; grid-template-columns: 1.1rem 1fr; gap: .5rem; width: 100%; padding: .34rem .7rem; font-weight: 500 } .menu-op kbd { font: 400 1rem/1.4 var(--letra-cartaz); opacity: .6 } .menu-op small { display: block; color: var(--urgente-papel); font-size: var(--t-mini) } .menu-op.atual { background: var(--tinta); color: var(--papel-claro) } .menu-op.nao-da > span { opacity: .62 } .menu-op.atual small { color: #e6b25a }
+.menu-rola { max-height: min(62vh, 34rem); overflow: auto; overscroll-behavior: contain }
+/* marca de intenção: forma e palavra, a cor só ajuda */
+.marca-gente { position: absolute; left: 0; top: 0; display: flex; align-items: center; gap: .3rem; padding: .06rem .45rem; background: rgba(8, 11, 10, .74); color: var(--osso); font-size: var(--t-mini); font-weight: 600; white-space: nowrap } .marca-gente[hidden] { display: none } .marca-gente i { font-style: normal; font-size: .8em } .intencao-hostil { background: var(--urgente-papel); color: #fff3e0 } .intencao-desconfiado i { color: var(--alerta) } .intencao-amigo i { color: var(--gota) }
+/* dormindo, volante, quadros */
+.hud-cerco { left: 50%; top: 1rem; transform: translateX(-50%); display: grid; justify-items: center; pointer-events: none } .cerco-conta { display: grid; justify-items: center; padding: .4rem 1.4rem .5rem; background: rgba(60, 8, 5, .82); color: var(--osso); font-size: 1rem } .cerco-conta .cartaz { font-size: 1.7rem } .hud-cerco.folga .cerco-conta { background: rgba(12, 14, 13, .8) }
+.cerco-fim { pointer-events: auto; max-width: 30rem; padding: 1.4rem 2rem 1.6rem; display: grid; gap: .6rem; background: var(--tx-papel) 30% 20%/56rem, var(--papel); color: var(--tinta); margin-top: 12vh } .cerco-fim .cartaz { font-size: 2.2rem } .cerco-fim .mao { font-size: 1.5rem } .cerco-botoes { display: flex; gap: .8rem; flex-wrap: wrap } .cerco-conta[hidden], .cerco-fim[hidden] { display: none }
+.hud-preso.hud-luta { min-width: 21rem; animation: none } .luta-barra { position: relative; width: 19rem; height: 1.1rem; background: rgba(0, 0, 0, .5); border: 1px solid rgba(226, 216, 191, .35) } .luta-janela { position: absolute; top: 0; bottom: 0; background: rgba(226, 216, 191, .55) } .luta-ponteiro { position: absolute; top: -.3rem; bottom: -.3rem; width: .3rem; margin-left: -.15rem; background: #f3ead2 } .luta-ponteiro.dentro { background: #ffd75a; box-shadow: 0 0 .5rem #ffd75a } .luta-soltou { width: 19rem; height: .35rem; background: rgba(0, 0, 0, .45) } .luta-cheio { display: block; height: 100%; background: var(--osso); transform-origin: 0 50% } .hud-luta.atado { animation: none; --bloco: rgba(20, 20, 18, .86) } .hud-luta.atado .luta-barra { display: none }
+.hud-arma { position: relative; isolation: isolate; display: flex; gap: .6rem; align-items: baseline; padding: .2rem .9rem .25rem; background: rgba(9, 11, 10, .72); color: var(--osso); font-size: 1rem } .hud-arma span { color: var(--osso-fraco) } .hud-arma.ruim b { color: #ff8d78 } .hud-arma i { position: absolute; inset: auto 0 0 0; height: .18rem; background: var(--osso); transform: scaleX(0); transform-origin: 0 50% } .hud-arma[hidden], .hud-mira[hidden] { display: none }
+.hud-mira { inset: 0; pointer-events: none } .hud-mira i { position: absolute; left: 0; top: 0; background: rgba(243, 234, 210, .92); box-shadow: 0 0 2px #000 } .mira-lado { width: 2px; height: 18px; margin: -9px 0 0 -1px } .mira-meio { width: 3px; height: 3px; margin: -1.5px 0 0 -1.5px } .hud-mira.firme i { background: #ffe9a8 } .hud-mira.longe i { opacity: .4 } .hud-mira.vazia i { background: #ff7a62 }
+.hud-garras { inset: 0; pointer-events: none } .hud-garras[hidden] { display: none } .garra { position: absolute; left: 0; top: 0; width: 46px; height: 9px; margin: -4px 0 0 -23px; background: #c8402c; clip-path: polygon(0 100%, 18% 20%, 50% 0, 82% 20%, 100% 100%, 50% 55%); filter: drop-shadow(0 0 2px #000) } .garra.bote { width: 64px; height: 12px; margin: -6px 0 0 -32px; background: #ffb03a }
+.hud-dormindo { inset: 0; display: grid; place-content: center; justify-items: center; gap: .6rem; text-align: center; color: var(--osso-fraco); pointer-events: none } .hud-dormindo .cartaz { font-size: 2.4rem } .hud-dormindo .mao { font-size: 1.7rem; max-width: 34rem } .hud.dormindo > :not(.hud-dormindo):not(.palpebras):not(.hud-frase):not(.hud-velocidades):not(.hud-sons):not([class^=borda]) { visibility: hidden }
+.mostrador { position: relative; width: 7.4rem; height: 7.4rem; border-radius: 50%; background: radial-gradient(circle, #14100c 55%, #000 72%), #000; box-shadow: 0 0 0 .25rem #2b241d; display: grid; place-content: center; justify-items: center } .mostrador::before { content: ''; position: absolute; inset: .3rem; border-radius: 50%; background: repeating-conic-gradient(from -120deg, var(--papel) 0 1.4deg, transparent 1.4deg 17.14deg); -webkit-mask: radial-gradient(closest-side, transparent 80%, #000 82%), conic-gradient(from -120deg, #000 0 242deg, transparent 0); -webkit-mask-composite: source-in; mask-composite: intersect } .mostrador b { font: 400 1.9rem/1 var(--letra-cartaz); margin-top: 2.6rem } .mostrador small { font-size: .7rem; opacity: .7 } .pont { position: absolute; left: 50%; bottom: 50%; width: .2rem; height: 2.9rem; margin-left: -.1rem; background: var(--urgente); transform-origin: 50% 100% }
+.hud-quadros { left: 50%; top: .4rem; font-size: var(--t-mini); color: var(--osso-fraco); font-variant-numeric: tabular-nums }
+/* página de menu por cima do jogo: a pausa deixa ver a cena, as outras não */
+#tela:has(> .camada-menu.sobre-jogo:not([hidden]):not(.pagina-pausa):not(.pagina-morte)) > .hud { visibility: hidden }
+/* com um painel aberto só ficam o corpo, a borda e os avisos, e eles descem para o pé da tela */
+.hud.com-painel:not(.colocando) > :is(.hud-centro, .hud-velocidades, .hud-sons, .hud-vozes) { visibility: hidden }
+/* moldura dos painéis */
+.painel { position: relative; pointer-events: auto; max-width: calc(100vw - 1.2rem); max-height: calc(100vh - 1.2rem); display: grid } .painel-corpo { min-height: 0; min-width: 0; display: grid } .camada-painel.colocando { background: none !important; pointer-events: none !important } .camada-painel.colocando .painel-fechar { display: none } .camada-painel.colocando .painel { pointer-events: none }
+
+/* ---------- janela estreita e baixa ---------- */
+/* data-larg e data-alt vêm de ajustes.js: contam em letras, não em pontos, para o texto grande também caber */
+html[data-larg=p] {
+  .inicio { grid-template-columns: 1fr } .inicio-cartaz { max-width: 27rem } .higrometro { grid-column: 1; grid-row: auto; justify-self: start } .nome-2 { font-size: 6.6rem }
+  .onde, .regras, .ficha, .morte-folhas { grid-template-columns: minmax(0, 1fr); grid-auto-rows: max-content; overflow: auto; align-content: start } .onde-mapa { max-height: none; order: 2 } .onde-folha, .ficha-lado, .ficha-abas > .abas-corpo, .atestado-dentro, .regras-lista { overflow: visible } .ficha-lado { grid-template-columns: 13rem minmax(0, 1fr); gap: .45rem 1.2rem } .ficha-lado > * { grid-column: 2 } .ficha-lado > .retrato-caixa { grid-column: 1; grid-row: 1 / span 9; max-height: none } .predefs { grid-auto-flow: column; grid-auto-columns: minmax(15rem, 1fr) } .regras-folha, .ficha-folha { min-height: 22rem } .tracos-cols { grid-template-columns: 1fr; overflow: auto } .tracos-topo { grid-template-columns: 1fr } .opcao, .regra, .ficha-linha { grid-template-columns: minmax(0, 1fr) } .opcao-valor, .regra-valor { justify-self: start } .regra-valor .escolha { justify-content: flex-start } .ficha-linha small { grid-column: 1 } .controles-grade { grid-template-columns: 1fr } .mundos-lista { grid-template-columns: 1fr }
+  .morte { overflow: auto; height: calc(100vh - 1.6rem) }
+}
+html[data-larg=p][data-alt=baixa] .higrometro { display: none }
+html[data-alt=baixa] { .pagina-titulo { font-size: 2.1rem } .nome-2 { font-size: 5.6rem } .tira { font-size: 1.4rem; padding-block: .4rem } }
+.parentes { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 1.6rem; margin: .8rem 0 } .parente { padding-top: .5rem; border-top: .1rem solid rgba(27, 23, 19, .3) } .parente > .fraco { margin: .2rem 0 .5rem }
+/* o corpo de relance, no alto do bloco: desenho, palavra e riscos de contagem */
+.corpo-resumo { display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-bottom: .35rem; padding-bottom: .3rem; border-bottom: .1rem solid rgba(27, 23, 19, .4) } .corpo-resumo:has(+ .bloco-linhas:empty) { margin: 0; border: 0; padding: 0 }
+.corpo-resumo li { display: flex; align-items: center; gap: .32rem; color: var(--tinta); font: 600 var(--t)/1.2 var(--letra) } .cr-fig { width: 1.25rem; height: 1.25rem; flex: none } .cr-fig svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+.cr-riscos { display: inline-flex; gap: .2rem; align-items: center } .cr-riscos i { width: .17rem; height: .95rem; background: currentColor; transform: rotate(9deg) } .cr-riscos i:nth-child(2n) { transform: rotate(-5deg) } .corpo-resumo .grave { color: var(--urgente-papel); font-weight: 700 } .corpo-resumo .grave .cr-nome { border-bottom: .16rem solid currentColor } .corpo-resumo .grave .cr-riscos i { width: .25rem }
+/* foco: no papel a moldura é de tinta, senão some; com o controle ela aparece sempre */
+.folha :focus-visible, .folha:focus-visible, .menu-acoes :focus-visible { outline-color: var(--tinta); outline-width: .2rem } .por-controle :focus { outline: .2rem solid var(--etiqueta); outline-offset: .15rem } .por-controle :is(.folha, .menu-acoes) :focus { outline-color: var(--tinta); outline-width: .24rem } .por-controle .item:focus, .por-controle .linha:focus { outline-offset: -.2rem }
+/* linha embaixo do painel: o mundo parou ou não, e os botões do controle */
+.painel-mundo { position: absolute; right: .6rem; bottom: .1rem; z-index: 3; padding: .3rem .8rem; background: rgba(10, 12, 11, .88); color: var(--osso-fraco); font-size: var(--t-mini); font-weight: 600; white-space: pre-wrap; text-align: right; pointer-events: none } .painel.mochila > .painel-mundo { top: .6rem; bottom: auto; right: 8.6rem; border-radius: .22rem } .painel-mundo.segue { color: var(--osso) } .painel-mundo.segue::before { content: '▸ '; color: var(--etiqueta) } .camada-painel.colocando .painel-mundo { display: none }
+.morte-marca { margin: .5rem 0; padding: .3rem .6rem; border-left: .28rem solid var(--tinta); font-weight: 600 }
+.tira-texto { white-space: nowrap } .tira { max-width: min(46rem, 92vw) }
+.tiras { width: max-content; max-width: 92vw }
+html[data-larg=p] .painel { grid-template-rows: minmax(0, 1fr) auto } html[data-larg=p] .painel-mundo { position: static; justify-self: end }
+html[data-larg=p] .painel:has(.mapa-folha) .painel-mundo { display: none }

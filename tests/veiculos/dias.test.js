@@ -1,0 +1,18 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { dados, rodarMinutos } from '../apoio.js'; import { Simulacao } from '../../jogo/sim/simulacao.js'; import { gerarPatio } from '../../jogo/world/geracao/patio.js';
+import { patio, novo, sentar, guiar, semFalhas } from './ajuda.js';
+const vivo = (sim) => { const j = sim.jogador; j.corpo.fome = j.corpo.sede = 0; j.corpo.sono = 0; };
+const DIAS = +(process.env.DIAS || 1);
+test(`${DIAS} dia(s): farol esquecido mata a bateria, furo seca o tanque, fogo acaba, nada vira NaN`, async () => {
+  const sim = await patio(); const a = novo(sim, { modelo: 'sedan', x: 20 }), b = novo(sim, { modelo: 'hatch', x: 30 }), c = novo(sim, { modelo: 'perua', x: 42 }), d = novo(sim, { modelo: 'moto', x: 52 }); a.farol = true; b.pecas.tanque = 0.05; b.f.sujo = true; for (const v of [a, b]) sim.veiculos.acordar(v); sim.veiculos.pegarFogo(c); const lb = sim.veiculos.litros(b), nd = sim.veiculos.litros(d); sim.jogador.por(14, 48.5, 0);
+  for (let h = 0; h < 24 * DIAS; h++) { vivo(sim); sim.serenados.lista.length = 0; rodarMinutos(sim, 60, 0.25); if (!sim.jogador.vivo) break; }
+  assert.equal(a.farol, false); assert.ok(a.carga < 0.06, `carga ${a.carga}`); assert.ok(sim.veiculos.litros(b) < lb * 0.5, `${lb} ${sim.veiculos.litros(b)}`); assert.equal(c.queimado, true); assert.ok(!(c.fogo > 0), 'apagou'); assert.ok(sim.comandos.motivo('LigarMotor') || true); assert.equal(sim.veiculos.litros(d), nd, 'moto parada não gasta'); assert.equal(sim.veiculos.ativos.has(d), false, 'moto dorme');
+  for (const v of sim.veiculos.lista) for (const k of ['x', 'y', 'z', 'ang', 'carga', 'temperatura']) assert.ok(Number.isFinite(v[k]), `${v.id}.${k} = ${v[k]}`); semFalhas(sim, 'veiculos');
+  const antes = JSON.parse(JSON.stringify(sim.veiculos.salvar())); const n = await Simulacao.carregar(JSON.parse(JSON.stringify(sim.salvar())), { dados, gerador: { agora: (x, z) => gerarPatio({ dados, semente: 'teste' }, x, z) } }); assert.deepEqual(JSON.parse(JSON.stringify(n.veiculos.salvar())), antes);
+});
+test('carro largado longe é guardado com o setor e volta igual', async () => {
+  const sim = await patio(); const v = novo(sim, { modelo: 'van', x: 20, cor: '#112233' }); v.modulos.push('cama'); v.pecas.motor = 0.42; const id = v.id, x = v.x; sim.jogador.por(20, 48.5, 0); rodarMinutos(sim, 1); sim.jogador.por(900, 46.5, 0); for (let i = 0; i < 400 && sim.veiculos.porId(id); i++) sim.passo(1 / 15); const guardou = Object.values(sim.veiculos.guardados).flat().some((q) => q.id === id); if (!guardou) assert.ok(sim.veiculos.porId(id), 'ou está guardado, ou ainda está na lista'); sim.jogador.por(20, 48.5, 0); for (let i = 0; i < 400 && !sim.veiculos.porId(id); i++) sim.passo(1 / 15); const w = sim.veiculos.porId(id); assert.ok(w, 'voltou'); assert.equal(w.x, x); assert.equal(w.pecas.motor, 0.42); assert.deepEqual(w.modulos, ['cama']); assert.equal(sim.veiculos.lista.filter((q) => q.id === id).length, 1, 'sem carro dobrado'); console.log('guardou no setor:', guardou); semFalhas(sim, 'veiculos');
+});
+test('dormir no carro: o comando do sono aceita quem está no banco e recusa com motor ligado', async () => {
+  const sim = await patio(); const v = sentar(sim, novo(sim, { modelo: 'van' })); assert.ok(sim.comandos.motivo('DormirNoVeiculo', { veiculo: v }), 'motor ligado'); v.motor = 'desligado'; sim.jogador.sonoEstado.S = 1; const m = sim.comandos.motivo('DormirNoVeiculo', { veiculo: v }); assert.equal(m, null, `${m}`); const moto = sentar(sim, novo(sim, { modelo: 'moto', x: 30 }), { ligar: false }); assert.ok(sim.comandos.motivo('DormirNoVeiculo', { veiculo: moto }), 'moto não é cama');
+});

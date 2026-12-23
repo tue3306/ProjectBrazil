@@ -1,0 +1,1149 @@
+{
+  "energia": {
+    "tensao": {
+      "planalto": 220,
+      "serra": 127,
+      "litoral": 127
+    },
+    "tensao_trocada": 0.05,
+    "queda": {
+      "planalto": [
+        8,
+        15
+      ],
+      "serra": [
+        4,
+        9
+      ],
+      "litoral": [
+        6,
+        13
+      ],
+      "piscadas_d": [
+        2,
+        4
+      ],
+      "meia_fase_d": [
+        2,
+        4
+      ],
+      "bairros_d": [
+        3,
+        8
+      ],
+      "bairro_m": 256,
+      "volta_d": [
+        9,
+        34
+      ],
+      "volta_min": [
+        7,
+        48
+      ],
+      "voltas": 7
+    },
+    "piscada": {
+      "janela_min": 20,
+      "chance_ini": 0.04,
+      "chance_fim": 0.3,
+      "dura_min": [
+        1,
+        14
+      ]
+    },
+    "meia_fase": {
+      "janela_min": 180,
+      "tensao": [
+        0.5,
+        0.72
+      ],
+      "chance_apagao": 0.35
+    },
+    "raio_corta_d": [
+      1,
+      4
+    ],
+    "raio_alcance_m": 90,
+    "raio_queima": 0.22,
+    "casa": {
+      "cap_w": [
+        4400,
+        6600,
+        8800,
+        14000
+      ],
+      "cap_por_piso_w": 1800,
+      "fiacao": {
+        "habitada": 0.75,
+        "abandonada": 0.6,
+        "saqueada": 0.5,
+        "mofada": 0.35,
+        "queimada": 0.1
+      },
+      "desarmado": 0.14,
+      "ponte_pobre": 0.08,
+      "fiacao_varia": 0.35
+    },
+    "sobrecarga": {
+      "tolera_min": 3,
+      "na_hora": 1.45,
+      "curto_por_min": 0.012,
+      "ponte_mult": 6
+    },
+    "curto": {
+      "por_hora": 0.0006,
+      "goteira": 0.05,
+      "aparelho_ruim": 0.01,
+      "incendio": 0.35,
+      "incendio_com_ponte": 0.95
+    },
+    "aparelho": {
+      "queima_acima": 1.35,
+      "fraco_abaixo": 0.75,
+      "motor_fraco_queima_h": 0.05,
+      "incendio_ao_queimar": 0.12
+    },
+    "bivolt": [
+      "lampada",
+      "luz_fria",
+      "televisao",
+      "rack_tv",
+      "computador"
+    ],
+    "motor": [
+      "geladeira",
+      "freezer",
+      "geladeira_bebida",
+      "expositor_carne",
+      "ventilador",
+      "maquina_lavar",
+      "desumidificador",
+      "bomba_dagua",
+      "moinho_motor",
+      "serra_mesa"
+    ],
+    "ligado_de_fabrica": {
+      "geladeira": 0.85,
+      "freezer": 0.85,
+      "geladeira_bebida": 0.9,
+      "expositor_carne": 0.9,
+      "televisao": 0.05,
+      "rack_tv": 0.05,
+      "computador": 0.04,
+      "ventilador": 0.03,
+      "lampada": 0.1,
+      "luz_fria": 0.16,
+      "abajur": 0.05
+    },
+    "queimado_de_fabrica": 0.08,
+    "transformador_w": 1500,
+    "gerador": {
+      "max_w": 3500,
+      "tanque_l": 15,
+      "litros_h_base": 0.55,
+      "litros_h_por_kw": 0.42,
+      "etanol_mult": 1.35,
+      "som_cada_s": 2.5,
+      "desgaste_h": 0.004,
+      "pega": 0.92,
+      "fumaca": 0.05,
+      "co": 0.13,
+      "puxada_s": 2.4
+    },
+    "solar": {
+      "w": 330,
+      "sujeira_dia": {
+        "seca": 0.055,
+        "chuvosa": 0.015
+      },
+      "chuva_lava": 0.9,
+      "perde_sujo": 0.75
+    },
+    "bateria": {
+      "wh": 2400,
+      "wh_carro": 600,
+      "max_w": 1200,
+      "vaza_dia": 0.004,
+      "carga_max_w": 500
+    },
+    "cabo": {
+      "alcance_m": 25,
+      "serve_m": 18,
+      "m_por_fio": 8,
+      "segundos": 6
+    },
+    "frio": {
+      "esfria_h": 2.5,
+      "esquenta_h": {
+        "geladeira": 7,
+        "freezer": 26,
+        "geladeira_bebida": 6,
+        "expositor_carne": 5
+      }
+    },
+    "cerca": {
+      "fios": 2,
+      "w": 180,
+      "dano": 14,
+      "gravidade": 0.35
+    },
+    "choque": {
+      "agua_cm": 12,
+      "gravidade": 0.4,
+      "dano_serenado": 10,
+      "cada_s": 1.2
+    },
+    "conserto": {
+      "segundos": 9,
+      "chance_base": 0.45,
+      "chance_nivel": 0.08
+    },
+    "emergencia_h": 9,
+    "emergencia_predios": [
+      "hospital",
+      "posto_saude",
+      "estacao_trem",
+      "ministerio",
+      "palacio",
+      "hotel",
+      "escola"
+    ],
+    "emergencia_parte": 0.3
+  },
+  "luz": {
+    "tipos": {
+      "lampada": {
+        "cor": "#ffd7a1",
+        "alcance": 6.5,
+        "forca": 0.9,
+        "y": 2.6,
+        "tipo": "lampada",
+        "ruim": 0.12
+      },
+      "luz_fria": {
+        "cor": "#cfe3d6",
+        "alcance": 8,
+        "forca": 1,
+        "y": 2.75,
+        "tipo": "lampada",
+        "ruim": 0.35
+      },
+      "refletor_estudio": {
+        "cor": "#fff0d2",
+        "alcance": 7.5,
+        "forca": 1.15,
+        "y": 1.95,
+        "tipo": "lampada",
+        "ruim": 0
+      },
+      "abajur": {
+        "cor": "#ffb974",
+        "alcance": 4,
+        "forca": 0.55,
+        "y": 0.9,
+        "tipo": "lampada",
+        "ruim": 0.05
+      },
+      "poste": {
+        "cor": "#ffab57",
+        "alcance": 12,
+        "forca": 1,
+        "y": 6.8,
+        "tipo": "poste",
+        "ruim": 0.18
+      },
+      "poste_madeira": {
+        "cor": "#ffb768",
+        "alcance": 9.5,
+        "forca": 0.8,
+        "y": 5.9,
+        "tipo": "poste",
+        "ruim": 0.3
+      },
+      "poste_ornamental": {
+        "cor": "#ffd08a",
+        "alcance": 8,
+        "forca": 0.75,
+        "y": 4.4,
+        "tipo": "poste",
+        "ruim": 0.15
+      },
+      "televisao": {
+        "cor": "#8fb0ff",
+        "alcance": 4.5,
+        "forca": 0.45,
+        "y": 0.9,
+        "tipo": "tela",
+        "ruim": 1
+      },
+      "rack_tv": {
+        "cor": "#8fb0ff",
+        "alcance": 4.5,
+        "forca": 0.45,
+        "y": 0.9,
+        "tipo": "tela",
+        "ruim": 1
+      },
+      "computador": {
+        "cor": "#a8c8ff",
+        "alcance": 3,
+        "forca": 0.35,
+        "y": 1,
+        "tipo": "tela",
+        "ruim": 0
+      },
+      "vela_acesa": {
+        "cor": "#ff9a3d",
+        "alcance": 3.4,
+        "forca": 0.45,
+        "y": 0.25,
+        "tipo": "vela",
+        "ruim": 1
+      },
+      "lampiao": {
+        "cor": "#ffb35a",
+        "alcance": 5.5,
+        "forca": 0.7,
+        "y": 0.4,
+        "tipo": "vela",
+        "ruim": 0
+      },
+      "fogueira": {
+        "cor": "#ff7a2a",
+        "alcance": 8,
+        "forca": 0.95,
+        "y": 0.5,
+        "tipo": "fogo",
+        "ruim": 1
+      },
+      "tambor_fogo": { "cor": "#ff7428", "alcance": 9, "forca": 1, "y": 1.15, "tipo": "fogo", "ruim": 1 },
+      "tocha_fincada": { "cor": "#ff8b38", "alcance": 7.5, "forca": 0.85, "y": 1.45, "tipo": "fogo", "ruim": 1 },
+      "lamparina_acesa": { "cor": "#ff9f45", "alcance": 5, "forca": 0.6, "y": 0.2, "tipo": "vela", "ruim": 1 },
+      "garrafa_vela": { "cor": "#ffc06a", "alcance": 4.2, "forca": 0.5, "y": 0.42, "tipo": "vela", "ruim": 1 },
+      "braseiro": {
+        "cor": "#ff6a24",
+        "alcance": 5,
+        "forca": 0.6,
+        "y": 0.6,
+        "tipo": "fogo",
+        "ruim": 1
+      },
+      "churrasqueira": {
+        "cor": "#ff7a2a",
+        "alcance": 4,
+        "forca": 0.45,
+        "y": 1,
+        "tipo": "fogo",
+        "ruim": 1
+      },
+      "fogao_lenha": {
+        "cor": "#ff7a2a",
+        "alcance": 3.5,
+        "forca": 0.4,
+        "y": 0.7,
+        "tipo": "fogo",
+        "ruim": 1
+      },
+      "fogao": {
+        "cor": "#5a8dff",
+        "alcance": 1.8,
+        "forca": 0.18,
+        "y": 1,
+        "tipo": "fogo",
+        "ruim": 0
+      },
+      "fogareiro": {
+        "cor": "#7aa0ff",
+        "alcance": 1.8,
+        "forca": 0.18,
+        "y": 0.35,
+        "tipo": "fogo",
+        "ruim": 0
+      }
+    },
+    "incendio": {
+      "cor": "#ff6a1e",
+      "alcance": 9,
+      "forca": 1,
+      "junta_m": 4
+    },
+    "emergencia": {
+      "cor": "#ff3b2a",
+      "alcance": 5,
+      "forca": 0.35
+    },
+    "mao": {
+      "cor": "#fff0cf",
+      "forca": 0.9,
+      "y": 1.2,
+      "abertura": 0.9,
+      "alcance_padrao": 12
+    },
+    "farol": {
+      "cor": "#fff2d6",
+      "forca": 1,
+      "y": 0.8,
+      "abertura": 0.7,
+      "alcance": 24
+    },
+    "acende_postes_abaixo": 0.12,
+    "postes_sol_ate": 0.22,
+    "refaz_s": 0.25,
+    "cache_s": 0.7,
+    "noite_min": 0.015,
+    "lua": 0.2,
+    "coberto": 0.6,
+    "janela": {
+      "vidro": 0.75,
+      "madeira_fechada": 0.06,
+      "aberta": 1,
+      "cortina": 0.16,
+      "tabua": 0.24,
+      "cobogo": 0.45,
+      "grade": 0.9,
+      "alcance_m": 2.6,
+      "vizinho": 0.3,
+      "subsolo": 0.25,
+      "subsolo_m": 1.2
+    },
+    "velha_s": 1.5
+  },
+  "maquinas": {
+    "som_cada_s": 5,
+    "ouve_m": 14,
+    "tipos": {
+      "moinho_motor": { "alcance": 18, "gasta": 0.004, "faz": [
+        { "de": "milho_seco", "usa": 1, "para": "farinha_milho", "da": 2, "min": 6 },
+        { "de": "mandioca", "usa": 2, "para": "massa_mandioca", "da": 2, "min": 6 },
+        { "de": "osso", "usa": 3, "para": "adubo", "da": 1, "min": 8 }
+      ] },
+      "serra_mesa": { "alcance": 30, "gasta": 0.003, "faz": [
+        { "de": "tabua", "usa": 1, "para": "sarrafo", "da": 3, "min": 3 },
+        { "de": "lenha", "usa": 2, "para": "tabua", "da": 1, "min": 7 }
+      ] }
+    }
+  },
+  "agua": {
+    "morro": { "raio_m": 520, "pressao": 0.6, "turva": 0.12 },
+    "rede": {
+      "morro_ate": 0.6,
+      "baixa_d": 0.5,
+      "suja_d": [
+        1,
+        3
+      ],
+      "seca_d": [
+        1.5,
+        5
+      ],
+      "sobe_m": {
+        "normal": 9,
+        "baixa": 3.5,
+        "suja": 2
+      },
+      "enche_lh": 220,
+      "horas_baixa": [
+        23,
+        5
+      ]
+    },
+    "caixa": {
+      "nivel_ini": [
+        0.25,
+        0.95
+      ],
+      "nivel_saqueada": [
+        0,
+        0.5
+      ],
+      "queda_m": 0.4,
+      "turva_dia": 0.006,
+      "bicho": 0.05,
+      "bicho_tipos": {
+        "rato": 4,
+        "pombo": 4,
+        "corpo": 2
+      },
+      "trata_max_turva": 0.4,
+      "trata_l_por_uso": 100,
+      "sem_trato_d": 9,
+      "trato_d": 4
+    },
+    "cano_l": 7,
+    "vaso_l": 6,
+    "filtro": {
+      "cabe_l": 8,
+      "litros_h": 1.1,
+      "vela_l": 260,
+      "vela_turva": 5,
+      "nivel_ini": [
+        0,
+        0.8
+      ]
+    },
+    "poco": {
+      "max_l": 1500,
+      "volta_lh": 60,
+      "seca_min": 0.25,
+      "quimica": 0.05,
+      "turva": 0.35
+    },
+    "bica": {
+      "litros": 900,
+      "seca_corta": 0.35
+    },
+    "bomba": {
+      "lh": 900,
+      "alcance_m": 16,
+      "sobe_m": 14,
+      "manual_l": 18,
+      "manual_s": 8,
+      "roda_lh": 70
+    },
+    "mangueira": {
+      "alcance_m": 30,
+      "lh": 400,
+      "m_por_rolo": 15,
+      "m_por_cano": 3
+    },
+    "chuva": {
+      "mm_h": 45,
+      "area_m2": {
+        "tambor": 0.6,
+        "balde_goteira": 0.08,
+        "calha": 18,
+        "caixa_dagua": 0,
+        "cisterna": 0,
+        "pneus": 0.3,
+        "vaso_pneu": 0.2,
+        "lixeira": 0.2
+      },
+      "evapora_l_dia": 0.35
+    },
+    "chuva_media_mm_dia": {
+      "planalto": {
+        "seca": 0.2,
+        "chuvosa": 7.5
+      },
+      "serra": {
+        "seca": 1.6,
+        "chuvosa": 8
+      },
+      "litoral": {
+        "seca": 2.2,
+        "chuvosa": 6.5
+      }
+    },
+    "furo": {
+      "abre": 0.7, "raio_m": [0.9, 1.7], "luz": 0.85, "luz_m": 1.7,
+      "telha": 0.32,
+      "laje": 0.2,
+      "zinco": 0.38,
+      "nenhuma": 1,
+      "estado": {
+        "habitada": 0.35,
+        "abandonada": 1,
+        "saqueada": 1.1,
+        "mofada": 1.9,
+        "queimada": 2.4
+      },
+      "seca_min": {
+        "laje": 150,
+        "telha": 25,
+        "zinco": 15,
+        "nenhuma": 10
+      },
+      "piora_dia": 0.012,
+      "abre_no_temporal": 0.004,
+      "lh": 9
+    },
+    "cano": {
+      "estoura_dia": 0.004,
+      "perde_lh": 60
+    },
+    "alaga": {
+      "entra_cm_h": 34,
+      "litoral_mult": 1.7,
+      "sai_cm_h": 5,
+      "max_cm": 95,
+      "bomba_cm_h": 26,
+      "molha_cm": 8,
+      "balde_l_acao": 900,
+      "balde_s": 20
+    },
+    "enxurrada": {
+      "rampa": [
+        0.05,
+        0.28
+      ],
+      "beco_mult": 1.55,
+      "piso": {
+        "asfalto": 1,
+        "asfalto_velho": 1,
+        "cimento": 1,
+        "calcada": 0.9,
+        "paralelepipedo": 0.95,
+        "pedra_portuguesa": 0.9,
+        "degrau_cimento": 1.15, "degrau_pintado": 1.15, "canaleta": 1,
+        "terra_vermelha": 0.85,
+        "terra": 0.8,
+        "lama": 0.9,
+        "grama": 0.3,
+        "grama_seca": 0.35,
+        "mato_alto": 0.15,
+        "faixa_branca": 1,
+        "faixa_amarela": 1,
+        "laje": 0.95,
+        "pedra": 0.7,
+        "brita": 0.6,
+        "entulho": 0.55
+      },
+      "encharca": 0.4,
+      "empurra_ms": 1.9,
+      "derruba": 0.55,
+      "derruba_s": 0.22,
+      "molha_s": 0.05,
+      "suja_s": 0.02,
+      "leva_por_min": 5,
+      "leva_raio_m": 42,
+      "fundo_plano_m": 0.22,
+      "fundo_rampa_m": 0.09
+    },
+    "leva": [
+      "saco_lixo",
+      "caixa_papelao",
+      "cone",
+      "corpo",
+      "corpo_animal",
+      "corpo_ensacado",
+      "item_chao",
+      "cadeira_plastico",
+      "mochila_largada",
+      "mala_aberta",
+      "isopor",
+      "balde_goteira"
+    ],
+    "mar_ate_m": 1.2,
+    "criadouro_cheio": 6
+  },
+  "gas": {
+    "cheio_kg": 13,
+    "ini_kg": [
+      0,
+      13
+    ],
+    "usa_kg_h": 0.24,
+    "alcance_m": 3.2,
+    "mangueira_ruim": 0.35,
+    "mangueira_dia": 0.0015,
+    "vaza_kg_min": 0.02,
+    "boca_aberta_kg_min": 0.006,
+    "kg_m3": 0.04,
+    "cheiro": 0.12,
+    "explode": 1,
+    "sai_min": 0.02,
+    "interruptor": 0.4,
+    "tiro": 0.85,
+    "motor": 0.35,
+    "apaga_vento": 0.02,
+    "forca": [
+      0.45,
+      1
+    ],
+    "aquece_ate_explodir_s": 14,
+    "vaza_de_fabrica": 0.02
+  },
+  "fogo": {
+    "max_focos": 220,
+    "passo_s": 0.5,
+    "cresce_min": 0.35,
+    "espalha_min": 1.15,
+    "vento_mult": 2.4,
+    "contra_vento": 0.35,
+    "fagulha_min": 0.05,
+    "fagulha_vento": 0.45,
+    "fagulha_m": [
+      2,
+      7
+    ],
+    "umidade_corta": [
+      0.45,
+      0.95
+    ],
+    "chuva_apaga_min": 1.6,
+    "porta_fechada": 0.12,
+    "parede_tabuas": 0.5,
+    "sobe_andar": 0.18,
+    "janela": 0.2,
+    "piso": {
+      "grama_seca": {
+        "pega": 0.8,
+        "min": 4,
+        "forca": 0.55,
+        "vira": "terra"
+      },
+      "mato_alto": {
+        "pega": 0.9,
+        "min": 7,
+        "forca": 0.85,
+        "vira": "terra"
+      },
+      "grama": {
+        "pega": 0.12,
+        "min": 3,
+        "forca": 0.3,
+        "vira": "terra"
+      },
+      "taco": {
+        "pega": 0.4,
+        "min": 22,
+        "forca": 0.6,
+        "vira": "cimento"
+      },
+      "tabua": {
+        "pega": 0.55,
+        "min": 24,
+        "forca": 0.7,
+        "vira": "entulho"
+      },
+      "carpete": {
+        "pega": 0.65,
+        "min": 9,
+        "forca": 0.6,
+        "vira": "cimento"
+      },
+      "tapete": {
+        "pega": 0.65,
+        "min": 7,
+        "forca": 0.55,
+        "vira": "cimento"
+      },
+      "degrau_madeira": {
+        "pega": 0.45,
+        "min": 20,
+        "forca": 0.6,
+        "vira": "entulho"
+      },
+      "tabua_ponte": {
+        "pega": 0.4,
+        "min": 24,
+        "forca": 0.6,
+        "vira": "tabua_ponte"
+      }
+    },
+    "material": {
+      "madeira": {
+        "pega": 0.45,
+        "min": 28,
+        "forca": 0.85
+      },
+      "tecido": {
+        "pega": 0.7,
+        "min": 16,
+        "forca": 0.8
+      },
+      "papel": {
+        "pega": 0.95,
+        "min": 4,
+        "forca": 0.55
+      },
+      "palha": {
+        "pega": 0.95,
+        "min": 4,
+        "forca": 0.7
+      },
+      "plastico": {
+        "pega": 0.4,
+        "min": 10,
+        "forca": 0.65
+      },
+      "isopor": {
+        "pega": 0.7,
+        "min": 4,
+        "forca": 0.6
+      },
+      "borracha": {
+        "pega": 0.3,
+        "min": 60,
+        "forca": 0.95
+      },
+      "planta": {
+        "pega": 0.5,
+        "min": 5,
+        "forca": 0.6
+      },
+      "corda": {
+        "pega": 0.6,
+        "min": 4,
+        "forca": 0.3
+      },
+      "cera": {
+        "pega": 0.5,
+        "min": 3,
+        "forca": 0.2
+      },
+      "carne": {
+        "pega": 0.12,
+        "min": 14,
+        "forca": 0.45
+      },
+      "fungo": {
+        "pega": 0.35,
+        "min": 10,
+        "forca": 0.5
+      },
+      "folha": {
+        "pega": 0.9,
+        "min": 3,
+        "forca": 0.5
+      },
+      "oleo": {
+        "pega": 0.85,
+        "min": 6,
+        "forca": 0.8
+      }
+    },
+    "arvore": {
+      "pega": 0.18,
+      "min": 30,
+      "forca": 0.9
+    },
+    "arvore_seca_pega": 0.6,
+    "capim_pega": 0.95,
+    "ruina_entulho": 0.45,
+    "rebrota_dias": { "chuvosa": 14, "seca": 45 },
+    "estoura_vidro": 0.3,
+    "dano_porta_min": 22,
+    "som_cada_s": 3,
+    "gente": {
+      "gravidade": 0.34,
+      "pega_fogo": 0.35,
+      "dura_s": 9,
+      "molhado_corta": 0.8,
+      "rolar_s": 1.4,
+      "rolar_tira_s": 5,
+      "fere_s": 1.5,
+      "espalha_s": 0.1
+    },
+    "apagar": {
+      "agua_por_litro": 0.16,
+      "agua_raio": 1.6,
+      "molha_min": 25,
+      "terra": 0.55,
+      "areia": 1.1,
+      "abafar": 0.5,
+      "pisar_ate": 0.3,
+      "abafar_ate": 0.75,
+      "queima_ao_abafar": 0.18,
+      "segundos": {
+        "agua": 1.4,
+        "terra": 2.2,
+        "areia": 1.8,
+        "abafar": 1.6,
+        "pisar": 1.2
+      }
+    },
+    "acender": {
+      "segundos": 3,
+      "umido": 0.55,
+      "chance": 0.95,
+      "brasa_min": 45,
+      "cabe_min": 480,
+      "chuva_apaga": 0.25
+    },
+    "escapa_min": {
+      "fogueira": 0.012,
+      "tambor_fogo": 0.001,
+      "tocha_fincada": 0.0015,
+      "lamparina_acesa": 0.0005,
+      "garrafa_vela": 0.0001,
+      "braseiro": 0.004,
+      "churrasqueira": 0.0015,
+      "fogao_lenha": 0.001,
+      "vela_acesa": 0.0006,
+      "lampiao": 0.0002
+    },
+    "vela": {
+      "min": 420,
+      "lampiao_min": 720,
+      "tomba_vento_min": 0.006,
+      "tomba_passo": 0.16,
+      "acesa_no_mundo": 0.04
+    },
+    "queimada": {
+      "chance_dia": 0.16,
+      "umidade_max": 0.42,
+      "dist_m": [
+        420,
+        1500
+      ],
+      "avanca_m_h": 85,
+      "dura_h": [
+        9,
+        40
+      ],
+      "faixa_m": 4,
+      "acende_por_min": 6,
+      "perto_m": 62,
+      "fumaca": 0.5,
+      "max": 2,
+      "pisos": [
+        "grama_seca",
+        "mato_alto",
+        "grama"
+      ]
+    },
+    "explosao": {
+      "raio_m": [
+        2,
+        8
+      ],
+      "dano_obj": 420,
+      "dano_serenado": 120,
+      "parede": 0.55,
+      "focos": 7,
+      "gravidade": 0.95
+    },
+    "cansa_celulas": 2600,
+    "abafado": 0.22,
+    "cinzas": 0.3,
+    "fora_max": 140,
+    "nao_queima": [
+      "item_chao",
+      "poca_sangue",
+      "marca_arrasto",
+      "ossada",
+      "fogueira",
+      "cinzas",
+      "tronco_queimado",
+      "entulho",
+      "tambor_fogo",
+      "tocha_fincada",
+      "lamparina_acesa",
+      "garrafa_vela",
+      "luz_jardim",
+      "vela_acesa"
+    ],
+    "gasolina": {
+      "min": 2.2,
+      "evapora_min": 90
+    },
+    "radia_acima": 0.45,
+    "radia_min": 1.6,
+    "radia_m": [
+      1.4,
+      3.4
+    ],
+    "rajada": {
+      "fumaca": 0.6,
+      "raio_m": 2.8,
+      "gravidade": 0.45,
+      "pega": 0.55,
+      "mao_quente_fumaca": 0.25
+    }
+  },
+  "fumaca": {
+    "foco_m3_min": 5.5,
+    "fresta_min": 0.004,
+    "assenta_min": 0.01,
+    "sobe_mult": 2.2,
+    "co_sai_min": 0.01,
+    "fora_m": 7,
+    "sala_m3": 30,
+    "passo_s": 0.5,
+    "vao_m3_min": 9,
+    "porta_m3_min": 16,
+    "escada_m3_min": 14,
+    "cruzada": 1.8,
+    "vento": 1.6,
+    "foco_co": 1.6,
+    "fora_peso": 0.5,
+    "chama": {
+      "fogueira": [
+        0.09,
+        0.02
+      ],
+      "tambor_fogo": [0.07, 0.03],
+      "tocha_fincada": [0.03, 0.006],
+      "lamparina_acesa": [0.006, 0.002],
+      "garrafa_vela": [0.001, 0.0004],
+      "braseiro": [
+        0.035,
+        0.035
+      ],
+      "churrasqueira": [
+        0.05,
+        0.02
+      ],
+      "fogao_lenha": [
+        0.02,
+        0.006
+      ],
+      "fogareiro": [
+        0.002,
+        0.004
+      ],
+      "lampiao": [
+        0.002,
+        0.002
+      ],
+      "vela_acesa": [
+        0.0004,
+        0.0002
+      ]
+    },
+    "veneno": {
+      "min": 0.014,
+      "acima": 0.06,
+      "melhora_min": 0.004,
+      "avisa": [
+        0.18,
+        0.4
+      ],
+      "acorda": 0.35,
+      "acorda_chance": 0.5,
+      "desmaia": 0.68,
+      "mata": 1,
+      "frase_cada_min": 25
+    }
+  },
+  "ambiente": {
+    "perto_m": 26,
+    "roda_min": 10,
+    "molhado_min": 45,
+    "ninho": 0.3,
+    "goteira": 0.42,
+    "vazamento": 0.36,
+    "alagado": 0.4,
+    "mofada": 0.1,
+    "chuva_entra": 0.25,
+    "seca_ponto": 0.055,
+    "seca_max": 0.42,
+    "silica_enche_dia": 0.22,
+    "desumidificador_balde_l": 12,
+    "desumidificador_lh": 0.5,
+    "limite": [
+      -0.45,
+      0.65
+    ],
+    "calor": {
+      "aparelho_kw": 6,
+      "fogo": 12,
+      "ventilador": -2.5,
+      "min": -4,
+      "max": 40,
+      "min_para_mudar": 14
+    },
+    "mofo": {
+      "acima": 0.68,
+      "sobe_dia": 0.11,
+      "desce_dia": 0.02,
+      "ventila_corta": 0.75,
+      "ini": {
+        "mofada": [
+          0.45,
+          0.95
+        ],
+        "abandonada": [
+          0,
+          0.3
+        ],
+        "saqueada": [
+          0,
+          0.35
+        ],
+        "habitada": [
+          0,
+          0.12
+        ],
+        "queimada": [
+          0,
+          0.1
+        ]
+      },
+      "sereno_ninho": 0.9,
+      "sereno_dia": 0.18,
+      "vira_ninho_em": 0.92,
+      "vira_ninho_dia": 0.08,
+      "litoral": 1.35,
+      "subsolo": 0.3
+    },
+    "sujeira": {
+      "ini": {
+        "habitada": 0.12,
+        "abandonada": 0.45,
+        "saqueada": 0.6,
+        "mofada": 0.65,
+        "queimada": 0.8
+      },
+      "dia": 0.012,
+      "cadaver_dia": 0.25,
+      "lixo_dia": 0.05,
+      "podre_dia": 0.03,
+      "sangue_dia": 0.03,
+      "limpa": 0.55,
+      "limpa_seco": 0.3
+    },
+    "ratos": {
+      "sobe_dia": 0.14,
+      "desce_dia": 0.1,
+      "ini": 0.35,
+      "roe_noite": 0.45,
+      "gato_dia": 0.35,
+      "som_h": 0.35,
+      "lepto_noite": 0.01,
+      "ve_em": 0.3,
+      "chega_acima": 0.45,
+      "chega_dia": 0.35
+    },
+    "baratas": {
+      "sobe_dia": 0.2,
+      "desce_dia": 0.08,
+      "ini": 0.4,
+      "ve_em": 0.35,
+      "chega_acima": 0.3,
+      "chega_dia": 0.55
+    },
+    "segundos": {
+      "limpar": 7,
+      "vedar": 6,
+      "goteira": 12,
+      "cano": 10
+    },
+    "frase_cada_min": 360,
+    "conta_min": 5,
+    "parede": 0.5,
+    "parede_h": [
+      40,
+      5
+    ],
+    "chama_seca": 0.05,
+    "vento": {
+      "cruzado": 1.7,
+      "vao": 0.6,
+      "porta": 0.06,
+      "ventilador": 0.18,
+      "fresta": 0.03,
+      "volume": 45,
+      "casa": 0.3
+    },
+    "secar": {
+      "parado": 3,
+      "vento": 0.5,
+      "rua_umida": 0.6,
+      "rua_peso": 6
+    },
+    "vedar_com": [
+      "fita_isolante",
+      "fita_silver",
+      "veda_rosca",
+      "jornal",
+      "retalho",
+      "atadura_suja",
+      "saco_estopa",
+      "pano_limpo",
+      "toalha",
+      "lencol"
+    ]
+  }
+}

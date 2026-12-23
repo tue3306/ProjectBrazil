@@ -1,0 +1,948 @@
+{
+  "infra.motivo.nao_liga": "Isso não liga em nada.",
+  "infra.motivo.queimado": "Está queimado. O cheiro não deixa dúvida.",
+  "infra.motivo.tanque_seco": "O tanque está seco.",
+  "infra.motivo.chave_geral": "A chave geral está desligada.",
+  "infra.motivo.nada_para_por": "Não tenho nada que sirva para pôr aqui.",
+  "infra.motivo.nao_serve": "Isso não serve para isto.",
+  "infra.motivo.sumiu": "Não está mais aqui.",
+  "infra.motivo.quer_combustivel": "Precisa de gasolina, etanol ou diesel.",
+  "infra.motivo.desligue_antes": "Com ele ligado, não. Uma gota no escapamento e acabou.",
+  "infra.motivo.tanque_cheio": "Não cabe mais.",
+  "infra.motivo.ja_tem_cabo": "Já tem um cabo puxado.",
+  "infra.motivo.cabo_curto": "O cabo não chega. Dá uns {metros} metros, não mais.",
+  "infra.motivo.falta_fio": "Falta fio. Preciso de {n}.",
+  "infra.motivo.sem_cabo": "Não tem cabo ligado nisto.",
+  "infra.motivo.sem_quadro": "Não achei o quadro de luz.",
+  "infra.motivo.ja_tem_ponte": "Já tem uma ponte no lugar do disjuntor.",
+  "infra.motivo.falta_disjuntor": "Preciso de um disjuntor.",
+  "infra.motivo.falta_chave_fenda": "Preciso de uma chave de fenda.",
+  "infra.motivo.nao_precisa": "Não precisa.",
+  "infra.motivo.ja_tem_transformador": "Já tem transformador.",
+  "infra.motivo.falta_transformador": "Preciso de um transformador.",
+  "infra.motivo.lampada_boa": "A lâmpada está boa. O que falta é luz na rede.",
+  "infra.motivo.falta_lampada": "Preciso de uma lâmpada.",
+  "infra.motivo.falta_sucata": "Preciso de peça de sucata eletrônica.",
+  "infra.motivo.falta_bateria": "Preciso de uma bateria.",
+  "infra.motivo.sem_espaco": "Não tem espaço no chão.",
+  "infra.motivo.so_metal": "Só dá choque se for metal.",
+  "infra.motivo.ja_da_choque": "Já está dando choque.",
+  "infra.motivo.nao_sei_eletrica": "Não sei mexer com isso sem morrer. Ainda.",
+  "infra.motivo.ja_aceso": "Já está aceso.",
+  "infra.motivo.vela_acabou": "Só sobrou cera e pavio preto.",
+  "infra.motivo.sem_querosene": "Está sem querosene.",
+  "infra.motivo.sem_alcool": "Está sem álcool.",
+  "infra.motivo.sem_lenha": "Não tem o que queimar aí.",
+  "infra.motivo.alagado": "Está debaixo d'água.",
+  "infra.motivo.quer_querosene": "Isso queima querosene.",
+  "infra.motivo.quer_alcool": "Isso queima álcool.",
+  "infra.motivo.nao_queima": "Isso não pega fogo.",
+  "infra.motivo.fogo_cheio": "Já tem lenha que chega.",
+  "infra.motivo.sem_botijao": "Não tem botijão ligado nele.",
+  "infra.motivo.registro_fechado": "O registro está fechado.",
+  "infra.motivo.gas_acabou": "O gás acabou.",
+  "infra.motivo.sem_acendedor": "Não tenho com que acender.",
+  "infra.motivo.sem_fogo": "Não tem fogo aí.",
+  "infra.motivo.sem_apagar": "Com a mão, não. Preciso de água, terra ou pano grosso.",
+  "infra.motivo.sem_agua": "Não tenho água para jogar.",
+  "infra.motivo.sem_areia": "Não tenho areia.",
+  "infra.motivo.sem_terra": "Preciso de uma pá e de chão de terra.",
+  "infra.motivo.sem_abafar": "Preciso de um cobertor ou pano grosso.",
+  "infra.motivo.sem_pisar": "Descalço, não.",
+  "infra.motivo.forte_agua": "É pouca água para esse fogo.",
+  "infra.motivo.forte_areia": "É pouca areia para esse fogo.",
+  "infra.motivo.forte_terra": "É fogo demais para terra.",
+  "infra.motivo.forte_abafar": "Está alto demais. O pano ia queimar comigo junto.",
+  "infra.motivo.forte_pisar": "Está alto demais para pisar.",
+  "infra.motivo.nao_pega": "Isso não pega fogo.",
+  "infra.motivo.precisa_combustivel": "Só fósforo não basta. Precisa de combustível.",
+  "infra.motivo.sem_combustivel": "Não tenho combustível.",
+  "infra.motivo.nao_queimando": "Não estou pegando fogo.",
+  "infra.motivo.falta_mangueira_gas": "Preciso de uma mangueira de gás.",
+  "infra.motivo.feche_registro": "Primeiro fecho o registro.",
+  "infra.motivo.ja_limpo": "Já está limpo. Limpo do jeito que dá.",
+  "infra.motivo.feche_antes": "Tem porta ou janela aberta. Fecho antes.",
+  "infra.motivo.ja_vedada": "As frestas já estão vedadas.",
+  "infra.motivo.falta_vedar": "Preciso de fita, veda-rosca, jornal ou um pano velho.",
+  "infra.motivo.tudo_aberto": "Já está tudo aberto.",
+  "infra.motivo.tudo_fechado": "Já está tudo fechado.",
+  "infra.motivo.sem_goteira": "Não tem goteira aqui.",
+  "infra.motivo.falta_telhado": "Preciso de lona, telha, zinco ou massa.",
+  "infra.motivo.falta_balde": "Preciso de um balde.",
+  "infra.motivo.silica_seca": "A sílica ainda está seca.",
+  "infra.motivo.sem_calor": "Preciso de calor: forno, fogo ou sol a pino.",
+  "infra.motivo.vazio": "Está vazio.",
+  "infra.motivo.caixa_seca": "Não tem água que preste para isso aí dentro.",
+  "infra.motivo.caixa_cheia": "A caixa já está cheia.",
+  "infra.motivo.sem_caixa": "Não tem caixa d'água por perto.",
+  "infra.motivo.sem_bicho": "Não tem nada morto aí.",
+  "infra.motivo.tem_bicho": "Com aquilo boiando, não adianta.",
+  "infra.motivo.tem_corpo": "Tem um corpo aí dentro. Primeiro ele.",
+  "infra.motivo.muito_turva": "É barro. A água sanitária não vence isso.",
+  "infra.motivo.ja_tratada": "Já foi tratada.",
+  "infra.motivo.falta_sanitaria": "Preciso de água sanitária.",
+  "infra.motivo.sem_vazamento": "Não tem cano estourado aqui.",
+  "infra.motivo.falta_cano": "Preciso de cano e cola, ou de fita que segure.",
+  "infra.motivo.ja_tem_mangueira": "Já tem mangueira ligada.",
+  "infra.motivo.sem_destino": "Não tem nada mais baixo por perto para receber a água.",
+  "infra.motivo.sem_alagado": "Não tem água acumulada aqui.",
+  "infra.motivo.vela_boa": "A vela do filtro ainda passa água.",
+  "infra.motivo.sem_agua_na_mao": "Não tem água nisso.",
+  "infra.motivo.cheio": "Não cabe mais.",
+  "infra.motivo.falta_vasilha": "Não tenho onde pôr a água.",
+  "infra.interruptor.nada": [
+    "Aperto o interruptor. Nada.",
+    "Clique. Escuro.",
+    "Aperto de novo, por costume. Nada.",
+    "Nem um estalo na lâmpada."
+  ],
+  "infra.interruptor.fraco": [
+    "Acende amarelo, tremendo, sem força.",
+    "A lâmpada fica da cor de brasa e não passa disso.",
+    "Liga, mas parece que vai morrer."
+  ],
+  "infra.acao.puxar_corda": "Puxando a corda",
+  "infra.acao.abastecer": "Abastecendo",
+  "infra.acao.puxar_cabo": "Puxando o cabo",
+  "infra.acao.ponte": "Fazendo a ponte",
+  "infra.acao.disjuntor": "Trocando o disjuntor",
+  "infra.acao.transformador": "Ligando o transformador",
+  "infra.acao.lampada": "Trocando a lâmpada",
+  "infra.acao.consertar": "Consertando",
+  "infra.acao.bateria": "Montando a bateria",
+  "infra.acao.eletrificar": "Ligando a cerca na luz",
+  "infra.acao.limpar": "Limpando",
+  "infra.acao.vedar": "Vedando as frestas",
+  "infra.acao.abrir_janelas": "Abrindo tudo",
+  "infra.acao.fechar_janelas": "Fechando tudo",
+  "infra.acao.goteira": "Tapando a goteira",
+  "infra.acao.secar_silica": "Secando a sílica",
+  "infra.acao.ratoeira": "Armando a ratoeira",
+  "infra.acao.por_lenha": "Pondo no fogo",
+  "infra.acao.acender": "Acendendo",
+  "infra.acao.apagar_agua": "Jogando água",
+  "infra.acao.apagar_areia": "Jogando areia",
+  "infra.acao.apagar_terra": "Jogando terra",
+  "infra.acao.apagar_abafar": "Abafando o fogo",
+  "infra.acao.apagar_pisar": "Pisando o fogo",
+  "infra.acao.atear": "Botando fogo",
+  "infra.acao.derramar": "Derramando combustível",
+  "infra.acao.mangueira_gas": "Trocando a mangueira do gás",
+  "infra.acao.botijao": "Carregando o botijão",
+  "infra.acao.olhar_caixa": "Levantando a tampa",
+  "infra.acao.tirar_bicho": "Tirando de dentro da água",
+  "infra.acao.tratar_agua": "Tratando a água",
+  "infra.acao.limpar_caixa": "Esfregando a caixa",
+  "infra.acao.cano": "Remendando o cano",
+  "infra.acao.mangueira": "Puxando a mangueira",
+  "infra.acao.subir_agua": "Subindo água no balde",
+  "infra.acao.tirar_agua": "Tirando água no balde",
+  "infra.acao.trocar_vela": "Trocando a vela do filtro",
+  "infra.acao.lavar_vela": "Lavando a vela do filtro",
+  "infra.acao.despejar": "Despejando",
+  "infra.acao.beber": "Bebendo",
+  "infra.acao.encher": "Enchendo",
+  "infra.gerador.nao_pegou": [
+    "Tosse, engasga e morre.",
+    "A corda volta seca. Não pegou.",
+    "Quase. Meu ombro já está reclamando.",
+    "Pipocou uma vez e parou."
+  ],
+  "infra.gerador.sem_cabo": [
+    "Pegou, mas roncando para ninguém. Falta puxar o cabo.",
+    "Está ligado e não alimenta nada. Sem cabo, é só barulho."
+  ],
+  "infra.gerador.chave_ligada": [
+    "A chave geral da rua está ligada junto. Se a luz voltar, queima tudo.",
+    "Gerador e rua no mesmo quadro. Isso é pedir incêndio."
+  ],
+  "infra.gerador.pegou": [
+    "Pegou. Dá para ouvir da outra rua, e eu não sou o único com ouvido.",
+    "O motor firma. Agora todo mundo sabe que tem gente aqui.",
+    "Luz. E barulho. Não vem um sem o outro."
+  ],
+  "infra.gerador.dentro": [
+    "Aqui dentro a fumaça não tem para onde ir. Isso mata dormindo.",
+    "Gerador em lugar fechado. Já li essa notícia: a família inteira na cama."
+  ],
+  "infra.gerador.retorno": [
+    "A luz da rua voltou por cima do gerador. Um estouro só.",
+    "As duas correntes se encontraram. O gerador morreu berrando."
+  ],
+  "infra.gerador.parou_seco": [
+    "O gerador engasga e para. Acabou o combustível.",
+    "O ronco falha, falha e some. Tanque seco."
+  ],
+  "infra.gerador.parou_peso": [
+    "O motor abaixou a voz e apagou. Tem coisa demais ligada.",
+    "Peso demais no gerador. Ele se entregou."
+  ],
+  "infra.gerador.parou_velho": [
+    "Bateu lá dentro e parou. Esse motor está no fim.",
+    "O gerador parou sozinho. Vai precisar de conserto."
+  ],
+  "infra.aviso.abasteceu": "Entraram {litros} litros.",
+  "infra.aviso.cabo": "Cabo puxado, {metros} m. Alimenta o que estiver a até {serve} m da ponta.",
+  "infra.aviso.tensao": "Agora em {volts} volts.",
+  "infra.aviso.disjuntor": "Disjuntor novo. Aguenta {watts} W.",
+  "infra.aviso.transformador": "Transformador ligado. Agora a tensão é a dele.",
+  "infra.aviso.transformador_pequeno": "O transformador é pequeno para esse aparelho. Vai esquentar.",
+  "infra.aviso.eletrificada": "O metal zumbe baixinho. Melhor não encostar.",
+  "infra.aviso.mangueira": "Ligado. A água desce até: {nome}.",
+  "infra.disjuntor.desliguei": [
+    "Chave geral para baixo. O silêncio da geladeira é o que mais assusta.",
+    "Desliguei tudo."
+  ],
+  "infra.disjuntor.sem_rede": [
+    "Subo a chave. Não vem nada da rua.",
+    "A chave está ligada. A rua é que está morta."
+  ],
+  "infra.disjuntor.liguei": [
+    "A chave estala e a casa acorda.",
+    "Voltou. A geladeira treme e pega."
+  ],
+  "infra.disjuntor.ponte": [
+    "Fio direto no lugar do disjuntor. Não cai mais. Se der errado, queima.",
+    "Ponte feita. Agora quem desarma é o incêndio."
+  ],
+  "infra.disjuntor.caiu": [
+    "Estalo no quadro. Caiu o disjuntor.",
+    "Peso demais. O disjuntor desarmou.",
+    "Tudo apagou de uma vez. Foi o quadro daqui, não a rua."
+  ],
+  "infra.disjuntor.agua": [
+    "A água chegou na fiação. O quadro caiu sozinho, ainda bem.",
+    "Curto na água. O disjuntor caiu antes de mim."
+  ],
+  "infra.etiqueta.gerador": "Sai em {volts} V. Aguenta {watts} W.",
+  "infra.etiqueta.bivolt": "Bivolt. Funciona nos dois lados da serra.",
+  "infra.etiqueta.certa": "{volts} V, {watts} W. Serve para a tomada daqui.",
+  "infra.etiqueta.com_transformador": "{volts} V, com transformador. Serve aqui.",
+  "infra.etiqueta.errada": "Etiqueta: {volts} V. A tomada daqui é {aqui} V. Sem transformador, ou queima ou não faz nada.",
+  "infra.conserto.com_luz": [
+    "Mexi com a chave ligada. O braço inteiro ficou sabendo.",
+    "Esqueci a chave geral. Paguei na mão."
+  ],
+  "infra.conserto.falhou": [
+    "Apertei tudo, soprei, torci. Continua morto.",
+    "Gastei a peça e não resolveu.",
+    "Não foi dessa vez. Sobrou um parafuso e eu não sei de onde."
+  ],
+  "infra.conserto.certo": [
+    "{nome}: funcionando de novo.",
+    "{nome}: pronto. Estalou e ficou."
+  ],
+  "infra.op.desligar_geral": "Desligar a chave geral",
+  "infra.op.religar_geral": "Ligar a chave geral",
+  "infra.op.trocar_disjuntor": "Trocar o disjuntor",
+  "infra.op.ponte": "Fazer ponte no disjuntor (perigoso)",
+  "infra.op.montar_bateria": "Montar bateria para dar luz",
+  "infra.op.tirar_choque": "Tirar o choque da cerca",
+  "infra.op.eletrificar": "Ligar na luz para dar choque",
+  "infra.op.desligar": "Desligar",
+  "infra.op.ligar": "Ligar",
+  "infra.op.puxar_corda": "Puxar a corda",
+  "infra.op.abastecer": "Abastecer com {nome}",
+  "infra.op.etiqueta": "Ler a etiqueta",
+  "infra.op.consertar": "Consertar",
+  "infra.op.levar_bateria": "Levar a bateria",
+  "infra.op.tensao": "Mudar para {volts} V",
+  "infra.op.soltar_cabo": "Soltar o cabo",
+  "infra.op.puxar_cabo": "Puxar cabo daqui",
+  "infra.op.apagar_luz": "Apagar a luz",
+  "infra.op.acender_luz": "Acender a luz",
+  "infra.op.trocar_lampada": "Trocar a lâmpada",
+  "infra.op.tirar_transformador": "Tirar o transformador",
+  "infra.op.por_transformador": "Ligar com transformador",
+  "infra.op.tirar_vedacao": "Arrancar a vedação",
+  "infra.op.vedar": "Vedar as frestas",
+  "infra.op.limpar_painel": "Limpar o painel solar",
+  "infra.op.limpar_isto": "Limpar isto",
+  "infra.op.pegar_balde": "Tirar o balde da goteira",
+  "infra.op.secar_silica": "Secar a sílica",
+  "infra.op.pegar_silica": "Pegar a sílica",
+  "infra.op.esvaziar": "Esvaziar o desumidificador",
+  "infra.op.armar_ratoeira": "Armar a ratoeira",
+  "infra.op.por_silica": "Deixar no cômodo contra a umidade",
+  "infra.op.vedar_goteira": "Tapar a goteira",
+  "infra.op.por_balde": "Pôr um balde embaixo da goteira",
+  "infra.op.limpar": "Limpar o cômodo",
+  "infra.op.abrir_janelas": "Abrir tudo para arejar",
+  "infra.op.fechar_janelas": "Fechar portas e janelas",
+  "infra.op.rolar": "Rolar no chão!",
+  "infra.op.por_luz": "Deixar acesa no chão",
+  "infra.op.por_botijao": "Pôr o botijão no chão",
+  "infra.op.apagar": "Apagar o fogo",
+  "infra.op.apagar_agua": "Apagar com água",
+  "infra.op.apagar_areia": "Apagar com areia",
+  "infra.op.apagar_terra": "Apagar com terra",
+  "infra.op.apagar_abafar": "Abafar com pano",
+  "infra.op.apagar_pisar": "Pisar o fogo",
+  "infra.op.riscar": "Riscar o fósforo no combustível",
+  "infra.op.atear_mato": "Botar fogo no mato",
+  "infra.op.derramar": "Derramar combustível aqui",
+  "infra.op.fechar_boca": "Fechar a boca do fogão",
+  "infra.op.soprar": "Apagar a chama",
+  "infra.op.apagar_chama": "Apagar",
+  "infra.op.acender_boca": "Acender a boca",
+  "infra.op.acender": "Acender",
+  "infra.op.por_lenha": "Pôr no fogo: {nome}",
+  "infra.op.por_lenha_nada": "Pôr lenha",
+  "infra.op.pegar_luz": "Pegar",
+  "infra.op.fechar_gas": "Fechar o registro do gás",
+  "infra.op.abrir_gas": "Abrir o registro do gás",
+  "infra.op.olhar_gas": "Balançar o botijão",
+  "infra.op.levar_botijao": "Levar o botijão",
+  "infra.op.trocar_mangueira": "Trocar a mangueira do gás",
+  "infra.op.queimar_corpo": "Queimar o corpo",
+  "infra.op.atear": "Botar fogo nisto",
+  "infra.op.consertar_cano": "Consertar o cano",
+  "infra.op.tirar_agua": "Tirar a água no balde",
+  "infra.op.olhar_caixa": "Olhar dentro",
+  "infra.op.tirar_rato": "Tirar o rato",
+  "infra.op.tirar_pombo": "Tirar o pombo",
+  "infra.op.tirar_corpo": "Tirar o corpo",
+  "infra.op.tratar_agua": "Tratar com água sanitária",
+  "infra.op.limpar_caixa": "Esvaziar e esfregar",
+  "infra.op.soltar_mangueira": "Recolher a mangueira",
+  "infra.op.puxar_mangueira": "Puxar mangueira para baixo",
+  "infra.op.subir_agua": "Subir água para a caixa",
+  "infra.op.trocar_vela": "Trocar a vela do filtro",
+  "infra.op.lavar_vela": "Lavar a vela do filtro",
+  "infra.op.abrir_registro": "Abrir o registro da água",
+  "infra.op.fechar_registro": "Fechar o registro da água",
+  "infra.op.despejar": "Despejar aqui: {nome}",
+  "infra.op.beber": "Beber",
+  "infra.op.encher": "Encher: {nome}",
+  "infra.curto": [
+    "Um clarão azul na parede e cheiro de fio queimado.",
+    "Estalo, faísca, escuro.",
+    "A tomada cuspiu fogo."
+  ],
+  "infra.choque": [
+    "O corpo inteiro travou. Não consegui nem gritar.",
+    "Senti os dentes baterem. Choque.",
+    "A corrente me segurou e só depois me largou."
+  ],
+  "infra.bateria.acabou": [
+    "A luz foi amarelando até sumir. Bateria morta.",
+    "A bateria acabou."
+  ],
+  "infra.queimou.lampada": "A lâmpada estourou.",
+  "infra.queimou.tensao": "Tensão errada. Queimou: {nome}.",
+  "infra.queimou.transformador": "O transformador não aguentou e levou junto: {nome}.",
+  "infra.queimou.fraca": "A luz fraca forçou o motor até queimar: {nome}.",
+  "infra.queimou.raio": "O raio entrou pela rede. Queimou: {nome}.",
+  "infra.transformador_estourou": [
+    "O transformador da rua explodiu num clarão verde. O quarteirão sumiu no escuro.",
+    "Estouro no poste. Choveu faísca, e depois não tinha mais luz nenhuma."
+  ],
+  "infra.luz.voltou": [
+    "A luz voltou. Por que voltou?",
+    "As lâmpadas acenderam sozinhas. Alguém, em algum lugar, ligou isso.",
+    "Voltou a luz. E tudo o que ficou ligado voltou junto, fazendo barulho."
+  ],
+  "infra.luz.acendeu": [
+    "Tem luz.",
+    "A geladeira dá um tranco e volta a roncar."
+  ],
+  "infra.luz.acabou": [
+    "Acabou a luz. Alguma coisa me diz que não volta.",
+    "As lâmpadas morreram todas juntas, até o fim da rua.",
+    "Escuro. O bairro inteiro prendeu a respiração."
+  ],
+  "infra.luz.caiu": [
+    "Caiu a luz.",
+    "Apagou de novo.",
+    "A lâmpada pisca duas vezes e desiste."
+  ],
+  "infra.rede.normal": "Tem luz na rua.",
+  "infra.rede.piscando": "A luz da rua vai e volta.",
+  "infra.rede.meia_fase": "A luz vem pela metade. Lâmpada fica laranja, motor queima.",
+  "infra.rede.bairros": "Estão cortando a luz bairro por bairro.",
+  "infra.rede.apagada": "A rede morreu. Não vem mais nada pelo fio.",
+  "infra.rede.voltou": "A luz voltou, ninguém sabe por quanto tempo.",
+  "infra.rede.queda": "A luz caiu agora há pouco.",
+  "infra.quadro.desarmado": "A chave geral está desarmada.",
+  "infra.quadro.ponte": "Tem um fio no lugar do disjuntor.",
+  "infra.quadro.fiacao_ruim": "A fiação está ressecada, com emenda exposta.",
+  "infra.quadro.no_limite": "O quadro está quente. Mais um aparelho e cai.",
+  "infra.fonte.gerador.0": "Tanque seco.",
+  "infra.fonte.gerador.1": "Pouco combustível no fundo.",
+  "infra.fonte.gerador.2": "Meio tanque.",
+  "infra.fonte.gerador.3": "Tanque cheio.",
+  "infra.fonte.bateria.0": "Bateria morta.",
+  "infra.fonte.bateria.1": "Bateria no fim.",
+  "infra.fonte.bateria.2": "Meia carga.",
+  "infra.fonte.bateria.3": "Bateria carregada.",
+  "infra.fonte.solar.0": "O painel não está dando nada.",
+  "infra.fonte.solar.1": "O painel dá um fio de luz.",
+  "infra.fonte.solar.2": "O painel trabalha pela metade.",
+  "infra.fonte.solar.3": "O painel está rendendo bem.",
+  "infra.agua.nada": "Seco.",
+  "infra.agua.sereno": [
+    "Tem um fio cinza boiando. Não é sujeira, aquilo se mexe contra a corrente.",
+    "A água tem o cheiro doce deles."
+  ],
+  "infra.agua.bicho": [
+    "Tem bicho nessa água.",
+    "Alguma coisa morreu aí dentro ou perto."
+  ],
+  "infra.agua.quimica": [
+    "Película de arco-íris por cima. Isso é óleo, ou pior.",
+    "Cheira a posto de gasolina."
+  ],
+  "infra.agua.barrenta": [
+    "É mais barro do que água.",
+    "Da cor de tijolo. Não vejo o fundo."
+  ],
+  "infra.agua.turva": [
+    "Turva. Dá para ver coisinha boiando contra a luz.",
+    "Meio amarela, com pó no fundo."
+  ],
+  "infra.agua.salgada": [
+    "Salgada. Beber isso mata mais depressa que a sede.",
+    "Água do mar."
+  ],
+  "infra.agua.boa": [
+    "Limpa. Nem lembrava que água era transparente.",
+    "Essa dá para beber."
+  ],
+  "infra.agua.duvidosa": [
+    "Parece limpa. Parecer não é ser.",
+    "Clara, sem cheiro. Melhor ferver."
+  ],
+  "infra.agua.alagado": "Tem água cobrindo o chão.",
+  "infra.agua.alagado_fundo": "A água passa do joelho. Não vejo o que tem embaixo.",
+  "infra.agua.registro_fechado": "O registro está fechado.",
+  "infra.agua.vazando": "Tem cano estourado em algum lugar. Dá para ouvir.",
+  "infra.agua.rede.normal": "Ainda vem água da rua.",
+  "infra.agua.rede.baixa": "A água da rua vem fraca, só de madrugada sobe.",
+  "infra.agua.rede.suja": "O que sai do cano é marrom.",
+  "infra.agua.rede.seca": "Da rua não vem mais nada. O cano só suspira.",
+  "infra.agua.caixa.0": "A caixa está vazia.",
+  "infra.agua.caixa.1": "A caixa está no fim.",
+  "infra.agua.caixa.2": "A caixa está pela metade.",
+  "infra.agua.caixa.3": "A caixa está cheia.",
+  "infra.cano.estourou": [
+    "Estouro atrás da parede e barulho de água. O cano foi embora.",
+    "O azulejo pulou e a água veio atrás."
+  ],
+  "infra.cano.pronto": [
+    "Parou de pingar.",
+    "Cola, aperta, espera. Segurou."
+  ],
+  "infra.cano.nao_segurou": [
+    "A fita inchou e voltou a pingar.",
+    "Segurou um minuto e soltou."
+  ],
+  "infra.caixa.nivel.0": [
+    "Vazia. Só uma borra no fundo.",
+    "Nada. Um eco e um dedo de lodo."
+  ],
+  "infra.caixa.nivel.1": [
+    "Uns {litros} litros, no fundo.",
+    "Sobrou pouco: {litros} litros, por aí."
+  ],
+  "infra.caixa.nivel.2": [
+    "Quase metade. Uns {litros} litros.",
+    "Dá uns {litros} litros."
+  ],
+  "infra.caixa.nivel.3": [
+    "Cheia. Uns {litros} litros.",
+    "{litros} litros, no olho. Isso vale mais que arma."
+  ],
+  "infra.caixa.rato": [
+    "Um rato boiando de barriga para cima, inchado. E eu bebi disso?",
+    "Rato morto. O pelo já está soltando na água."
+  ],
+  "infra.caixa.pombo": [
+    "Um pombo podre, com as penas grudadas na borda.",
+    "Pombo morto. A água em volta está engordurada."
+  ],
+  "infra.caixa.corpo": [
+    "Tem uma pessoa aqui dentro. Joelhos no peito, a tampa fechada por dentro.",
+    "Um rosto branco logo abaixo da linha d'água. A casa inteira bebeu isso."
+  ],
+  "infra.caixa.pouca_sanitaria": [
+    "É água demais para esse resto de água sanitária.",
+    "Acabou o frasco e o cheiro nem pegou."
+  ],
+  "infra.caixa.tirou_rato": [
+    "Peguei pelo rabo. O rabo veio, o resto demorou.",
+    "Saiu o rato. O gosto fica."
+  ],
+  "infra.caixa.tirou_pombo": [
+    "Saiu em dois pedaços.",
+    "Tirei o pombo. As penas continuam boiando."
+  ],
+  "infra.caixa.tirou_corpo": [
+    "Puxei pelos braços. A pele deslizou feito luva.",
+    "Saiu pesado de água. Agora sei por que esta casa ficou vazia."
+  ],
+  "infra.caixa.limpou": [
+    "Esfreguei até o fundo aparecer. Agora é esperar chuva.",
+    "A caixa está limpa e vazia."
+  ],
+  "infra.caixa.tratou": [
+    "Cheiro forte de piscina. Amanhã dá para beber.",
+    "Tratada. Vai durar uns dias."
+  ],
+  "infra.caixa.tratou_sem_ver": [
+    "Joguei a água sanitária. O cheiro ruim por baixo continua. Tem coisa aí dentro.",
+    "Tratei, mas alguma coisa bateu na parede da caixa quando mexi."
+  ],
+  "infra.registro.abriu": [
+    "Abri o registro. O cano tosse ar.",
+    "Registro aberto."
+  ],
+  "infra.registro.fechou": [
+    "Fechei o registro. O pinga-pinga parou.",
+    "Registro fechado."
+  ],
+  "infra.porao.seco": [
+    "Raspei a última água. Ficou o lodo e a marca na parede.",
+    "O porão está seco, na medida do possível."
+  ],
+  "infra.filtro.barro": [
+    "Isso vai entupir a vela, mas é o que tem.",
+    "Despejei o barro. O filtro que se vire."
+  ],
+  "infra.filtro.encheu": [
+    "Agora é esperar pingar.",
+    "O filtro começa a gotejar, sem pressa nenhuma."
+  ],
+  "infra.filtro.lavou": [
+    "A vela soltou uma lama cinza. Ainda dá um caldo.",
+    "Lavei a vela. Voltou a passar água."
+  ],
+  "infra.filtro.trocou": [
+    "Vela nova.",
+    "Troquei a vela. A velha parecia pulmão de fumante."
+  ],
+  "infra.enxurrada.derrubou": [
+    "A água levou minhas pernas.",
+    "Caí e a rua continuou andando comigo.",
+    "Engoli água suja. Bati em alguma coisa mole."
+  ],
+  "infra.enxurrada.beco": [
+    "O beco virou cano. A água vem de cima trazendo tudo.",
+    "A escada sumiu debaixo da água. Preciso de parede para segurar."
+  ],
+  "infra.enxurrada.rua": [
+    "A rua está descendo.",
+    "Isso já não é chuva, é rio. E vem lixo, vem coisa morta."
+  ],
+  "infra.ambiente.balde_cheio": [
+    "O balde transbordou.",
+    "O balde da goteira encheu e já está molhando o chão."
+  ],
+  "infra.goteira.abriu": [
+    "Pinga dentro de casa. Uma gota, outra, e não para.",
+    "Uma mancha escura abriu no teto e começou a pingar."
+  ],
+  "infra.goteira.tapada": [
+    "Tapei. Agora é ver se aguenta a próxima chuva.",
+    "Parou de pingar."
+  ],
+  "infra.goteira.remendo": [
+    "Remendo de lona. Não vai durar.",
+    "Ficou feio e segura por enquanto."
+  ],
+  "infra.entrar.gas": [
+    "Cheiro de gás. Nem pensar em acender nada.",
+    "Gás. Qualquer faísca aqui e não sobra parede."
+  ],
+  "infra.entrar.sereno": [
+    "O ar aqui tem gosto de terra doce. Isso não é mofo comum.",
+    "A parede está peluda e cinza, e parece respirar."
+  ],
+  "infra.entrar.fumaca": [
+    "A fumaça arranha a garganta.",
+    "Não vejo o teto. Só fumaça."
+  ],
+  "infra.entrar.alagado": [
+    "Entrei e a água cobriu meu pé.",
+    "Está alagado. Alguma coisa encostou na minha canela."
+  ],
+  "infra.entrar.goteira": [
+    "Está pingando dentro.",
+    "O chão está encharcado. O teto não segura mais."
+  ],
+  "infra.entrar.mofo": [
+    "Mofo até o teto. O peito fecha na hora.",
+    "Cheiro de roupa guardada molhada por meses."
+  ],
+  "infra.entrar.podre": [
+    "O cheiro vem antes. Tem morto aqui, e não é de hoje.",
+    "Mosca demais. Sei o que vou achar."
+  ],
+  "infra.entrar.ratos": [
+    "Vultos correm rente ao rodapé.",
+    "Os ratos nem fugiram. Só pararam para olhar."
+  ],
+  "infra.entrar.sujo": [
+    "Lixo, resto de comida, mancha que prefiro não entender.",
+    "Gruda no pé a cada passo."
+  ],
+  "infra.entrar.abafado": [
+    "Um forno fechado. O ar não anda.",
+    "Abafado. O suor nem seca."
+  ],
+  "infra.causa.sereno": "O ar daquele lugar tinha gosto deles.",
+  "infra.causa.gas": "Aquele lugar estava cheio de gás.",
+  "infra.causa.sangue": "Esfreguei sangue que não era meu.",
+  "infra.causa.curto": "A parede cuspiu fogo.",
+  "infra.causa.luz_voltou": "A luz voltou sozinha.",
+  "infra.causa.choque": "Levei um choque.",
+  "infra.causa.queimou_corpo": "Queimei alguém. O cheiro não saiu.",
+  "infra.causa.chamas": "Peguei fogo.",
+  "infra.causa.enxurrada": "A rua virou rio comigo dentro.",
+  "infra.causa.caixa_rato": "Bebi água de rato morto.",
+  "infra.causa.caixa_pombo": "Tinha bicho podre na caixa d'água.",
+  "infra.causa.caixa_corpo": "Tinha uma pessoa na caixa d'água.",
+  "infra.ar.umido.1": "O ar está úmido.",
+  "infra.ar.umido.2": "Úmido a ponto de a parede suar.",
+  "infra.ar.umido.3": "Encharcado. Papel aqui vira pasta.",
+  "infra.ar.seco": "O ar está seco de rachar o lábio.",
+  "infra.ar.mofo.1": "Pontinhos pretos no canto do teto.",
+  "infra.ar.mofo.2": "O mofo tomou uma parede.",
+  "infra.ar.mofo.3": "Mofo por tudo. Respirar aqui custa.",
+  "infra.ar.sereno": "Tem um cinza peludo que não é mofo comum.",
+  "infra.ar.goteira.1": "Pinga do teto.",
+  "infra.ar.goteira.2": "O teto está chovendo aqui dentro.",
+  "infra.ar.vento.0": "O ar não anda. Tudo fechado.",
+  "infra.ar.vento.1": "Entra um fio de ar pelas frestas.",
+  "infra.ar.vento.2": "Corre um pouco de ar.",
+  "infra.ar.vento.3": "O vento atravessa de um lado ao outro.",
+  "infra.ar.sujeira.1": "Está sujo.",
+  "infra.ar.sujeira.2": "Imundo. Resto e mancha por todo canto.",
+  "infra.ar.sujeira.3": "Isto é um lixão com teto.",
+  "infra.ar.ratos.1": "Tem cocô de rato no rodapé.",
+  "infra.ar.ratos.2": "Rato demais. Dá para ouvir dentro da parede.",
+  "infra.ar.baratas.1": "Tem barata.",
+  "infra.ar.baratas.2": "As baratas nem se escondem mais.",
+  "infra.ar.gas": "Cheira a gás.",
+  "infra.ar.fumaca": "Tem fumaça parada no ar.",
+  "infra.ar.furo": "O teto está furado. Quando chover, vai pingar.",
+  "infra.barata.luz": [
+    "A luz acende e o chão se mexe. Baratas, para todo lado.",
+    "Acendi, e a parede escura correu para dentro do ralo."
+  ],
+  "infra.rato.ouve": [
+    "Alguma coisa rói, dentro da parede.",
+    "Patinhas no forro.",
+    "Um guincho curto na cozinha."
+  ],
+  "infra.rato.roeu": [
+    "Os ratos acharam a comida antes de mim.",
+    "Embalagem roída, farelo e cocô de rato."
+  ],
+  "infra.rato.pegou": [
+    "Um estalo. A ratoeira pegou.",
+    "A ratoeira disparou. Ainda está mexendo."
+  ],
+  "infra.limpar.po": [
+    "Varri o que dava. A mancha maior ficou.",
+    "Menos pior."
+  ],
+  "infra.limpar.painel": [
+    "Tirei a crosta de poeira. O painel agradece.",
+    "O vidro voltou a brilhar."
+  ],
+  "infra.limpar.quimico": [
+    "O cheiro de água sanitária cobre o resto. Quase.",
+    "Saiu até o que estava entranhado no rejunte."
+  ],
+  "infra.limpar.bem": [
+    "Dá para ver a cor do piso de novo.",
+    "Limpo. Parece casa de alguém."
+  ],
+  "infra.limpar.mao": [
+    "Sem pano nem vassoura, só espalhei.",
+    "Limpei com a mão. Agora a sujeira está em mim."
+  ],
+  "infra.vedar.pronto": [
+    "Frestas vedadas. Nem o cheiro sai.",
+    "Fechei cada fresta. Ficou um silêncio de caixão."
+  ],
+  "infra.vedar.com_fogo": [
+    "Vedei tudo com fogo aceso aqui dentro. Isso mata sem acordar ninguém.",
+    "Sem fresta, a fumaça fica comigo. Preciso apagar isso antes de dormir."
+  ],
+  "infra.abrir.chuva": [
+    "Abri, e a chuva entrou junto.",
+    "Tudo aberto. O chão já está molhando."
+  ],
+  "infra.abrir.alivio": [
+    "O ar entrou. A cabeça vai voltando.",
+    "Abri tudo e respirei como quem sai da água."
+  ],
+  "infra.abrir.umido": [
+    "Lá fora está mais úmido que aqui. Não vai secar nada.",
+    "Abri. O ar da rua é um pano molhado."
+  ],
+  "infra.abrir.seco": [
+    "Ar seco. Leva o mofo embora aos poucos.",
+    "Corre um vento seco pela casa."
+  ],
+  "infra.silica.rua": "Na rua não adianta. É para lugar fechado.",
+  "infra.silica.aberto": [
+    "Com tudo aberto, a sílica vai tentar secar a cidade inteira.",
+    "Sem fechar a janela, isso não dura um dia."
+  ],
+  "infra.silica.pos": [
+    "Agora é deixar puxar a água do ar.",
+    "Coloquei no canto mais úmido."
+  ],
+  "infra.silica.secou": [
+    "Voltou à cor de antes. Serve de novo.",
+    "Seca. Dá para usar mais uma vez."
+  ],
+  "infra.desum.guardou": [
+    "Aproveitei a água do reservatório. Não é para beber sem tratar.",
+    "Água tirada do ar, guardada."
+  ],
+  "infra.desum.jogou": [
+    "Joguei fora a água do reservatório.",
+    "Esvaziei."
+  ],
+  "infra.fogo.curto": [
+    "A tomada pegou fogo.",
+    "O fogo saiu de dentro da parede."
+  ],
+  "infra.fogo.vela": [
+    "A vela! O pano já está queimando.",
+    "Uma vela no chão e o fogo subindo."
+  ],
+  "infra.fogo.brasa": [
+    "Uma brasa pulou e achou o que queimar.",
+    "Voou brasa. Pegou."
+  ],
+  "infra.fogo.raio": [
+    "O raio acendeu o que acertou.",
+    "Caiu o raio e o fogo ficou."
+  ],
+  "infra.fogo.gas": [
+    "A explosão deixou fogo em tudo.",
+    "O que não voou está queimando."
+  ],
+  "infra.fogo.perto": [
+    "Fogo.",
+    "Cheiro de queimado, e perto.",
+    "Tem alguma coisa queimando aqui.",
+    "Estala alto. O fogo está vindo."
+  ],
+  "infra.fogo.apagado": [
+    "Apagou. Fica o vapor e o cheiro.",
+    "Só fumaça e preto agora."
+  ],
+  "infra.fogueira.lenha_molhada": [
+    "A lenha está molhada. Só vai chiar.",
+    "Pus lenha úmida. Vai fazer mais fumaça que calor."
+  ],
+  "infra.fogueira.apagou": [
+    "O fogo morreu. Sobrou brasa.",
+    "Acabou a lenha."
+  ],
+  "infra.fogueira.chuva": [
+    "A chuva apagou o fogo.",
+    "O fogo chiou e se entregou para a chuva."
+  ],
+  "infra.fogueira.fechado": [
+    "A cabeça pesa. Não é sono, é a fumaça.",
+    "Os olhos ardem. Preciso abrir uma janela."
+  ],
+  "infra.fogueira.molhada": [
+    "Chia, fumega e não pega. Está molhado.",
+    "O fósforo queimou meu dedo e a lenha nem mudou de cor."
+  ],
+  "infra.fogueira.nao_pegou": [
+    "Não pegou.",
+    "Acendeu a ponta e morreu.",
+    "Um fósforo a menos."
+  ],
+  "infra.fogueira.pegou": [
+    "Pegou. Dá para ver de longe, também.",
+    "O fogo sobe devagar. Por um minuto, tudo parece normal.",
+    "Calor, enfim."
+  ],
+  "infra.fogueira.dentro": [
+    "Pegou. Mas fogo em lugar fechado cobra. Preciso de janela aberta.",
+    "Acendi aqui dentro. Se eu dormir assim, não acordo."
+  ],
+  "infra.vela.acabou": [
+    "A vela afogou na própria cera.",
+    "A chama encolheu e sumiu. Escuro."
+  ],
+  "infra.vela.vento": [
+    "O vento soprou a vela.",
+    "Uma corrente de ar e fiquei no escuro."
+  ],
+  "infra.vela.pegou": [
+    "A chama da vela pegou no pano.",
+    "A vela derreteu até a mesa, e a mesa pegou."
+  ],
+  "infra.vela.tombou": [
+    "Derrubaram a vela.",
+    "A vela tombou."
+  ],
+  "infra.gas.acabou": [
+    "A chama azul foi baixando e sumiu. Acabou o gás.",
+    "Acabou o gás no meio."
+  ],
+  "infra.gas.vento_apagou": [
+    "O vento apagou a boca do fogão e o gás continua saindo.",
+    "A chama sumiu, o chiado não."
+  ],
+  "infra.gas.muito": [
+    "A cabeça gira. É gás demais. Se alguém acender uma luz, acabou.",
+    "O ar está grosso de gás."
+  ],
+  "infra.gas.cheiro": [
+    "Cheiro de gás.",
+    "Um cheiro de ovo podre vindo da cozinha. É gás."
+  ],
+  "infra.gas.furou": [
+    "A mangueira do gás rachou.",
+    "O chiado vem da mangueira. Furou."
+  ],
+  "infra.gas.botijao_no_fogo": [
+    "O botijão está no meio do fogo. Correr. Agora.",
+    "O botijão começou a apitar dentro das chamas."
+  ],
+  "infra.gas.chia": [
+    "Está chiando. O gás sai pela mangueira, não pelo fogão.",
+    "Abri e ouvi o vazamento."
+  ],
+  "infra.gas.furado": [
+    "O botijão está furado. Dá para sentir o jato gelado."
+  ],
+  "infra.gas.mangueira_ruim": [
+    "A mangueira está rachada, dura feito osso."
+  ],
+  "infra.gas.mangueira_velha": [
+    "A mangueira está ressecada. Não confio."
+  ],
+  "infra.gas.mangueira_boa": [
+    "A mangueira parece inteira."
+  ],
+  "infra.gas.trocou": [
+    "Mangueira nova, braçadeira apertada.",
+    "Passei espuma na emenda. Não fez bolha."
+  ],
+  "infra.gas.peso.0": [
+    "Leve demais. Vazio."
+  ],
+  "infra.gas.peso.1": [
+    "Balança solto. Resta pouco gás."
+  ],
+  "infra.gas.peso.2": [
+    "Pela metade, no peso."
+  ],
+  "infra.gas.peso.3": [
+    "Pesado. Está cheio."
+  ],
+  "infra.explosao.botijao": [
+    "O botijão explodiu. Só ouço um apito.",
+    "Um clarão, um soco no peito inteiro, e silêncio."
+  ],
+  "infra.explosao.gas": [
+    "O ar pegou fogo de uma vez.",
+    "A casa inteira tossiu fogo. Choveu vidro."
+  ],
+  "infra.morte.explosao": "Uma faísca, o gás, e nada que desse para enterrar.",
+  "infra.atear.nao_pegou": [
+    "Não pegou. Está úmido.",
+    "Chamuscou e apagou."
+  ],
+  "infra.atear.corpo": [
+    "A gordura estala. O cheiro lembra comida, e é isso que não me sai da cabeça.",
+    "Os tendões encolhem no calor. O braço levantou sozinho."
+  ],
+  "infra.atear.derramou": [
+    "O cheiro de combustível tomou tudo. Agora basta uma faísca, minha ou não.",
+    "Molhei o chão de combustível. Melhor não ficar em cima."
+  ],
+  "infra.gente.pegou": [
+    "Estou pegando fogo!",
+    "Minha roupa! Fogo, fogo!"
+  ],
+  "infra.gente.apagou": [
+    "Apagou. A pele repuxa e a roupa veio junto.",
+    "Acabou o fogo. A dor está só começando."
+  ],
+  "infra.queimada.longe": [
+    "Uma linha laranja no horizonte e o céu sujo. É queimada.",
+    "Cai cinza do céu feito neve preta. O cerrado está queimando em algum lugar."
+  ],
+  "infra.queimada.perto": [
+    "O fogo do mato está chegando. Bicho passa correndo por mim sem me ver.",
+    "O estalo do capim já dá para ouvir. O vento está trazendo o fogo para cá."
+  ],
+  "infra.queimada.chuva": [
+    "A chuva pegou a queimada. O horizonte apagou.",
+    "Choveu no fogo. Fica o cheiro de terra queimada."
+  ],
+  "infra.queimada.acabou": [
+    "O fogo do mato comeu o que tinha e morreu.",
+    "A linha laranja sumiu. Ficou tudo preto daquele lado."
+  ],
+  "infra.veneno.1": [
+    "A cabeça lateja. Deve ser cansaço. Deve ser.",
+    "Um peso atrás dos olhos, e o ar daqui parece parado.",
+    "Bocejo atrás de bocejo. Não é sono, é o fogo comendo o ar."
+  ],
+  "infra.veneno.2": [
+    "Minhas mãos estão longe. Preciso de ar da rua, agora.",
+    "O chão balança. Se eu sentar, não levanto.",
+    "Enjoo, zumbido, e uma vontade doce de deitar. É assim que se morre com brasa em quarto fechado."
+  ],
+  "infra.veneno.acorda": [
+    "Acordei com a cabeça rachando. O fogo. Tenho que abrir isso.",
+    "Um engasgo me puxou do sono. Não tem ar aqui."
+  ],
+  "infra.morte.veneno": "O fogo comeu o ar do cômodo. As pernas foram antes da cabeça.",
+  "infra.morte.veneno_sono": "Dormiu com fogo aceso e tudo fechado. Não sentiu nada, e esse é o problema.",
+  "infra.op.abastecer_nada": "Abastecer",
+  "infra.acao.sentir_porta": "Sentindo a porta",
+  "infra.op.sentir_porta": "Encostar a mão na porta",
+  "infra.porta.quente": [
+    "A porta está quente. Se eu abrir, o fogo vem.",
+    "Queima a palma. Tem fogo preso ali dentro.",
+    "A tinta está empolando. Não abre isso."
+  ],
+  "infra.porta.morna": [
+    "Morna. Fumaça tem, fogo talvez não.",
+    "Não queima a mão. Mas o ar lá dentro não presta."
+  ],
+  "infra.porta.fria": [
+    "Fria.",
+    "Fria. O que quer que seja, não é fogo."
+  ],
+  "infra.fogo.rajada": [
+    "O ar entrou e o fogo veio buscar.",
+    "A porta abriu e o quarto inteiro cuspiu fogo.",
+    "Eu dei ar para ele."
+  ],
+ "infra.op.olhar_maquina": "Ver como ela está",
+ "infra.maquina.vazia": "Nada dentro para trabalhar. Ela faz: {lista}.",
+ "infra.maquina.desligada": "Tem {de} dentro. É só ligar que vira {para}.",
+ "infra.maquina.sem_forca": "Está ligada, mas não chega força na tomada.",
+ "infra.maquina.fraca": "A força está fraca. Vai de {de} para {para} arrastando: uns {min} minutos.",
+ "infra.maquina.andando": "Trabalhando sozinha: {de} vira {para}. Faltam uns {min} minutos.",
+ "infra.maquina.acabou": ["O barulho parou. O serviço de dentro acabou.","A máquina calou. Pronto, ou faltou o que pôr."],
+ "infra.maquina.queimou": "O motor não aguentou: {nome}. Dá para consertar com peça eletrônica.",
+ "infra.motivo.sem_fonte_aqui": "Nesta casa não tem gerador, bateria nem painel para mandar luz adiante.",
+ "infra.motivo.vizinha_ja_tem": "A casa do lado já recebe um fio.",
+ "infra.op.esticar_fio": "Esticar fio até a casa do lado",
+ "infra.op.recolher_fio": "Recolher o fio que vem da outra casa",
+ "infra.aviso.fio_vizinha": "Fio esticado, {metros} m. A casa do lado acende até {serve} m da ponta.",
+ "infra.quadro.vem_fio": "Chega luz por um fio esticado de outra casa.",
+ "infra.motivo.falta_encanar": "Falta com que ligar: {n} de mangueira ou {canos} de cano.",
+ "infra.op.puxar_cano": "Emendar cano para baixo",
+ "infra.agua.rede.morro": "A água desce do Reservatório do Alto.",
+ "infra.fogo.rebrotou": ["O tronco preto soltou folha nova. Teimoso.","Verde no meio do queimado. O cerrado já viu fogo antes."],
+ "infra.op.cano_fita": "Enrolar fita no cano (não dura)",
+ "infra.op.goteira_lona": "Remendar a goteira com lona (não dura)"
+}

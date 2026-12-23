@@ -1,0 +1,6 @@
+// Esquema de data/balance/cenarios.json: o ritmo das cenas montadas no caminho. Unidades no nome: _s segundos reais de caminhada, _m metros.
+const N = 'numero>0', FAIXA = 'lista:numero', POR = { cidade: FAIXA, favela: FAIXA, praia: FAIXA, campo: FAIXA, mata: FAIXA, estrada: FAIXA };
+export default { forma: 'objeto', campos: {
+  notas: 'texto?', borda_m: N, folga_do_gas_m: N, entre_cenas_m: N, primeira_s: FAIXA, pausa_s: POR, forca_pausa: FAIXA, faixas: 'mapa:numero', por_km2: 'mapa:numero', densidade_raio_m: N, distancia_m: POR, carro: { vel_ms: N, distancia_m: FAIXA },
+  visto_m: N, espera_s: N, pendentes: 'inteiro', depois_de_montar_s: N, tenta_s: N, por_tentativa: 'inteiro', depois_de_acontecimento_s: N, tensao_max: 'numero0a1', novidade: 'numero0a1', nao_repete: 'inteiro', guardar: 'inteiro', pensa: 'numero0a1',
+}, extra(d, tudo, erro) { for (const c of ['pausa_s', 'distancia_m']) for (const [k, v] of Object.entries(d[c] || {})) if (v.length !== 2 || v[0] >= v[1]) erro(`${c} › ${k}`, 'esperava [mínimo, máximo]'); if (d.forca_pausa?.length !== 3) erro('forca_pausa', 'esperava 3 números: cena leve, média e forte'); if (d.borda_m < 160) erro('borda_m', 'os últimos 160 m do mapa são do gás'); } };

@@ -1,0 +1,11 @@
+// Vale a pena ler o céu? Duas pessoas passam as mesmas horas na rua em outubro no Planalto; uma escolhe a hora pela previsão, a outra sai sempre às 13 h.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { noPatio, dados } from '../apoio.js'; import { atividade } from '../../jogo/sim/clima.js';
+const anda = (s, min) => { s.tempo.minutos += min; s.segundos += 2.5 * min; s.clima.passo(2.5 * min); };
+test('quem se recolhe pela previsão pega menos chuva e menos serenado acordado que quem ignora (ME-067, parte do clima)', async () => {
+  const soma = { le: { chuva: 0, perigo: 0, h: 0 }, ignora: { chuva: 0, perigo: 0, h: 0 } }; const JANELAS = [6, 9, 13]; let melhores = 0, piores = 0;
+  for (let n = 0; n < 30; n++) { const s = await noPatio({ semente: `plano${n}`, opcoes: { mes: 10 } }); const S = { le: 0, ignora: 0 }; let deve = 0;
+    for (let d = 0; d < 7; d++) { while (s.tempo.hora < 5.9 || s.tempo.hora > 6.1) anda(s, 5); const p = s.clima.previsao(1000, 0), agora = s.tempo.minutos; const risco = (h) => { const alvo = agora + (h - 6 + 2) * 60; let q = p[0]; for (const o of p) if (Math.abs(o.alvo - alvo) < Math.abs(q.alvo - alvo)) q = o; return dados.climas[q.estado].molha ? q.chance : q.chance * 0.3; }; const sinal = s.clima.sinais().length; void sinal; const hoje = [...JANELAS].sort((a, b) => risco(a) - risco(b)); deve += 1; const vai = []; for (const h of hoje) if (deve > 0 && (risco(h) < 0.5 || d === 6 && deve > 0)) { vai.push(h); deve--; }
+      const sai = { le: vai, ignora: [13] }; for (let i = 0; i < 12 * 12; i++) { anda(s, 5); const h = s.tempo.hora, f = s.clima.agora(1000, 0); for (const q in sai) if (sai[q].some((a) => h >= a && h < a + 4)) { const o = soma[q], a = atividade(f.umidade); o.h += 1 / 12; o.chuva += f.chuva > 0.1 ? 1 / 12 : 0; o.perigo += a / 12; S[q] += a / 12; } } }
+    if (S.le < S.ignora) melhores++; else if (S.le > S.ignora) piores++; }
+  const { le, ignora } = soma, t = (o) => `${o.h.toFixed(0)} h na rua, ${o.chuva.toFixed(0)} h de chuva, perigo ${(o.perigo / o.h).toFixed(3)} por hora`; console.log(`# lê a previsão: ${t(le)} | ignora: ${t(ignora)} | em ${melhores} sementes ler foi melhor, em ${piores} pior`); assert.ok(le.h >= ignora.h * 0.8, 'não é só ficar em casa'); assert.ok(le.chuva / le.h < (ignora.chuva / ignora.h) * 0.75);
+});

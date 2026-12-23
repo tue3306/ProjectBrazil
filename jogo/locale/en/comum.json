@@ -1,0 +1,18 @@
+{
+ "motivo.longe": "Too far away.",
+ "motivo.quebrada": "It's broken.",
+ "motivo.pregada": "It's boarded up.",
+ "motivo.trancada": "It's locked.",
+ "motivo.vao_ocupado": "Someone is in the way.",
+ "motivo.feche_antes": "Close it before locking.",
+ "motivo.so_por_dentro": "It only locks from the inside or with the key.",
+ "motivo.ocupado": "I'm already busy with something else.",
+ "motivo.nada_para_pular": "There's no way through here.",
+ "acao.abrir": "Open",
+ "acao.fechar": "Close",
+ "acao.trancar": "Lock",
+ "acao.destrancar": "Unlock",
+ "acao.pular_janela": "Climb through the window",
+ "acao.abrir_cortina": "Open the curtain",
+ "acao.fechar_cortina": "Close the curtain"
+}

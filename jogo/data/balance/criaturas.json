@@ -1,0 +1,881 @@
+{
+ "plantio": {
+  "pressa": 6,
+  "passo_fora_h": 6,
+  "memoria_tempo_dias": 90,
+  "notar_m": 9,
+  "estagios": [
+   0.06,
+   0.24,
+   0.55,
+   0.8
+  ],
+  "luz_coberto": 0.22,
+  "fora_de_epoca": 0.55,
+  "acidez_peso": 2,
+  "cova_nutri_dia": 0.02,
+  "feijao_nutri_dia": 0.006,
+  "recipientes": {
+   "horta_canteiro": {
+    "tipo": "canteiro",
+    "seca": 1,
+    "fundo": 2,
+    "litros": 8,
+    "rende": 1,
+    "mato": 1
+   },
+   "vaso_pneu": {
+    "tipo": "pneu",
+    "seca": 1.35,
+    "fundo": 1,
+    "litros": 5,
+    "rende": 0.7,
+    "mato": 0.45
+   },
+   "vaso_balde": {
+    "tipo": "balde",
+    "seca": 1.7,
+    "fundo": 1,
+    "litros": 3,
+    "rende": 0.45,
+    "mato": 0.3
+   }
+  },
+  "terras": {
+   "cerrado": {
+    "umid": 0.18,
+    "nutri": 0.3,
+    "acidez": 0.76
+   },
+   "campo": {
+    "umid": 0.35,
+    "nutri": 0.46,
+    "acidez": 0.52
+   },
+   "mata": {
+    "umid": 0.5,
+    "nutri": 0.62,
+    "acidez": 0.46
+   },
+   "comum": {
+    "umid": 0.32,
+    "nutri": 0.42,
+    "acidez": 0.5
+   },
+   "areia": {
+    "umid": 0.15,
+    "nutri": 0.12,
+    "acidez": 0.42
+   },
+   "varzea": {
+    "umid": 0.75,
+    "nutri": 0.66,
+    "acidez": 0.5
+   },
+   "substrato": {
+    "umid": 0.35,
+    "nutri": 0.52,
+    "acidez": 0.4
+   }
+  },
+  "pisos": {
+   "terra_vermelha": "cerrado",
+   "grama_seca": "cerrado",
+   "grama": "campo",
+   "mato_alto": "mata",
+   "terra": "comum",
+   "terra_arada": "comum",
+   "areia": "areia",
+   "lama": "varzea"
+  },
+  "agua": {
+   "evapora_dia": 0.26,
+   "chuva_h": 0.22,
+   "laje": 1.3,
+   "palha_gasta_dia": 0.05,
+   "guarda": 0.82,
+   "drena_dia": 1.2
+  },
+  "mato": {
+   "dia": 0.09
+  },
+  "calcario": {
+   "dose": 0.34,
+   "age_dia": 0.07
+  },
+  "adubo": {
+   "dose": 0.32,
+   "resto": 0.1,
+   "queima_h": 60
+  },
+  "saude": {
+   "recupera_dia": 0.16,
+   "perde_dia": 0.3,
+   "seca_dia": 0.22,
+   "alagado_dia": 0.16,
+   "frio_dia": 0.12,
+   "limiar": 0.28
+  },
+  "praga": {
+   "chance_dia": 0.011,
+   "monocultura": 0.16,
+   "dano_dia": 0.12,
+   "cresce_dia": {
+    "lagarta": 0.16,
+    "pulgao": 0.13,
+    "formiga": 0.24,
+    "caracol": 0.09
+   }
+  },
+  "doenca": {
+   "chance_dia": 0.022,
+   "contagio_dia": 0.1,
+   "cresce_dia": 0.1,
+   "dano_dia": 0.11,
+   "gota_m": 7,
+   "gota_dose": 0.12
+  },
+  "caldas": {
+   "sabao": {
+    "pragas": {
+     "pulgao": 0.85,
+     "lagarta": 0.3
+    },
+    "doencas": {}
+   },
+   "fumo_corda": {
+    "pragas": {
+     "pulgao": 0.6,
+     "lagarta": 0.6,
+     "formiga": 0.3
+    },
+    "doencas": {}
+   },
+   "leite_fresco": {
+    "pragas": {},
+    "doencas": {
+     "oidio": 0.7
+    }
+   },
+   "alho": {
+    "pragas": {
+     "pulgao": 0.4,
+     "lagarta": 0.35
+    },
+    "doencas": {
+     "ferrugem": 0.3,
+     "oidio": 0.25
+    }
+   }
+  },
+  "bicho": {
+   "fora_dia": 0.02,
+   "cercado_celulas": 260
+  },
+  "colheita": {
+   "verde_desde": 0.72,
+   "passada": 0.55,
+   "mao_boa": 0.6
+  },
+  "germina": {
+   "base": 0.55,
+   "por_nivel": 0.06
+  },
+  "abandonada": {
+   "vazio": 0.3,
+   "morta": 0.25,
+   "morta_por_dia": 0.012
+  },
+  "tempos": {
+   "abrir": 14,
+   "plantar": 3,
+   "regar": 1.6,
+   "adubar": 2,
+   "capinar": 9,
+   "catar": 7,
+   "calda": 4,
+   "podar": 5,
+   "cobrir": 2.5,
+   "arrancar": 2,
+   "examinar": 0.6
+  }
+ },
+ "pesca": {
+  "sessao_min": 150,
+  "beliscada_min": 13,
+  "janela_s": 2.8,
+  "respinga_s": 14,
+  "sem_isca": 0.16,
+  "olha_m": 14,
+  "volta_dia": 0.07,
+  "susto_min": 35,
+  "gasta_linha": 0.012,
+  "horror": 0.09,
+  "fisga": {
+   "sozinha": 0.34,
+   "na_mao": 0.46
+  },
+  "alcance": {
+   "vara": 7,
+   "linha": 4.5,
+   "tarrafa": 3.6,
+   "covo": 2.4
+  },
+  "hora": {
+   "dia": 0.7,
+   "pico": 0.75,
+   "noite": 0.75
+  },
+  "lixo": {
+   "lago": 0.1,
+   "acude": 0.05,
+   "rio": 0.12,
+   "mangue": 0.16,
+   "mar": 0.09
+  },
+  "lixo_itens": [
+   "chinelo",
+   "lata_vazia",
+   "garrafa_pet",
+   "saco_plastico",
+   "sucata_metal",
+   "retalho",
+   "corda",
+   "botina",
+   "garrafa_agua"
+  ],
+  "gasta_estoque": {
+   "lago": 0.03,
+   "acude": 0.07,
+   "rio": 0.04,
+   "mangue": 0.035,
+   "mar": 0.015
+  },
+  "iscas": {
+   "isca": 1,
+   "milho_espiga": 0.6,
+   "milho_lata": 0.6,
+   "pao_frances": 0.55,
+   "carne_crua": 0.9,
+   "frango_cru": 0.9,
+   "comida_podre": 0.7,
+   "salsicha_lata": 0.7,
+   "caranguejo": 1.05,
+   "farinha_milho": 0.4,
+   "queijo": 0.7,
+   "peixe_cru": 0.85
+  },
+  "aguas": {
+   "lago": {
+    "tilapia": 5,
+    "lambari": 3.5,
+    "traira": 2,
+    "tucunare": 1.2,
+    "bagre": 1
+   },
+   "acude": {
+    "tilapia": 4,
+    "lambari": 4,
+    "traira": 2.4
+   },
+   "rio": {
+    "lambari": 4,
+    "piau": 3,
+    "traira": 1.8,
+    "bagre": 2.2,
+    "dourado": 0.35
+   },
+   "mangue": {
+    "bagre": 3,
+    "tainha": 2.4,
+    "robalo": 1.5,
+    "baiacu": 1.2
+   },
+   "mar": {
+    "betara": 3,
+    "corvina": 2.4,
+    "sardinha": 3,
+    "tainha": 1.6,
+    "robalo": 0.8,
+    "baiacu": 1.1,
+    "espada": 0.7
+   }
+  },
+  "peixes": {
+   "tilapia": {
+    "kg": [
+     0.25,
+     1.9
+    ],
+    "luta": 0.35,
+    "noite": 0.4,
+    "fundo": 1,
+    "gosta": [
+     "milho_espiga",
+     "milho_lata",
+     "pao_frances",
+     "isca"
+    ]
+   },
+   "lambari": {
+    "kg": [
+     0.04,
+     0.12
+    ],
+    "luta": 0.05,
+    "noite": 0.3,
+    "fundo": 0.5,
+    "gosta": [
+     "pao_frances",
+     "isca"
+    ]
+   },
+   "traira": {
+    "kg": [
+     0.4,
+     3
+    ],
+    "luta": 0.6,
+    "noite": 1.8,
+    "fundo": 0.8,
+    "gosta": [
+     "carne_crua",
+     "frango_cru",
+     "isca"
+    ]
+   },
+   "tucunare": {
+    "kg": [
+     0.5,
+     3.6
+    ],
+    "luta": 0.75,
+    "noite": 0.2,
+    "fundo": 1.3,
+    "gosta": [
+     "isca"
+    ]
+   },
+   "piau": {
+    "kg": [
+     0.3,
+     1.8
+    ],
+    "luta": 0.45,
+    "noite": 0.6,
+    "fundo": 1,
+    "gosta": [
+     "milho_espiga",
+     "milho_lata"
+    ]
+   },
+   "bagre": {
+    "kg": [
+     0.3,
+     4
+    ],
+    "luta": 0.5,
+    "noite": 2.4,
+    "fundo": 1.5,
+    "gosta": [
+     "comida_podre",
+     "carne_crua",
+     "frango_cru",
+     "queijo"
+    ]
+   },
+   "dourado": {
+    "kg": [
+     1.5,
+     9
+    ],
+    "luta": 0.95,
+    "noite": 0.4,
+    "fundo": 1.4,
+    "gosta": [
+     "isca",
+     "carne_crua"
+    ]
+   },
+   "tainha": {
+    "kg": [
+     0.5,
+     3.2
+    ],
+    "luta": 0.5,
+    "noite": 0.9,
+    "fundo": 0.8,
+    "gosta": [
+     "pao_frances"
+    ]
+   },
+   "robalo": {
+    "kg": [
+     0.6,
+     6
+    ],
+    "luta": 0.8,
+    "noite": 1.4,
+    "fundo": 1.1,
+    "gosta": [
+     "isca",
+     "caranguejo"
+    ]
+   },
+   "baiacu": {
+    "kg": [
+     0.2,
+     1
+    ],
+    "luta": 0.2,
+    "noite": 0.7,
+    "fundo": 1,
+    "gosta": [
+     "isca",
+     "caranguejo"
+    ],
+    "solta": true
+   },
+   "betara": {
+    "kg": [
+     0.15,
+     0.7
+    ],
+    "luta": 0.2,
+    "noite": 1,
+    "fundo": 0.8,
+    "gosta": [
+     "isca"
+    ]
+   },
+   "corvina": {
+    "kg": [
+     0.3,
+     2.6
+    ],
+    "luta": 0.4,
+    "noite": 1.4,
+    "fundo": 1.4,
+    "gosta": [
+     "isca",
+     "caranguejo"
+    ]
+   },
+   "sardinha": {
+    "kg": [
+     0.05,
+     0.13
+    ],
+    "luta": 0.05,
+    "noite": 0.8,
+    "fundo": 0.9,
+    "gosta": [
+     "pao_frances"
+    ]
+   },
+   "espada": {
+    "kg": [
+     0.6,
+     2.8
+    ],
+    "luta": 0.65,
+    "noite": 2.2,
+    "fundo": 1.4,
+    "gosta": [
+     "peixe_cru",
+     "isca"
+    ]
+   }
+  },
+  "tarrafa": {
+   "media": 3.2,
+   "rasga": 0.035,
+   "rasga_improviso": 0.12
+  },
+  "covo": {
+   "garrafas": 3,
+   "por_hora": 0.3,
+   "maximo": 6,
+   "demora_h": 32,
+   "pega": {
+    "lago": {
+     "lambari": 4,
+     "tilapia": 1.4,
+     "traira": 0.6
+    },
+    "acude": {
+     "lambari": 4,
+     "tilapia": 1.4,
+     "traira": 0.6
+    },
+    "rio": {
+     "lambari": 4,
+     "bagre": 1.6,
+     "piau": 1
+    },
+    "mangue": {
+     "siri": 3,
+     "caranguejo": 2.4,
+     "bagre": 1.4
+    },
+    "mar": {
+     "siri": 3.4,
+     "betara": 1,
+     "corvina": 0.6
+    }
+   }
+  },
+  "tempos": {
+   "linha": 8,
+   "covo": 16,
+   "armar_covo": 3,
+   "tirar_covo": 3,
+   "tarrafa": 4,
+   "remendar": 18,
+   "minhoca": 7
+  },
+  "fartura": {
+   "lago": 0.85,
+   "acude": 0.75,
+   "rio": 1,
+   "mangue": 1.25,
+   "mar": 1.45
+  }
+ },
+ "bichos": {
+  "niveis": {
+   "completo_m": 42,
+   "reduzido_cada_s": 0.5,
+   "caminhos_por_passo": 2,
+   "caminho_max": 900,
+   "vista_m": 46
+  },
+  "pensa_s": [
+   0.35,
+   0.8
+  ],
+  "vida": {
+   "pressa": 12,
+   "aperta": 0.7,
+   "magro_dia": 0.16,
+   "seco_dia": 0.35,
+   "doente_dia": 0.04,
+   "engorda_dia": 0.05,
+   "sangra_min": 0.8,
+   "estanca_min": 0.004,
+   "cura_dia": 0.12,
+   "manco_dia": 0.12,
+   "esquece_dia": 0.08,
+   "ubere_dias": 1.4,
+   "lacta_dias": 200,
+   "ordenha_mantem_dias": 60,
+   "sara_dia": 0.12,
+   "adoece_dia": 0.003,
+   "cruza_m": 14,
+   "cruza_dia": 0.18,
+   "come_dia_h": 2.2,
+   "pasto_h": 0.22,
+   "cisca_h": 0.03
+  },
+  "corpo": {
+   "lama": 0.7,
+   "folego_s": 40,
+   "recupera_s": 30
+  },
+  "sentidos": {
+   "faro_parado": 0.35,
+   "faro_vento": 0.9,
+   "faro_chuva": 0.6
+  },
+  "medo": {
+   "passa_s": 0.02,
+   "gente_silvestre": 0.75,
+   "gente_criacao": 0.42,
+   "gente_companheiro": 0.38,
+   "dormente": 0.3,
+   "serenado": 0.95
+  },
+  "sons": {
+   "susto": {
+    "tiro": 1,
+    "explosao": 1,
+    "rojao": 0.9,
+    "grito": 0.5,
+    "vidro": 0.4,
+    "alarme": 0.4,
+    "buzina": 0.5,
+    "motor": 0.3,
+    "trovao": 0.35,
+    "porta": 0.1,
+    "batida_porta": 0.4,
+    "arrombar": 0.4,
+    "latido": 0.2,
+    "uivo": 0.25,
+    "rosnado": 0.3,
+    "sibilo": 0.4,
+    "assobio": 0.04,
+    "sussurro": 0.01,
+    "correr": 0.2,
+    "caminhar": 0.05,
+    "agachado": 0.01,
+    "golpe": 0.3,
+    "gerador": 0.12,
+    "galo": 0,
+    "sirene": 0.4,
+    "helicoptero": 0.6,
+    "gemido": 0.5,
+    "coro": 0.7,
+    "mastigar": 0,
+    "chuva": 0,
+    "coaxar": 0,
+    "seriema": 0.05
+   }
+  },
+  "galo": {
+   "de": 4.4,
+   "ate": 5.6,
+   "cada_min": 9,
+   "de_dia": 0.004
+  },
+  "ninho": {
+   "cabe": 14,
+   "choca_com": 4,
+   "choca_dias": 2,
+   "choca_chance": 0.35
+  },
+  "companheiro": {
+   "aviso_m": 22,
+   "repete_s": 14,
+   "faro_dormente": 0.55,
+      "fedor_m": 13,
+   "latido_besta": 0.004,
+   "busca_m": 14,
+   "carrega": 0.2
+  },
+  "matilha": {
+   "desde_dia": 4,
+   "chance_h": 0.06,
+   "tamanho": [
+    3,
+    6
+   ],
+   "de": 19,
+   "ate": 5.2,
+   "nasce_m": [
+    60,
+    95
+   ],
+   "sente_m": 38,
+   "cerco_m": 6,
+   "cerca_s": 7,
+   "juntos": 2,
+   "fogo_m": 6,
+   "desiste_s": 90,
+   "medo_foge": 0.6,
+   "descanso_dias": [
+    2,
+    6
+   ],
+   "some_m": 62
+  },
+  "urubu": {
+   "de": 6.8,
+   "ate": 17,
+   "alcance_m": 85,
+   "depois_h": 5,
+   "massa_min": 1.2,
+   "maximo": 9,
+   "por_corpo": 5,
+   "chega": 0.35,
+   "nasce_m": [
+    72,
+    95
+   ]
+  },
+  "sapo": {
+   "antes_h": 6
+  },
+  "fauna": {
+   "repovoa_dias": 9,
+   "morta_solta": 0.16, "morta_dia": 0.012,
+   "morta_max": 0.75,
+   "cachorro_setor": 0.8,
+   "gato_setor": 0.9,
+   "rato_lixo": 0.18,
+   "ratos_max": 9,
+   "miudo_entulho": 0.05,
+   "miudos_max": 4,
+   "galinheiro_vivo": 0.5
+  },
+  "fora": {
+   "max_dias": 90,
+   "acha_dia": {
+    "cachorro": 0.5,
+    "gato": 0.7,
+    "porco": 0.75,
+    "galinha": 0.7
+   },
+   "cisca_dia": 0.3,
+   "pega_dia": 0.012
+  },
+  "trato": {
+   "adota": 0.42,
+   "adota_criacao": 0.3,
+   "joga_m": 7,
+   "na_mao": 0.18,
+   "max_por_vez": 4,
+   "ganha": {
+    "comida": 0.16,
+    "oferta": 0.14,
+    "carinho": 0.05,
+    "cuidado": 0.14
+   },
+   "carinho_cada": 30,
+   "morde_abaixo": 0.35,
+   "chama_m": 45,
+   "assobio_m": 22,
+   "treina": 0.06,
+   "colo_kg": 9,
+   "esterco_kg": 3,
+   "cocho": {
+    "kcal": 60000,
+    "agua_l": 90
+   },
+   "carcaca_h": 30,
+   "larga_abaixo": 0.08,
+   "bater": 0.25,
+   "teto_silvestre": 0.3,
+   "racao_kcal": 3400,
+   "vela_dias": 4,
+   "volta_m": 900,
+   "volta_h": 0.16,
+   "luto": {
+    "tristeza": 0.45,
+    "solidao": 0.3,
+    "culpa": 0.25,
+    "peso": 0.9
+   },
+   "abate": {
+    "culpa": 0.3,
+    "tristeza": 0.22,
+    "estresse": 0.1
+   },
+   "min": {
+    "alimentar": 1,
+    "acariciar": 1.5,
+    "curar": 4,
+    "remediar": 2,
+    "firmar": 4,
+    "lavar": 10,
+    "ordenhar": 10,
+    "ovo": 1,
+    "cocho": 2,
+    "esterco": 6,
+    "abater": 3
+   },
+   "nomes": {
+    "cachorro": [
+     "Farofa",
+     "Tinhoso",
+     "Café",
+     "Faísca",
+     "Biscoito",
+     "Fumaça",
+     "Pirata",
+     "Guaraná",
+     "Carvão",
+     "Tostado",
+     "Sarna",
+     "Valente"
+    ],
+    "gato": [
+     "Fuligem",
+     "Mingau",
+     "Cinza",
+     "Fubá",
+     "Sombra",
+     "Pretinha",
+     "Bigode",
+     "Ladrão"
+    ],
+    "outros": [
+     "Trovão",
+     "Estrela",
+     "Malhada",
+     "Mimosa",
+     "Ventania",
+     "Pintada",
+     "Baio",
+     "Brasa"
+    ]
+   }
+  },
+  "monta": {
+   "confianca": 0.35,
+   "sobe_min": 0.5,
+   "espera_s": 25,
+   "chao_s": 2.2,
+   "queda_m": 2.3,
+   "segura": 0.42,
+   "segura_confianca": 0.45,
+   "dispara_s": [
+    2.5,
+    5
+   ],
+   "derruba": 0.5,
+   "assento_m": 1,
+   "susto": 0.55,
+   "fome_km": 0.012,
+   "sede_km": 0.03,
+   "convive": 0.004
+  },
+  "infectado": {
+   "chance": 0.15,
+   "dia_cheio": 15,
+   "especies": [
+    "cachorro",
+    "porco",
+    "gato",
+    "pasto"
+   ],
+   "dorme_abaixo": 0.25,
+   "sente_m": 14,
+   "dose": 0.5
+  }
+ },
+ "mato": {
+  "primeiro_dia": 2,
+  "ate_dia": 85,
+  "pressa_inicio": 1.1,
+  "moitas": 22,
+  "por_moita": 24,
+  "moita_raio": [
+   2.5,
+   7
+  ],
+  "soltos": 200,
+  "arbusto": 0.12,
+  "arbusto_dia": 25,
+  "seco": 0.75,
+  "chuva": 0.9,
+  "volta_dias": 18,
+  "longe_m": 24,
+  "raio_m": 1.7,
+  "rocar_min": 6,
+  "osso": 0.02,
+  "pisos": {
+   "calcada": "mato_rachadura",
+   "pedra_portuguesa": "mato_rachadura",
+   "paralelepipedo": "mato_rachadura",
+   "asfalto_velho": "mato_rachadura",
+   "cimento": "mato_rachadura",
+   "asfalto": "mato_rachadura",
+   "entulho": "capim",
+   "terra": "capim",
+   "terra_vermelha": "capim",
+   "grama_seca": "capim",
+   "grama": "capim",
+   "brita": "capim"
+  }
+ }
+}

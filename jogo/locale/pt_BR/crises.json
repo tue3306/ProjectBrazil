@@ -1,0 +1,558 @@
+{
+ "crises.cano_mestre.radio": [
+  "Atenção, {regiao}. A pressão da rede está caindo e o cano mestre não aguenta. Encham o que tiverem hoje.",
+  "Aqui é um vizinho. {regiao}: a rua está estufando em cima do cano grande. Quem tem balde, enche agora."
+ ],
+ "crises.cano_mestre.gente": [
+  "Você viu a rua estufada? É o cano mestre. Quando ele abrir, a torneira morre e a rua vira brejo.",
+  "Enche garrafa hoje. O cano grande está cantando debaixo do asfalto. Meu pai era da companhia, eu conheço o som."
+ ],
+ "crises.cano_mestre.nota": "{regiao}, dia {dia}. Cano mestre no fim. Rua alagada, torneira seca e água suja. Eles acordam no molhado.",
+ "crises.cano_mestre.cartaz": [
+  "FALTA DE ÁGUA PROGRAMADA. O programada está riscado.",
+  "NÃO PISE NA POÇA. O ASFALTO ESTÁ OCO.",
+  "ENCHA HOJE. AMANHÃ NÃO TEM."
+ ],
+ "crises.cano_mestre.sinal": [
+  "A torneira tossiu e cuspiu barro. O cano está para abrir.",
+  "A calçada treme de leve. Tem água correndo onde não devia."
+ ],
+ "crises.cano_mestre.vem": [
+  "Um estalo comprido debaixo do chão. Depois outro.",
+  "O barulho de água debaixo da rua ficou mais alto."
+ ],
+ "crises.cano_mestre.comeca": [
+  "A rua abriu. A água sobe pelo buraco e não para.",
+  "Tem água no asfalto e não choveu. Quem dormia na sarjeta vai se levantar molhado."
+ ],
+ "crises.cano_mestre.dura": [
+  "A água continua subindo do buraco.",
+  "O cano segue jorrando. A rua inteira cheira a barro."
+ ],
+ "crises.cano_mestre.cronica": "O cano mestre estourou em {regiao}. A rua virou água.",
+ "crises.cano_mestre.fim": [
+  "O jorro parou. Ficou a lama e a marca na parede.",
+  "A rua parou de correr. O silêncio é pior."
+ ],
+ "crises.frente_fria.radio": [
+  "Previsão. Massa de ar polar chegando em {regiao}. Chuva fina, vento e dias sem sol. Quem dorme no molhado não dorme por muito tempo.",
+  "Frente fria sobre {regiao}. Vai ser longa. Lenha, cobertor e porta fechada."
+ ],
+ "crises.frente_fria.gente": [
+  "Meu joelho avisa antes do rádio. Vem frio e vem água, uns dias inteiros.",
+  "Quando esfria com chuva assim, eles não param nem de dia. Junta lenha."
+ ],
+ "crises.frente_fria.nota": "{regiao}, dia {dia}. Frente fria parada em cima. Dias de chuva: roupa seca, lenha e nada de andar longe.",
+ "crises.frente_fria.sinal": [
+  "O vento virou. Tem cheiro de chuva de longe.",
+  "As formigas subiram a parede. Vem água."
+ ],
+ "crises.frente_fria.vem": [
+  "O céu fechou de uma ponta à outra.",
+  "Esfriou de uma vez. A respiração faz fumaça."
+ ],
+ "crises.frente_fria.comeca": [
+  "Começou a chover fino e não tem buraco nenhum no céu.",
+  "A frente chegou. Vai molhar tudo o que estava seco."
+ ],
+ "crises.frente_fria.cronica": "A frente fria chegou em {regiao} e não quis ir embora.",
+ "crises.frente_fria.fim": [
+  "Abriu um pedaço de azul. Faz dias que eu não via sombra.",
+  "Parou de chover. A roupa ainda vai demorar."
+ ],
+ "crises.queimada_grande.radio": [
+  "Focos de fogo em {regiao}. O vento está a favor dele. Se a fumaça vier baixa, saia antes de ver a chama.",
+  "Atenção, {regiao}. Capim seco, umidade no chão e fogo andando. Não durma com a janela para o mato."
+ ],
+ "crises.queimada_grande.gente": [
+  "Está ardendo o olho, não está? É o mato queimando para lá. Fogo de cerrado anda mais que gente.",
+  "Os bichos passaram correndo de manhã. Todos para o mesmo lado. Eu iria também."
+ ],
+ "crises.queimada_grande.nota": "{regiao}, dia {dia}. Queimada grande. Fumaça tapa a vista e o cheiro, fogo anda com o vento. Eles secam, mas a gente também.",
+ "crises.queimada_grande.sinal": [
+  "O sol está vermelho no meio do dia.",
+  "Cai cinza do céu, fininha, como se fosse poeira."
+ ],
+ "crises.queimada_grande.vem": [
+  "A linha do horizonte está acesa.",
+  "Dá para ouvir. Fogo grande faz barulho de rio."
+ ],
+ "crises.queimada_grande.comeca": [
+  "O mato pegou. A fumaça já está na rua.",
+  "O fogo entrou em {regiao}. O ar arranha."
+ ],
+ "crises.queimada_grande.dura": [
+  "Um bicho passa correndo sem olhar para mim.",
+  "A fumaça come o fim da rua.",
+  "Cinza no ombro, cinza na água, cinza na boca."
+ ],
+ "crises.queimada_grande.cronica": "O fogo do cerrado entrou em {regiao}.",
+ "crises.queimada_grande.fim": [
+  "O fogo passou. Ficou preto até onde dá para ver.",
+  "Acabou o que queimar."
+ ],
+ "crises.barragem.radio": [
+  "Comboio para todos. A barragem acima de {regiao} está vertendo por cima. Saiam do fundo do vale. Repito, saiam do fundo.",
+  "Quem está em {regiao}: a parede da represa abriu. Não fiquem na baixada."
+ ],
+ "crises.barragem.gente": [
+  "A represa não tem mais quem abra a comporta. Um dia ela abre sozinha. Eu não durmo mais embaixo.",
+  "Escutou o rio? Ele está quieto demais para o tanto que choveu. Está tudo preso lá em cima."
+ ],
+ "crises.barragem.nota": "{regiao}, dia {dia}. Barragem no limite. Quando cede vem lama e tronco pela baixada, a estrada fecha e a água não presta.",
+ "crises.barragem.cartaz": [
+  "ÁREA DE INUNDAÇÃO. EM CASO DE SIRENE, SUBA.",
+  "ROTA DE FUGA. A seta aponta para o mato fechado.",
+  "NÃO HÁ OPERADOR. Escrito a carvão embaixo do aviso da represa."
+ ],
+ "crises.barragem.sinal": [
+  "O rio baixou de repente. As pedras do fundo estão de fora.",
+  "Peixe pulando no barro. A água parou lá em cima."
+ ],
+ "crises.barragem.vem": [
+  "Um trovão sem raio, vindo de cima do vale.",
+  "O chão está tremendo. Os pássaros saíram todos de uma vez."
+ ],
+ "crises.barragem.comeca": [
+  "A represa foi. O vale inteiro ronca.",
+  "Lama. Lama descendo a estrada com árvore em pé dentro."
+ ],
+ "crises.barragem.cronica": "A barragem cedeu acima de {regiao}. A lama desceu o vale.",
+ "crises.barragem.fim": [
+  "A lama parou de andar. Está começando a rachar.",
+  "O rio achou outro caminho. O que ele deixou não vai sair daqui."
+ ],
+ "crises.encosta.radio": [
+  "Defesa civil, gravação. {regiao}: encosta encharcada. Rachadura em degrau na parede é ordem de sair, não de olhar.",
+  "Alerta para {regiao}. O barranco está descendo devagar. Devagar não quer dizer amanhã."
+ ],
+ "crises.encosta.gente": [
+  "A porta lá de casa não fecha mais. Não é a porta. É o morro que andou.",
+  "Cerca torta, árvore torta, poste torto. O barranco vem vindo e ninguém quer falar."
+ ],
+ "crises.encosta.nota": "{regiao}, dia {dia}. Encosta solta. Estrada pode fechar. Rachadura em degrau e poste torto: sair de baixo.",
+ "crises.encosta.cartaz": [
+  "INTERDITADO. RISCO DE DESLIZAMENTO.",
+  "SE A PORTA EMPERRAR, SAIA PELA JANELA.",
+  "ESTA CASA NÃO É MAIS NOSSA. É DO MORRO."
+ ],
+ "crises.encosta.sinal": [
+  "Pedrinhas rolando do barranco. Uma, duas. Param. Outra.",
+  "A cerca está torta para o lado da rua. Ontem não estava."
+ ],
+ "crises.encosta.vem": [
+  "A sirene do morro. Alguém ainda dá corda nela, ou ela toca sozinha.",
+  "A terra estalou lá em cima."
+ ],
+ "crises.encosta.comeca": [
+  "O barranco desceu. Tem poeira no ar e a rua acabou ali.",
+  "Desceu tudo. Onde tinha telhado tem terra."
+ ],
+ "crises.encosta.cronica": "A encosta desceu em {regiao}.",
+ "crises.encosta.fim": [
+  "O barranco parou. Por enquanto a terra ficou onde caiu.",
+  "Secou o bastante para o morro sossegar."
+ ],
+ "crises.ressaca.radio": [
+  "Boletim do mar. Ressaca em {regiao}. Ondas passando do calçadão. O que o mar levou, ele está trazendo de volta.",
+  "Atenção, {regiao}. Maré alta com vento. Não fique no térreo perto da água, e de noite não abra."
+ ],
+ "crises.ressaca.gente": [
+  "Quando o mar sobe na rua, ele devolve gente. Não olha para a praia de noite.",
+  "A areia entrou no portão da minha rua. Portão é modo de dizer. Só tem a areia agora."
+ ],
+ "crises.ressaca.nota": "{regiao}, dia {dia}. Ressaca. Mar na rua da frente, água suja no cano, e de noite saem encharcados da areia.",
+ "crises.ressaca.sinal": [
+  "A maré passou da marca. Tem espuma no meio-fio.",
+  "Cheiro de alga podre na rua inteira."
+ ],
+ "crises.ressaca.vem": [
+  "O mar está batendo no muro do calçadão. Dá para sentir no peito.",
+  "Recuou demais. A praia ficou comprida e brilhante."
+ ],
+ "crises.ressaca.comeca": [
+  "O mar atravessou a avenida.",
+  "Tem onda quebrando onde tinha carro."
+ ],
+ "crises.ressaca.noite": [
+  "Alguma coisa se arrasta na água rasa. Mais de uma.",
+  "Eles saem da espuma devagar, um atrás do outro."
+ ],
+ "crises.ressaca.cronica": "O mar subiu na rua em {regiao}.",
+ "crises.ressaca.fim": [
+  "A água voltou para o lugar dela. Deixou a areia de aluguel.",
+  "O mar baixou. A rua ficou salgada e quieta."
+ ],
+ "crises.trem.radio": [
+  "Comboio, canal sete. Tem um trem na linha de {regiao} e ninguém respondeu do outro lado. Ele não freou no pátio.",
+  "Quem mora perto do trilho em {regiao}: a composição que saiu cheia está voltando. Ninguém sabe quem conduz."
+ ],
+ "crises.trem.gente": [
+  "De noite eu ouvi o trem. Não tem luz na linha faz tempo. Eu ouvi mesmo assim.",
+  "Encheram os vagões de gente e fecharam por fora. Se um dia esse trem parar aqui, eu não vou estar."
+ ],
+ "crises.trem.nota": "{regiao}, dia {dia}. Trem cheio parou na linha com as portas abertas. Muita gente saiu dele. Evitar o trilho.",
+ "crises.trem.cartaz": [
+  "EMBARQUE DAS FAMÍLIAS NO PÁTIO. TRAGA SÓ UMA MALA.",
+  "SAIU ÀS 14H. NÃO CHEGOU.",
+  "NÃO ABRAM OS VAGÕES. Assinado: quem abriu o primeiro."
+ ],
+ "crises.trem.sinal": [
+  "O trilho está vibrando. De leve, mas está.",
+  "Pombo nenhum no fio da linha hoje."
+ ],
+ "crises.trem.vem": [
+  "Uma buzina comprida, muito longe. Ela não para.",
+  "Ferro arrastando em ferro. Está vindo."
+ ],
+ "crises.trem.comeca": [
+  "O trem parou. As portas estão se abrindo, uma por uma.",
+  "O barulho acabou de uma vez. Depois começaram os passos."
+ ],
+ "crises.trem.dura": [
+  "Tem mala aberta até no quintal dos outros.",
+  "Eles ainda andam em fila, como quem procura a plataforma."
+ ],
+ "crises.trem.cronica": "O trem que tinha saído cheio parou em {regiao}. Desceram todos.",
+ "crises.trem.fim": [
+  "Quem desceu do trem se espalhou. O vagão ficou aberto, batendo a porta com o vento.",
+  "A linha esfriou. Já dá para chegar perto dos vagões."
+ ],
+ "crises.apagao.radio": [
+  "{regiao}: subestação sobrecarregada. Se a luz piscar três vezes, desliguem tudo. Na quarta ela não volta.",
+  "Aviso aos moradores de {regiao}. Não há mais equipe de plantão na rede."
+ ],
+ "crises.apagao.gente": [
+  "A luz daqui está com os dias contados. Já escolheu onde vai guardar a comida?",
+  "O transformador da esquina está roncando. Quando ele cala, cala o bairro todo."
+ ],
+ "crises.apagao.nota": "{regiao}, dia {dia}. Apagão. Rua e casa sem luz por dias, geladeira parada, bomba parada. Levar pilha e vela.",
+ "crises.apagao.cartaz": [
+  "ECONOMIZE. LIGUE UMA LÂMPADA SÓ.",
+  "SEM LUZ. BATER PALMA, NÃO GRITAR."
+ ],
+ "crises.apagao.sinal": [
+  "As lâmpadas amarelaram. Voltaram. Amarelaram de novo.",
+  "O poste está zunindo como bicho."
+ ],
+ "crises.apagao.vem": [
+  "A luz piscou três vezes.",
+  "Um clarão azul atrás dos telhados."
+ ],
+ "crises.apagao.comeca": [
+  "Apagou tudo. Primeiro a rua, depois o resto.",
+  "Escuro. Um estouro e escuro."
+ ],
+ "crises.apagao.noite": [
+  "Não tem uma janela acesa. Nenhuma.",
+  "Noite sem poste. O escuro começa no fim do braço."
+ ],
+ "crises.apagao.cronica": "A luz acabou em {regiao}.",
+ "crises.apagao.fim": [
+  "Uma lâmpada tremeu e ficou. Alguém religou, ou alguma coisa.",
+  "Tem poste aceso de novo. Poucos."
+ ],
+ "crises.pipa_disputado.radio": [
+  "Carro-pipa a caminho de {regiao}. Pela fila, pela fila. Tem para todo mundo se todo mundo esperar.",
+  "{regiao}: o pipa vem uma vez só. Tragam vasilha com tampa e venham sem arma."
+ ],
+ "crises.pipa_disputado.gente": [
+  "Disseram que vem um pipa. Da última vez sobrou mais gente no chão do que água no tanque.",
+  "Se você for na fila do pipa, não fala o que tem em casa. Tem quem vá só para ouvir."
+ ],
+ "crises.pipa_disputado.nota": "{regiao}, dia {dia}. Carro-pipa no bairro. Água boa por alguns dias, e gente disposta a brigar por ela.",
+ "crises.pipa_disputado.cartaz": [
+  "PIPA AMANHÃ. DOIS BALDES POR CASA.",
+  "QUEM FURAR A FILA NÃO BEBE.",
+  "RESPEITE OS VELHOS E AS CRIANÇAS. É SÓ ÁGUA."
+ ],
+ "crises.pipa_disputado.sinal": [
+  "Baldes na calçada, um atrás do outro, guardando lugar para ninguém.",
+  "Passou um homem com três garrafões vazios. Não cumprimentou."
+ ],
+ "crises.pipa_disputado.vem": [
+  "Motor pesado, devagar. E gente falando alto.",
+  "Alguém gritou que chegou."
+ ],
+ "crises.pipa_disputado.comeca": [
+  "O pipa parou. A fila já não é uma fila.",
+  "Tem água na rua, dentro de um tanque, e todo mundo sabe."
+ ],
+ "crises.pipa_disputado.cronica": "Um carro-pipa parou em {regiao}. Houve fila, e depois houve briga.",
+ "crises.pipa_disputado.fim": [
+  "O tanque secou. Ficaram os baldes e quem não levantou.",
+  "Acabou a água do pipa. Acabou a conversa."
+ ],
+ "crises.mosquito.radio": [
+  "Turno da noite. Subiram os casos de febre em {regiao}. Virem os baldes, tampem a caixa. Dor atrás do olho não é cansaço.",
+  "{regiao}, prestem atenção. Pneu, vaso, laje com poça. É dali que está vindo a febre."
+ ],
+ "crises.mosquito.gente": [
+  "Na minha rua caíram quatro com a mesma febre. Vira esses pneus, pelo amor de Deus.",
+  "Está ouvindo o zumbido? Isso não é um mosquito. É a nuvem toda."
+ ],
+ "crises.mosquito.nota": "{regiao}, dia {dia}. Febre de mosquito. Repelente, água tampada, pneu virado. De tarde é pior.",
+ "crises.mosquito.cartaz": [
+  "ÁGUA PARADA, GENTE PARADA.",
+  "TEMOS FEBRE. NÃO ENTRE. DEIXE O SORO NO PORTÃO.",
+  "VIRE O PNEU."
+ ],
+ "crises.mosquito.sinal": [
+  "Larva na água do balde. Muitas.",
+  "Três picadas só de atravessar a rua."
+ ],
+ "crises.mosquito.vem": [
+  "No fim da tarde o ar zumbe.",
+  "Alguém geme atrás daquela janela. Gemido de febre, de gente viva."
+ ],
+ "crises.mosquito.comeca": [
+  "Os mosquitos tomaram conta. Coça até por cima da roupa.",
+  "A febre chegou em {regiao}."
+ ],
+ "crises.mosquito.dura": [
+  "O zumbido entra no ouvido e não sai.",
+  "É a hora deles. Melhor ter pano no braço."
+ ],
+ "crises.mosquito.cronica": "A febre dos mosquitos se espalhou em {regiao}.",
+ "crises.mosquito.fim": [
+  "O zumbido baixou. Já dá para ouvir os próprios passos.",
+  "Faz um dia que nada me pica."
+ ],
+ "crises.romaria.radio": [
+  "Rezemos por quem saiu em procissão de {regiao} na noite da chuva. Eram muitos. Ainda se ouve a ladainha.",
+  "{regiao}: se ouvirem cantoria de noite, apaguem a vela e não respondam. Não são mais os nossos."
+ ],
+ "crises.romaria.gente": [
+  "Foram a pé pagar promessa e a chuva pegou no caminho. Continuam andando. Eu conheço a voz de dois.",
+  "Quando a cantoria passar, fica quieto e deixa passar. Eles não olham para o lado se ninguém chama."
+ ],
+ "crises.romaria.nota": "{regiao}, dia {dia}. Procissão que não acabou. Passam cantando de noite. Luz apagada, silêncio, e deixar seguir.",
+ "crises.romaria.sinal": [
+  "Cera derretida no meio da rua, em linha.",
+  "Pegadas descalças, muitas, todas para o mesmo lado."
+ ],
+ "crises.romaria.vem": [
+  "Um canto baixo, muito longe. Não dá para entender a letra.",
+  "Vozes. No mesmo tom, sem respirar."
+ ],
+ "crises.romaria.comeca": [
+  "A procissão está em {regiao}. As velas mostram por onde ela passou."
+ ],
+ "crises.romaria.noite": [
+  "A cantoria começou de novo.",
+  "Estão cantando. Apaga a luz."
+ ],
+ "crises.romaria.cronica": "A procissão que saiu na chuva passou por {regiao}, cantando.",
+ "crises.romaria.fim": [
+  "Hoje ninguém cantou. As velas acabaram no meio da rua.",
+  "A procissão seguiu para outro lugar. O silêncio pesa menos."
+ ],
+ "crises.sirene_presa.radio": [
+  "{regiao}, alguém aí tem alicate? Uma sirene travou ligada. Ela está chamando todos eles.",
+  "Aqui é da vizinha de {regiao}. A sirene não para. Quem puder cortar o fio, corta."
+ ],
+ "crises.sirene_presa.gente": [
+  "Não durmo desde que essa sirene prendeu. E eles também não. Alguém tinha de ir lá cortar.",
+  "É só um fio atrás da caixa. O problema é o que tem em volta do poste."
+ ],
+ "crises.sirene_presa.nota": "{regiao}, dia {dia}. Sirene travada chama todos eles. Dá para cortar o fio no pé do poste com alicate ou machado.",
+ "crises.sirene_presa.sinal": [
+  "A sirene de teste tocou fora de hora e demorou para parar.",
+  "O alto-falante do poste estala sozinho."
+ ],
+ "crises.sirene_presa.vem": [
+  "A sirene tocou de novo. Desta vez ninguém desligou.",
+  "Um uivo de metal sobe e não desce."
+ ],
+ "crises.sirene_presa.comeca": [
+  "A sirene travou. Vai tocar até alguém ir lá.",
+  "Não para. Eles estão indo todos para lá."
+ ],
+ "crises.sirene_presa.dura": [
+  "A sirene continua. A cabeça lateja junto.",
+  "De longe dá para ver a rua inteira virada para o poste."
+ ],
+ "crises.sirene_presa.calou": [
+  "O fio partiu. O silêncio veio de uma vez e doeu no ouvido.",
+  "Calou. Agora sai daqui antes que eles se virem."
+ ],
+ "crises.sirene_presa.cronica": "Uma sirene travou ligada em {regiao} e chamou todos os que andam.",
+ "crises.sirene_presa.cronica_calou": "Cortei o fio da sirene presa.",
+ "crises.sirene_presa.fim": [
+  "A sirene rouca parou no meio. Acabou a bateria dela.",
+  "Silêncio. Levou dias para eu lembrar como era."
+ ],
+ "crises.carga_de_sal.radio": [
+  "Comboio. Perdemos uma carreta de sal em {regiao}. Quem achar, use. No meio do sal eles param.",
+  "Carga tombada em {regiao}. Sal grosso, quarenta sacos. Não tem mais dono."
+ ],
+ "crises.carga_de_sal.gente": [
+  "Tem uma carreta de sal virada por aí. Quem chegou antes disse que eles deitam em volta, secos feito bacalhau.",
+  "Sal hoje vale mais que bala. E alguém deixou um caminhão dele na rua."
+ ],
+ "crises.carga_de_sal.nota": "{regiao}, dia {dia}. Carreta de sal tombada. Sal seca o ar e trava os corpos. Todo mundo vai querer.",
+ "crises.carga_de_sal.cartaz": [
+  "COMPRO SAL. PAGO EM COMIDA.",
+  "O SAL É DE TODOS. LEVE O SEU E DEIXE O DOS OUTROS."
+ ],
+ "crises.carga_de_sal.sinal": [
+  "Freada comprida no asfalto, e um risco branco do lado.",
+  "Um homem passou com um saco nas costas, deixando rastro branco."
+ ],
+ "crises.carga_de_sal.vem": [
+  "Gente correndo com carrinho de mão. Para lá, não de lá.",
+  "Metal batendo e vozes de gente viva."
+ ],
+ "crises.carga_de_sal.comeca": [
+  "A carreta está virada em {regiao}. O ar em volta dela arde no nariz."
+ ],
+ "crises.carga_de_sal.cronica": "Uma carreta de sal tombou em {regiao}.",
+ "crises.carga_de_sal.fim": [
+  "Já rasparam até o chão. Do sal sobrou a mancha.",
+  "Acabou o sal da carreta. Os corpos em volta continuam secos."
+ ],
+ "crises.gente_a_pe.radio": [
+  "Tem gente a pé chegando em {regiao}. Vêm de longe, com criança. Um copo de água não quebra ninguém.",
+  "Aos de {regiao}: quem vem na estrada não é inimigo. Mas olhem os braços antes de abrir."
+ ],
+ "crises.gente_a_pe.gente": [
+  "Estão chegando de fora. Uns pedem, uns trocam, uns não dizem o que têm debaixo da manga.",
+  "Vi uma família inteira empurrando um carrinho de mercado. O último não era da família."
+ ],
+ "crises.gente_a_pe.nota": "{regiao}, dia {dia}. Gente chegando a pé pela estrada. Dá para trocar, ajudar ou ser roubado. Comida mais cara.",
+ "crises.gente_a_pe.bilhete": [
+  "Dormimos aqui duas noites. Tinha água na casa azul. Não durmam na de portão verde.",
+  "Para o Rui: a mãe não quis andar mais. Ficou na cruz perto do poste. Siga para o mar.",
+  "Se você vem atrás da gente, vem de dia. De noite vêm os outros.",
+  "Somos nove. Ontem éramos onze. Quem achar o caderno, ele é da Bia."
+ ],
+ "crises.gente_a_pe.sinal": [
+  "Fumaça de fogueira na beira da rua. Pequena, de gente.",
+  "Uma mala vazia no meio-fio. Depois outra."
+ ],
+ "crises.gente_a_pe.vem": [
+  "Voz de criança, longe. Alguém mandou ela calar.",
+  "Tem um carrinho de mercado rangendo em algum lugar."
+ ],
+ "crises.gente_a_pe.comeca": [
+  "Está chegando gente a pé em {regiao}. Cansada, calada e com fome."
+ ],
+ "crises.gente_a_pe.dura": [
+  "Vem vindo mais gente pela rua.",
+  "Passam olhando para baixo, contando uns aos outros."
+ ],
+ "crises.gente_a_pe.cronica": "Uma leva de gente a pé atravessou {regiao}.",
+ "crises.gente_a_pe.fim": [
+  "Faz um dia que não passa ninguém. Ficaram as fogueiras.",
+  "Seguiram. Ninguém disse para onde."
+ ],
+ "crises.matilha.radio": [
+  "{regiao}: os cachorros se juntaram. Não corram, não caiam, não andem sozinhos depois das sete.",
+  "Canal aberto. Perdemos um homem para os cães em {regiao}. Eram de casa, tinham coleira."
+ ],
+ "crises.matilha.gente": [
+  "Os cachorros daqui não latem mais. Eles olham. É pior.",
+  "Se eles vierem, fica de costas para a parede e bate lata. Bicho com fome não quer briga, quer descuido."
+ ],
+ "crises.matilha.nota": "{regiao}, dia {dia}. Matilha grande caçando de noite. Parede nas costas, barulho de lata, fogo. Não correr.",
+ "crises.matilha.cartaz": [
+  "PROCURA-SE. ATENDE POR DUQUE. NÃO CHEGUE PERTO.",
+  "CARNE NÃO SE DEIXA NO QUINTAL.",
+  "ELES ERAM NOSSOS."
+ ],
+ "crises.matilha.sinal": [
+  "Osso limpo no meio da rua. Ainda úmido.",
+  "Nenhum gato, nenhuma galinha. Está quieto demais para bicho."
+ ],
+ "crises.matilha.vem": [
+  "Um uivo. Outro responde do lado de lá.",
+  "Unhas no asfalto, muitas. Pararam quando eu parei."
+ ],
+ "crises.matilha.comeca": [
+  "A matilha tomou {regiao}. Tem pegada em todo portão."
+ ],
+ "crises.matilha.noite": [
+  "Olhos baixos no fim da rua. Vários.",
+  "Estão me seguindo. Dá para ouvir a respiração."
+ ],
+ "crises.matilha.cronica": "Os cachorros se juntaram em {regiao} e passaram a caçar.",
+ "crises.matilha.fim": [
+  "Os cães foram atrás de coisa mais fácil.",
+  "Um latido só, longe. De cachorro comum."
+ ],
+ "crises.helicoptero.radio": [
+  "Sete, sete, zero. Aeronave sem contato. Última posição: {regiao}. Sete, sete, zero.",
+  "Repetindo. Área de pouso em {regiao} não confirmada. Ninguém embarca sem lista. Repetindo."
+ ],
+ "crises.helicoptero.gente": [
+  "Passou um helicóptero procurando alguma coisa. Ou alguém. Eles nunca procuram a gente.",
+  "Quando ele passa, tudo o que anda vai atrás do barulho. Aproveita e vai para o outro lado."
+ ],
+ "crises.helicoptero.nota": "{regiao}, dia {dia}. Helicóptero rondando. O barulho puxa todos eles. Onde ele cai ou larga caixa tem coisa boa.",
+ "crises.helicoptero.bilhete": "Esperamos com a lista na mão. Desceram, olharam a lista, chamaram quatro nomes e subiram. Não disseram o nome de mais ninguém.",
+ "crises.helicoptero.sinal": [
+  "Um motor no céu, indo e voltando.",
+  "Folha de papel caindo do alto. Está em branco dos dois lados."
+ ],
+ "crises.helicoptero.vem": [
+  "As hélices estão falhando. Dá para ouvir a pausa.",
+  "Voltou, mais baixo. O farol está varrendo telhado."
+ ],
+ "crises.helicoptero.comeca": [
+  "O helicóptero está em cima de {regiao}. Tudo o que anda virou a cabeça."
+ ],
+ "crises.helicoptero.cronica": "Um helicóptero rondou {regiao} por dias.",
+ "crises.helicoptero.fim": [
+  "O céu ficou vazio. Eles demoraram a parar de olhar para cima.",
+  "Não voltou mais."
+ ],
+ "crises.acao.cortar_sirene": "Cortar o fio da sirene",
+ "crises.acao.cortando_sirene": "Cortando o fio",
+ "crises.motivo.ja_calou": "Ela já calou",
+ "crises.motivo.sem_alicate": "Preciso de alicate ou de um machado",
+ "crises.faixa.tenso": [
+  "{regiao} está mudando. Tem mais mato e menos gente na janela.",
+  "Este lugar já não é o mesmo de uns dias atrás."
+ ],
+ "crises.faixa.perdido": [
+  "{regiao} está se perdendo. Tábua em toda janela.",
+  "Aqui já não tem mais ninguém cuidando de nada."
+ ],
+ "crises.faixa.tomado": [
+  "{regiao} é deles agora. A gente é que está de visita.",
+  "Cova no canteiro, fumaça na esquina. Acabou este lugar."
+ ],
+ "crises.faixa.engolido": [
+  "Não sobrou nada de {regiao}. Só o que anda.",
+  "O mato fechou a rua. Eles são os moradores."
+ ],
+ "crises.faixa.quieto": [
+  "Está calmo aqui. Calmo de verdade."
+ ],
+ "crises.faixa.melhora": [
+  "{regiao} respira um pouco. Tem dia que a gente ganha.",
+  "Está melhor aqui do que estava. Pouco, mas está."
+ ],
+ "crises.decadencia.cartaz.cedo": [
+  "PROCURA-SE: MARLI, 34 ANOS, BLUSA VERDE. QUALQUER NOTÍCIA NO PORTÃO DE BAIXO.",
+  "REUNIÃO DE MORADORES HOJE. TRAGAM CADEIRA.",
+  "NÃO TEMOS ÁGUA. NÃO TEMOS DOENTES. NÃO BATA.",
+  "VENDO GERADOR. Riscado. TROCO GERADOR POR ANTIBIÓTICO. Riscado também.",
+  "AULAS SUSPENSAS ATÉ SEGUNDA."
+ ],
+ "crises.decadencia.cartaz.meio": [
+  "FOMOS PARA A CASA DA TIA. A CHAVE ESTÁ COM O VIZINHO. O VIZINHO FOI TAMBÉM.",
+  "AQUI MORREM SAQUEADORES. A letra é de criança.",
+  "JÁ LEVARAM TUDO. PODE ENTRAR E VER.",
+  "CONTAMOS 31 NA RUA DE TRÁS. CONTAMOS ONTEM.",
+  "NÃO ENTERREM NO CANTEIRO. A CHUVA DEVOLVE.",
+  "DEUS VIU O QUE VOCÊS FIZERAM NA FILA DO GÁS."
+ ],
+ "crises.decadencia.cartaz.fim": [
+  "NÃO TEM MAIS NINGUÉM AQUI. NÃO CHAME.",
+  "SE LER ISTO, SOMOS DOIS.",
+  "ELES CANTAM QUANDO CHOVE. EU CANTEI JUNTO ONTEM.",
+  "A RUA É DELES. O TELHADO AINDA É NOSSO.",
+  "DIA 40. PAREI DE CONTAR. Embaixo: DIA 52."
+ ]
+}

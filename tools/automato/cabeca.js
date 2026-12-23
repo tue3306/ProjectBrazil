@@ -1,0 +1,95 @@
+// A cabeça do jogador automático: joga pelas mesmas portas de uma pessoa (jogador.querer, sim.comandos e as opções que a tela mostra).
+// Não é esperto: é persistente. Come, bebe, dorme, saqueia, foge, luta, trata ferida e, de vez em quando, experimenta uma opção qualquer para cutucar o que ninguém cutuca.
+import { DX, DZ } from '../../jogo/world/tabelas.js'; import { NADA } from '../../jogo/world/mundo.js'; import { anguloPara } from '../../jogo/core/contas.js';
+const dist = (a, b) => Math.hypot(a.x - b.x, a.z - b.z); const chaveObj = (o) => o.id;
+/** Opções que acabam com a partida ou travam o teste à toa. */
+const NAO_EXPERIMENTA = new Set(['Dormir', 'EntrarVeiculo', 'Montar', 'BeberItem', 'ComerItem', 'BeberDe', 'AcenderFogo', 'Tombar', 'Eletrificar', 'Largar', 'Deseletrificar', 'BaterPorta', 'Buzinar', 'Atacar', 'Finalizar', 'Sentar']);
+
+export class Cabeca {
+  constructor(sim, sorteio, { curioso = 0.25 } = {}) { this.sim = sim; this.so = sorteio; this.curioso = curioso; this.fazendo = 'nada'; this.contas = { feitos: {}, negados: {}, motivos: {}, andou: 0, planos: {}, experimentou: {} }; this.renascer(); this.ultimos = []; sim.eventos.em('comando:feito', (e) => { this.ultimos.push(`${sim.tempo.relogio} ${e.nome}`); if (this.ultimos.length > 8) this.ultimos.shift(); this.contas.feitos[e.nome] = (this.contas.feitos[e.nome] || 0) + 1; }); sim.eventos.em('comando:negado', (e) => { this.contas.negados[e.nome] = (this.contas.negados[e.nome] || 0) + 1; const m = `${e.nome}: ${e.motivo}`; if (this.contas.motivos[m] || Object.keys(this.contas.motivos).length < 200) this.contas.motivos[m] = (this.contas.motivos[m] || 0) + 1; }); }
+  renascer() { const j = this.sim.jogador; this.casa = { x: j.x, z: j.z, k: j.k }; this.rota = null; this.alvo = null; this.revistados = new Map(); this.ruins = new Map(); this.pensarEm = 0; this.parado = 0; this.ultimo = { x: j.x, z: j.z }; this.fugaAte = 0; this.medo = 0; this.plano = null; this.passeio = null; this.esperar = 0; this.depois = null; this.puxou = 0; }
+  mandar(nome, args) { const r = this.sim.comandos.executar(nome, args); if (r.ok) this.esperar = 0.3; return r; }
+  tem(nome) { return this.sim.comandos.lista.has(nome); }
+  nivel(id) { return this.niveis.find((n) => n.id === id)?.nivel ?? 0; }
+
+  /** Antes de cada passo da simulação. */
+  passo(dt) {
+    const { sim } = this, j = sim.jogador, q = j.querer; const andou = Math.hypot(j.x - this.ultimo.x, j.z - this.ultimo.z); if (andou < 20) this.contas.andou += andou; this.vel = andou < 20 ? andou / dt : 9; this.ultimo.x = j.x; this.ultimo.z = j.z; if (!j.vivo) { q.x = q.z = 0; return; } if (j.dormindo || j.desmaiado > 0 || j.desmaiado === true) { q.x = q.z = 0; this.rota = this.plano = null; this.fazendo = j.dormindo ? 'dormindo' : 'desacordado'; return; }
+    if (j.agarrado) { this.fazendo = 'preso'; q.x = q.z = 0; this.rota = this.plano = this.depois = null; const l = sim.combate.luta; this.puxou = (this.puxou || 0) - dt; if (this.puxou <= 0 && (!l || (l.ponteiro >= l.janela[0] && l.ponteiro <= l.janela[1]))) { this.puxou = 0.22; this.mandar('SoltarSe', {}); } return; }
+    if ((this.pensarEm -= dt) <= 0) { this.pensarEm = this.medo ? 0.2 : 0.5; this.#pensar(); } this.#andar(dt);
+  }
+
+  // ---- decidir ------------------------------------------------------------------------------------------------
+  #pensar() {
+    const { sim } = this, j = sim.jogador; this.niveis = sim.corpo.niveis() || []; if (j.veiculo && this.tem('SairVeiculo')) return void this.mandar('SairVeiculo', {}); this.esperar -= 0.5;
+    if (this.#perigo()) return; if (sim.acoes.atual) { j.querer.x = j.querer.z = 0; this.rota = null; return; } if (this.esperar > 0) return; if (this.depois) { const f = this.depois; this.depois = null; f(); return; } if (this.plano && this.rota) return; const r = this.#escolher(); if (r) this.contas.planos[r] = (this.contas.planos[r] || 0) + 1; this.fazendo = r || 'à toa';
+  }
+  #perigo() {
+    const { sim } = this, j = sim.jogador; const perto = sim.serenados.lista.filter((s) => s.vivo && s.estado !== 'dormente' && Math.abs(s.k - j.k) <= 1 && dist(s, j) < 13 && (dist(s, j) < 5 || sim.mundo.ve(s.x, s.z, s.y + 1.4, j.x, j.z, j.y + 1.4))); this.medo = perto.length; if (!perto.length) return false; perto.sort((a, b) => dist(a, j) - dist(b, j));
+    const s = perto[0], d = dist(s, j), cerca = perto.filter((x) => dist(x, j) < 4.5).length, folego = j.corpo?.folego ?? 1, sangue = sim.saude.sangue(j) ?? 1; if (sim.acoes.atual && d < 6) sim.acoes.cancelar('perigo'); this.plano = this.depois = null;
+    if (cerca <= 1 && perto.length <= 2 && folego > 0.35 && sangue > 0.6 && d < 3.2) { this.fazendo = 'lutando'; this.rota = null; const ang = anguloPara(s.x - j.x, s.z - j.z); j.querer.mira = ang; j.ang = ang; if (d < 0.95 && this.so.chance(0.35) && this.tem('Empurrar')) this.mandar('Empurrar', { ang }); else if (s.estado === 'caido' && this.tem('Finalizar') && this.mandar('Finalizar', { ser: s }).ok); else if (d < 1.75 && this.tem('Atacar')) this.mandar('Atacar', { ang }); j.querer.x = d > 1.5 ? Math.sin(ang) * 0.4 : 0; j.querer.z = d > 1.5 ? Math.cos(ang) * 0.4 : 0; j.querer.correr = false; return true; }
+    j.querer.mira = null; if (sim.segundos < this.fugaAte && this.rota) return true; this.fazendo = 'fugindo'; let melhor = null, nota = -Infinity;
+    for (let i = 0; i < 14; i++) { const a = this.so.entre(0, 6.283), r = this.so.entre(14, 30), x = j.x + Math.sin(a) * r, z = j.z + Math.cos(a) * r; const l = this.#chao(x, z); if (!l) continue; let n = 0; for (const p of perto) n += Math.min(20, Math.hypot(l.x - p.x, l.z - p.z)) - Math.max(0, 6 - this.#passaPerto(j, l, p)) * 3; n /= perto.length; if (sim.mundo.coberto(l.x, l.z, l.k)) n += 3; if (n > nota && this.#ir(l, 'fuga', { correr: true, maximo: 2500 })) { nota = n; melhor = this.rota; } } if (melhor) this.rota = melhor; this.fugaAte = sim.segundos + 2.5; return true;
+  }
+  #passaPerto(a, b, p) { const dx = b.x - a.x, dz = b.z - a.z, l = dx * dx + dz * dz || 1, u = Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.z - a.z) * dz) / l)); return Math.hypot(a.x + dx * u - p.x, a.z + dz * u - p.z); }
+  #chao(x, z) { const m = this.sim.mundo; x = Math.floor(x); z = Math.floor(z); if (!m.pronto(x, z)) return null; for (const k of [this.sim.jogador.k, 0, 1]) if (!Number.isNaN(m.altura(x, z, k)) && !m.solido(x, z, k)) return { x: x + 0.5, z: z + 0.5, k }; return null; }
+
+  #escolher() {
+    const { sim } = this, j = sim.jogador, hora = sim.tempo.hora; j.querer.mira = null;
+    if (this.#tratar()) return 'tratar'; if (this.nivel('sede') >= 1 && this.#beber()) return 'beber'; if (this.nivel('fome') >= 1 && this.#comer()) return 'comer'; if (this.nivel('sede') >= 3 && this.#passear()) return 'procurar água'; if (this.nivel('banheiro') >= 2 && this.#usar(['UsarBanheiro'], 26, 'banheiro')) return 'banheiro';
+    if ((this.nivel('sono') >= 2 || hora >= 21.5 || hora < 4.5) && this.#dormir()) return 'dormir'; if (this.nivel('folego') >= 3) { this.esperar = 4; return 'descansar'; } if (!j.maos.dir && this.#armar()) return 'armar'; if (this.nivel('higiene') >= 3 && this.#usar(['Lavar'], 26, 'lavar')) return 'lavar';
+    if (this.nivel('sede') < 2 && this.#encher()) return 'encher'; if (this.so.chance(this.curioso) && this.#experimentar()) return 'experimentar'; if (this.#aliviar()) return 'aliviar'; if (this.#saquear()) return 'saquear'; if (this.#passear()) return 'passear'; this.esperar = 2; return null;
+  }
+  #meus() { const l = this.sim.itens.todosDoJogador() || []; return l.map((i) => i.item ?? i); }
+  /** Procura entre os itens que carrego uma opção com este comando que esteja livre. */
+  #opcaoDeItem(comandos, filtro = () => true) { const { sim } = this; for (const item of this.#meus()) { if (!item || !filtro(item)) continue; let l; try { l = typeof sim.itens.acoes === 'function' ? sim.itens.acoes(item, 'bolsos') : sim.interacoes.opcoes({ tipo: 'item', item, onde: 'bolsos' }); } catch (e) { this.#anotar('itens.acoes', e); return null; } for (const o of l || []) if (comandos.includes(o.comando) && !o.motivo) return o; } return null; }
+  #anotar(onde, e) { const { falhas } = this.sim, igual = falhas.find((f) => f.sistema === 'automato' && f.metodo === onde && f.erro.message === e.message); if (igual) igual.vezes++; else falhas.push({ sistema: 'automato', metodo: onde, erro: e, vezes: 1 }); }
+  #tratar() { const s = this.sim.saude; if (typeof s.quadro !== 'function') return false; let quadro; try { quadro = s.quadro(); } catch (e) { this.#anotar('saude.quadro', e); return false; } for (const p of quadro?.partes || []) for (const f of p.ferimentos || []) { if (f.gravidade < 0.05) continue; for (const tr of f.tratamentos || []) if (!tr.motivo && this.#valeTratar(f, tr) && this.tem('TratarFerida') && this.mandar('TratarFerida', { ferimento: f.id, metodo: tr.metodo, item: tr.item }).ok) return true; } return false; }
+  /** Trocar pano sujo por pano sujo não é tratar: só troca por coisa limpa, e no máximo a cada seis horas. */
+  #valeTratar(f, tr) { if (tr.metodo !== 'trocar') return true; const c = `troca:${f.id}`, agora = this.sim.segundos; if ((f.curativo?.sujo ?? 0) < 0.5 || /_suja$/.test(tr.item?.tipo || '') || agora - (this.trocas?.[c] ?? -1e9) < 900) return false; (this.trocas ??= {})[c] = agora; return true; }
+  /** Garrafa vazia perto de torneira vira água para depois. */
+  #encher() { if (!this.so.chance(0.5)) return false; const o = this.#opcaoDeItem(['EncherItem', 'Encher', 'EncherGarrafa']); return !!o && this.mandar(o.comando, o.args).ok; }
+  #beber() { const o = this.#opcaoDeItem(['BeberItem']); if (o && this.mandar(o.comando, o.args).ok) return true; return this.#usar(['BeberDe'], this.nivel('sede') >= 2 ? 90 : 40, 'agua'); }
+  #comer() { const o = this.#opcaoDeItem(['ComerItem'], (i) => (this.sim.itens.frescor(i) ?? 1) > 0.25) || (this.nivel('fome') >= 3 ? this.#opcaoDeItem(['ComerItem']) : null); return !!o && this.mandar(o.comando, o.args).ok; }
+  #dormir() { if (this.medo || !this.tem('Dormir')) return false; if (this.#usar(['Dormir'], 60, 'cama', { ate: 6.5 })) return true; if (this.nivel('sono') >= 3 && this.sim.comandos.motivo('Dormir', { ate: 6.5 }) === null) return this.mandar('Dormir', { ate: 6.5 }).ok; return false; }
+  #armar() { if (!this.tem('Equipar')) return false; const { sim } = this; let melhor = null; for (const i of this.#meus()) { const d = sim.itens.def(i), e = d?.etiquetas || []; const n = (d?.arma ? 3 : 0) + (e.includes('arma') ? 2 : 0) + (e.includes('corta') || e.includes('corte') ? 1 : 0); if (n && (!melhor || n > melhor.n)) melhor = { n, i }; } return !!melhor && this.mandar('Equipar', { item: melhor.i, mao: 'dir' }).ok; }
+  #aliviar() { if (!this.so.chance(0.06)) return false; const o = this.#opcaoDeItem(['Lazer', 'LerItem', 'TomarRemedio']); return !!o && this.mandar(o.comando, o.args).ok; }
+  /** Vai até o objeto mais perto que ofereça um destes comandos e usa. */
+  #usar(comandos, raio, nome, extra = {}) {
+    const { sim } = this, j = sim.jogador; const l = sim.mundo.objetosPerto(j.x, j.z, raio).filter((o) => !this.#ruim(`${nome}:${chaveObj(o)}`) && this.#oferece(o, comandos)); l.sort((a, b) => dist(sim.mundo.centro(a), j) + Math.abs(a.k - j.k) * 8 - dist(sim.mundo.centro(b), j) - Math.abs(b.k - j.k) * 8);
+    for (const o of l.slice(0, 4)) { const usar = () => { const op = this.#opcoes({ tipo: 'objeto', obj: o }).find((x) => comandos.includes(x.comando) && !x.motivo); if (!op || !this.mandar(op.comando, { ...op.args, ...extra }).ok) this.ruins.set(`${nome}:${chaveObj(o)}`, sim.segundos); }; if (this.#aoLado(o)) { usar(); return true; } if (this.#irAte(o, nome, usar)) { this.rota.chave = `${nome}:${chaveObj(o)}`; return true; } this.ruins.set(`${nome}:${chaveObj(o)}`, sim.segundos); } return false;
+  }
+  #ruim(chave) { const q = this.ruins.get(chave); if (q === undefined) return false; if (this.sim.segundos - q < 450) return true; this.ruins.delete(chave); return false; }
+  #opcoes(alvo) { try { return this.sim.interacoes.opcoes(alvo); } catch (e) { this.#anotar(`interacoes ${alvo.obj?.tipo || alvo.tipo}`, e); return []; } }
+  /** Oferece o comando se eu estivesse do lado? Lembra por tipo de objeto, que é barato. */
+  #oferece(o, comandos) { this.memoria ??= new Map(); const c = `${o.tipo}|${comandos[0]}`; let v = this.memoria.get(c); if (v === undefined) { v = this.#opcoes({ tipo: 'objeto', obj: o }).some((x) => comandos.includes(x.comando)); this.memoria.set(c, v); } return v; }
+  #experimentar() {
+    const { sim } = this; let alvo; try { alvo = sim.interacoes.alvoPerto(2); } catch (e) { this.#anotar('alvoPerto', e); return false; } if (!alvo) { const o = this.#opcaoSolta(); return !!o && this.#tentar(o); } const l = this.#opcoes(alvo).filter((o) => !o.motivo && !NAO_EXPERIMENTA.has(o.comando)); if (!l.length) return false; return this.#tentar(this.so.um(l));
+  }
+  #opcaoSolta() { const { sim } = this, l = []; for (const s of ['fabricacao', 'cozinha', 'construcao']) if (typeof sim[s].lista === 'function') try { for (const r of sim[s].lista()) if (!r.motivo) l.push([s, r]); } catch (e) { this.#anotar(`${s}.lista`, e); } if (!l.length) return null; const [s, r] = this.so.um(l); if (s === 'fabricacao') return { comando: 'Fabricar', args: { receita: r.id, capricho: this.so.um(['gambiarra', 'bem_feito']) } }; const j = sim.jogador; if (s === 'construcao') { const lado = this.so.inteiro(0, 3); return { comando: 'Construir', args: { receita: r.id, x: Math.floor(j.x) + DX[lado], z: Math.floor(j.z) + DZ[lado], k: j.k, r: this.so.inteiro(0, 3), lado } }; } return null; }
+  #tentar(o) { this.contas.experimentou[o.comando] = (this.contas.experimentou[o.comando] || 0) + 1; if (!this.tem(o.comando) || this.sim.comandos.motivo(o.comando, o.args)) return false; try { return this.mandar(o.comando, o.args).ok; } catch (e) { this.#anotar(o.comando, e); return false; } }
+  #saquear() {
+    const { sim } = this, j = sim.jogador, m = sim.mundo; const p = sim.itens.peso() || {}; if (p.kg > (p.max || 15) * 0.95) { const pior = this.#meus().filter((i) => !(sim.itens.def(i)?.etiquetas || []).some((e) => ['comida', 'bebida', 'agua', 'arma', 'remedio', 'curativo'].includes(e)) && i !== j.maos.dir && i !== j.maos.esq); if (pior.length && this.tem('Largar') && this.mandar('Largar', { item: this.so.um(pior) }).ok) return true; }
+    const l = m.objetosPerto(j.x, j.z, 26).filter((o) => !this.#visto(o.id) && this.#oferece(o, ['AbrirRecipiente', 'PegarTudo'])); l.sort((a, b) => dist(m.centro(a), j) + Math.abs(a.k - j.k) * 7 - dist(m.centro(b), j) - Math.abs(b.k - j.k) * 7);
+    for (const o of l.slice(0, 5)) { this.revistados.set(o.id, sim.segundos); const levar = () => { if (o.itens?.length) this.mandar('PegarTudo', { de: `obj:${o.id}` }); }; const pegar = () => { if (sim.comandos.motivo('AbrirRecipiente', { obj: o }) === null) { this.mandar('AbrirRecipiente', { obj: o }); this.depois = levar; } else levar(); }; if (this.#aoLado(o)) { pegar(); return true; } if (this.#irAte(o, 'saque', pegar)) return true; } return false;
+  }
+  /** Lugar já revistado volta a valer depois de dez dias: a memória do jogador também falha. */
+  #visto(id) { const q = this.revistados.get(id); if (q === undefined) return false; if (this.sim.segundos - q < 36000) return true; this.revistados.delete(id); return false; }
+  #passear() { const { sim } = this, j = sim.jogador; for (let i = 0; i < 6; i++) { const longe = this.so.entre(18, 40), a = (this.passeio ?? this.so.entre(0, 6.283)) + this.so.entre(-0.9, 0.9); const l = this.#chao(j.x + Math.sin(a) * longe, j.z + Math.cos(a) * longe); if (l && this.#ir(l, 'passeio')) { this.passeio = this.so.chance(0.2) ? null : a; return true; } } this.passeio = null; return false; }
+
+  // ---- andar --------------------------------------------------------------------------------------------------
+  #aoLado(o) { const j = this.sim.jogador, c = this.sim.mundo.centro(o); return Math.abs(o.k - j.k) < 1 && Math.hypot(c.x - j.x, c.z - j.z) < 1.55; }
+  #irAte(o, nome, aoChegar) {
+    const m = this.sim.mundo, [w, d] = m.tamanho(o), l = []; if (!m.dados.moveis[o.tipo].solido) l.push({ x: o.x + 0.5, z: o.z + 0.5, k: o.k }); for (let a = 0; a < w; a++) l.push({ x: o.x + a + 0.5, z: o.z - 0.5, k: o.k }, { x: o.x + a + 0.5, z: o.z + d + 0.5, k: o.k }); for (let b = 0; b < d; b++) l.push({ x: o.x - 0.5, z: o.z + b + 0.5, k: o.k }, { x: o.x + w + 0.5, z: o.z + b + 0.5, k: o.k });
+    const j = this.sim.jogador; l.sort((a, b) => dist(a, j) - dist(b, j)); let n = 0; for (const p of l) { if (Number.isNaN(m.altura(p.x, p.z, p.k)) || m.solido(Math.floor(p.x), Math.floor(p.z), p.k)) continue; if (++n > 3) break; if (this.#ir(p, nome, { aoChegar })) return true; } return false;
+  }
+  #ir(p, nome, { aoChegar = null, correr = false, maximo = 5000 } = {}) { const j = this.sim.jogador; const caminho = this.sim.nav.caminho({ x: j.x, z: j.z, k: j.k }, p, { quem: 'gente', maximo }); if (!caminho) return false; this.rota = { caminho, i: 0, correr, nome, aoChegar, alvo: p }; this.plano = nome; this.parado = 0; return true; }
+  #andar(dt) {
+    const { sim } = this, j = sim.jogador, q = j.querer, r = this.rota; if (!r) { if (this.fazendo !== 'lutando') q.x = q.z = 0; return; }
+    let alvo = r.caminho[r.i]; while (alvo && Math.hypot(alvo.x - j.x, alvo.z - j.z) < 0.3 && Math.abs(alvo.k - j.k) <= 1) alvo = r.caminho[++r.i]; if (!alvo) { this.rota = null; this.plano = null; q.x = q.z = 0; q.correr = false; r.aoChegar?.(); return; }
+    const dx = alvo.x - j.x, dz = alvo.z - j.z, n = Math.hypot(dx, dz); if (n > 3.2) { this.#largar(); return; } q.x = dx / n; q.z = dz / n; q.correr = r.correr && (j.corpo?.folego ?? 1) > 0.12; q.agachar = false;
+    if (this.vel < 0.35) { this.parado += dt; if (this.parado > 0.35 && !this.portou) { this.portou = true; this.#abrirPorta(q); } if (this.parado > 0.9) this.portou = false; if (this.parado > 3.2) this.#largar(); } else { this.parado = Math.max(0, this.parado - dt * 2); this.portou = false; }
+  }
+  #largar() { if (this.rota) { const a = this.rota.alvo; this.ruins.set(this.rota.chave || `${this.rota.nome}:${a.x},${a.z}`, this.sim.segundos); } this.contas.empacou = (this.contas.empacou || 0) + 1; this.rota = null; this.plano = null; this.parado = 0; this.sim.jogador.querer.x = this.sim.jogador.querer.z = 0; if (this.ruins.size > 400) this.ruins.clear(); }
+  #abrirPorta(q) { const { sim } = this, j = sim.jogador, m = sim.mundo, x = Math.floor(j.x), z = Math.floor(j.z); const lados = [Math.abs(q.x) > Math.abs(q.z) ? (q.x > 0 ? 1 : 3) : q.z > 0 ? 2 : 0]; lados.push(Math.abs(q.x) > Math.abs(q.z) ? (q.z > 0 ? 2 : 0) : q.x > 0 ? 1 : 3); for (const l of lados) { const o = m.abertura(x, z, j.k, l); if (o && !o.aberta && !o.quebrada && m.dados.moveis[o.tipo].marcas?.includes('porta')) { if (!this.mandar('AbrirPorta', { obj: o }).ok) this.#largar(); return; } if (m.passo(x, z, j.k, l) === NADA && this.so.chance(0.3) && sim.comandos.motivo('Passar', { lado: l }) === null) { this.mandar('Passar', { lado: l }); return; } } }
+}

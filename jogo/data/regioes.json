@@ -1,0 +1,139 @@
+{
+  "agua": { "nome":"Águas","macro":"litoral","renda":0,"tensao":127,"densidade":0.05,"descricao":"Lago artificial, mar e baía. Água para tratar, peixe para pescar e corpo encharcado que não seca nunca.",
+    "inicios": [],
+    "lugares": [
+      {"id":"ilha_do_retiro","nome":"Ilha do Retiro","tipo":"ilha","x":1440,"z":1312,"w":64,"d":64,"plano":false}
+    ] },
+  "cerrado": { "nome":"Cerrado","macro":"planalto","renda":0,"tensao":220,"densidade":0.12,"descricao":"Árvore torta, cupinzeiro e capim que pega fogo. Dá para ver longe, e para ser visto também.",
+    "inicios": [],
+    "lugares": [
+      {"id":"pedagio","nome":"Pedágio da Divisa","tipo":"pedagio","x":1930,"z":2854,"w":110,"d":60,"plano":true},
+      {"id":"povo_da_vereda","nome":"Povo da Vereda","tipo":"vila_rural","x":26,"z":1062,"w":84,"d":64,"plano":true,"grupo":"povo_da_vereda","mapa_2":{"x":520,"z":1574}},
+      {"id":"cemiterio","nome":"Cemitério Campo da Paz","tipo":"cemiterio","x":900,"z":3344,"w":92,"d":84,"plano":true},
+      {"id":"lixao","nome":"Lixão do Quilômetro Nove","tipo":"lixao","x":914,"z":3604,"w":90,"d":80,"plano":true},
+      {"id":"abrigo_nove","nome":"Abrigo Nove do Planalto","tipo":"bunker","x":412,"z":520,"w":38,"d":34,"plano":true},
+      {"id":"subestacao","nome":"Subestação do Planalto","tipo":"subestacao","x":404,"z":772,"w":62,"d":52,"plano":true},
+      {"id":"clube","nome":"Clube Náutico Sereno","tipo":"clube","x":1050,"z":1048,"w":72,"d":66,"plano":true},
+      {"id":"mansao_1","nome":"Condomínio Lago Sereno, casa 1","tipo":"mansao","x":1806,"z":1540,"w":64,"d":52,"plano":true},
+      {"id":"mansao_2","nome":"Condomínio Lago Sereno, casa 2","tipo":"mansao","x":1806,"z":1604,"w":64,"d":52,"plano":true},
+      {"id":"mansao_3","nome":"Condomínio Lago Sereno, casa 3","tipo":"mansao","x":1812,"z":1672,"w":64,"d":52,"plano":true},
+      {"id":"mansao_4","nome":"Condomínio Lago Sereno, casa 4","tipo":"mansao","x":1814,"z":1732,"w":64,"d":52,"plano":true},
+      {"id":"mansao_5","nome":"Condomínio Lago Sereno, casa 5","tipo":"mansao","x":1816,"z":1800,"w":62,"d":52,"plano":true,"grupo":"condominio_lago_sereno"},
+      {"id":"mansao_6","nome":"Condomínio Lago Sereno, casa 6","tipo":"mansao","x":1816,"z":1860,"w":62,"d":52,"plano":true},
+      {"id":"peninsula_1","nome":"Península do Ipê, casa 1","tipo":"mansao","x":3604,"z":6692,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"peninsula_2","nome":"Península do Ipê, casa 2","tipo":"mansao","x":3588,"z":7092,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"peninsula_3","nome":"Península do Ipê, casa 3","tipo":"mansao","x":3636,"z":7236,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"peninsula_4","nome":"Península do Ipê, casa 4","tipo":"mansao","x":3476,"z":7476,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"braco_norte_1","nome":"Braço Norte, casa 1","tipo":"mansao","x":3476,"z":5268,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"braco_norte_2","nome":"Braço Norte, casa 2","tipo":"mansao","x":3604,"z":5172,"w":64,"d":52,"plano":true,"mapa":2},
+      {"id":"clube_ponte","nome":"Clube da Ponte Nova","tipo":"clube","x":3108,"z":6308,"w":72,"d":66,"plano":true,"mapa":2},
+      {"id":"pesqueiro_norte","nome":"Pesqueiro do Braço Norte","tipo":"pesqueiro","x":3076,"z":5044,"w":56,"d":46,"plano":true,"mapa":2},
+      {"id":"pesqueiro","nome":"Pesqueiro do Zé","tipo":"pesqueiro","x":1672,"z":1030,"w":56,"d":46,"plano":true},
+      {"id":"acampamento_obra","nome":"Canteiro da obra parada","tipo":"canteiro_obra","x":1290,"z":2830,"w":70,"d":56,"plano":true},
+      {"id":"parada_norte","nome":"Parada Boiadeiro","tipo":"parada","x":898,"z":150,"w":60,"d":44,"plano":true,"mapa_2":{"x":832,"z":440}},
+      {"id":"ruina_fazenda","nome":"Fazenda Boa Vista, queimada","tipo":"fazenda_queimada","x":150,"z":2560,"w":84,"d":72,"plano":true,"mapa_2":{"x":424,"z":2580}},
+      {"id":"parque_girassol","nome":"Parque Cidade Girassol","tipo":"parque","x":904,"z":2958,"w":104,"d":96,"plano":true,"mapa_2":{"x":1292,"z":6288}},
+      {"id":"parque_lagoa_doce","nome":"Lagoa Doce Parque Aquático","tipo":"parque_aquatico","x":1802,"z":2060,"w":74,"d":92,"plano":true},
+      {"id":"pista_pouso","nome":"Pista de pouso da fazenda","tipo":"pista","x":1920,"z":1090,"w":54,"d":200,"plano":true},
+      {"id":"quartel_divisa","nome":"Quartel do Alto da Divisa","tipo":"quartel","x":651,"z":408,"w":104,"d":88,"plano":true,"mapa":2},
+      {"id":"posto_cerrado","nome":"Posto Rodoviário do Cerrado","tipo":"posto_rodoviario","x":1601,"z":3012,"w":56,"d":44,"plano":true,"mapa":2},
+      {"id":"casa_do_anzol","nome":"Casa do Anzol","tipo":"caca_pesca","x":1582,"z":947,"w":34,"d":32,"plano":true,"mapa":2},
+      {"id":"aeroporto_terminal","nome":"Aeroporto do Planalto","tipo":"aeroporto","x":748,"z":4944,"w":388,"d":380,"plano":true,"cota":77,"mapa":2},
+      {"id":"aeroporto_pista","nome":"Pista do Aeroporto","tipo":"aeroporto","x":892,"z":4488,"w":244,"d":456,"plano":true,"cota":77,"mapa":2},
+      {"id":"aeroporto_hangares","nome":"Hangares do Aeroporto","tipo":"aeroporto","x":880,"z":5324,"w":256,"d":296,"plano":true,"cota":77,"mapa":2},
+      {"id":"posto_pe_da_serra","nome":"Posto do Pé da Serra","tipo":"posto_br","x":3908,"z":5258,"w":58,"d":104,"plano":true,"mapa":2},
+      {"id":"motel_do_lago","nome":"Motel Beira do Lago","tipo":"motel_br","x":3906,"z":6532,"w":60,"d":66,"plano":true,"mapa":2},
+      {"id":"vila_curva_mansa","nome":"Vila da Curva Mansa","tipo":"vila_br","x":3084,"z":7612,"w":80,"d":62,"plano":true,"grupo":"barreira","mapa":2}
+    ] },
+  "superquadras": { "nome":"Asa do Cerrado","macro":"planalto","renda":2,"tensao":220,"densidade":0.55,"descricao":"Blocos sobre pilotis, gramado seco e comércio local. O térreo livre dá fuga, mas não dá parede.",
+    "inicios": [
+      {"id":"asa_do_cerrado","nome":"Asa do Cerrado","x":600,"z":1210,"mapa_2":{"x":1730,"z":5062},"dificuldade":"média","descricao":"Um apartamento num bloco de seis andares. Uma escada só: boa para defender, ruim para fugir."}
+    ],
+    "lugares": [] },
+  "esplanada": { "nome":"Esplanada e setores centrais","macro":"planalto","renda":3,"tensao":220,"densidade":0.7,"descricao":"Prédio repetido, gramado enorme e quase nenhuma cobertura. Os subsolos viraram ninho.",
+    "inicios": [],
+    "lugares": [] },
+  "cidade_satelite": { "nome":"Cidades-satélite","macro":"planalto","renda":1,"tensao":220,"densidade":0.65,"descricao":"Malha apertada de sobrados, feira, igreja e oficina. Tem de tudo, e tem gente demais que não saiu.",
+    "inicios": [
+      {"id":"vila_candanga","nome":"Vila Candanga","x":430,"z":3400,"mapa_2":{"x":610,"z":3400},"dificuldade":"média","descricao":"Casa geminada de rua cheia. O mercadinho fica a dois quarteirões, e eles também."}
+    ],
+    "lugares": [] },
+  "sol_da_chapada": { "nome":"Sol da Chapada","macro":"planalto","renda":0,"tensao":220,"densidade":0.4,"descricao":"Bairro que o povo ergueu na terra vermelha: poço, cisterna, quintal e vizinho que ainda responde.",
+    "inicios": [
+      {"id":"sol_da_chapada","nome":"Sol da Chapada","x":1500,"z":3440,"dificuldade":"mais fácil","descricao":"Casa de quintal, muro baixo e poço por perto. Na seca, os dias são quase calmos."}
+    ],
+    "lugares": [] },
+  "serra_mata": { "nome":"Serra e mata","macro":"serra","renda":0,"tensao":220,"densidade":0.18,"descricao":"Neblina, túnel e barranco. A umidade não vai embora, e eles também não.",
+    "inicios": [],
+    "lugares": [
+      {"id":"sitio_fogao","nome":"Sítio do Fogão Aceso","tipo":"sitio_mineiro","x":3098,"z":1452,"w":60,"d":52,"plano":true,"mapa":2},
+      {"id":"cafezal_encosta","nome":"Cafezal da Meia-Encosta","tipo":"cafezal","x":3206,"z":1296,"w":58,"d":64,"mapa":2},
+      {"id":"posto_serra","nome":"Posto Boa Subida","tipo":"posto","x":2312,"z":2440,"w":100,"d":72,"plano":true,"grupo":"comboio"},
+      {"id":"borracharia_serra","nome":"Borracharia do Tonho","tipo":"borracharia","x":2256,"z":2756,"w":44,"d":42,"plano":true},
+      {"id":"motel_serra","nome":"Motel Luar da Serra","tipo":"motel","x":3466,"z":2328,"w":96,"d":64,"plano":true},
+      {"id":"mirante","nome":"Mirante do Breu","tipo":"mirante","x":2744,"z":1974,"w":40,"d":30,"plano":true},
+      {"id":"capela","nome":"Capela dos Caminhoneiros","tipo":"capela","x":2972,"z":2092,"w":34,"d":30,"plano":true},
+      {"id":"abrigo_serra","nome":"Abrigo da Serra","tipo":"bunker","x":3412,"z":1796,"w":38,"d":34,"plano":"solto"},
+      {"id":"repetidora","nome":"Estação repetidora","tipo":"repetidora","x":2476,"z":1812,"w":40,"d":36,"plano":"solto"},
+      {"id":"acampamento_mata","nome":"Acampamento da cachoeira","tipo":"acampamento","x":3222,"z":1794,"w":34,"d":28,"plano":"solto"},
+      {"id":"mirante_norte","nome":"Mirante da Pedra Grande","tipo":"mirante","x":3274,"z":1158,"w":34,"d":26,"plano":true},
+      {"id":"posto_rodoviario_serra","nome":"Posto Rodoviário da Serra","tipo":"posto_rodoviario","x":3369,"z":2330,"w":56,"d":44,"plano":true,"mapa":2},
+      {"id":"mateiro","nome":"Mateiro, Caça e Pesca","tipo":"caca_pesca","x":2208,"z":2629,"w":34,"d":32,"plano":true,"mapa":2},
+      {"id":"rancho_caca","nome":"Rancho abandonado","tipo":"rancho","x":2434,"z":1300,"w":36,"d":34,"plano":"solto"},
+      {"id":"madeireira","nome":"Madeireira Dois Machados","tipo":"madeireira","x":2690,"z":2712,"w":72,"d":58,"plano":"solto"},
+      {"id":"represa","nome":"Casa de bombas","tipo":"repetidora","x":3458,"z":2950,"w":30,"d":34,"plano":"solto"}
+    ] },
+  "suburbio": { "nome":"Subúrbio da linha do trem","macro":"litoral","renda":1,"tensao":127,"densidade":0.7,"descricao":"Quintal, vila, bar de esquina e trem parado. Úmido o ano inteiro.",
+    "inicios": [
+      {"id":"suburbio","nome":"Subúrbio da linha do trem","x":3950,"z":2860,"dificuldade":"difícil","descricao":"Casa de vila perto da estação. Tem comida por perto e tem barulho todas as noites."}
+    ],
+    "lugares": [
+      {"id":"base_da_tropa","nome":"Base da Tropa de Choque","tipo":"base_tropa","x":3756,"z":2570,"w":72,"d":64,"plano":true,"mapa":2}
+    ] },
+  "centro_porto": { "nome":"Centro e porto","macro":"litoral","renda":2,"tensao":127,"densidade":0.9,"descricao":"Sobrado antigo, camelódromo, contêiner e frigorífico. O melhor saque do litoral, com o pior cheiro.",
+    "inicios": [],
+    "lugares": [] },
+  "orla": { "nome":"Praia do Farol","macro":"litoral","renda":3,"tensao":127,"densidade":0.85,"descricao":"Prédio alto, calçadão e garagem alagada. A maresia mantém todo mundo de pé.",
+    "inicios": [
+      {"id":"praia_do_farol","nome":"Praia do Farol","x":5010,"z":3660,"dificuldade":"muito difícil","descricao":"Apartamento de frente para o mar. A água está em todo lugar, e eles gostam de água."}
+    ],
+    "lugares": [
+      {"id":"forte_da_ponta","nome":"Forte da Ponta","tipo":"forte","x":5524,"z":4122,"w":72,"d":58,"plano":true,"cota":5.4,"mapa":2},
+      {"id":"mirante_da_descida","nome":"Mirante da Descida","tipo":"mirante_br","x":4556,"z":7298,"w":30,"d":22,"plano":true,"cota":59,"mapa":2},
+      {"id":"vila_pescadores","nome":"Vila dos Pescadores","tipo":"vila_pescador","x":4930,"z":7100,"w":60,"d":64,"plano":true,"mapa":2}
+    ] },
+  "morro_da_alvorada": { "nome":"Morro da Alvorada","macro":"litoral","renda":0,"tensao":127,"densidade":0.6,"descricao":"Beco, escadaria e laje ligada na laje. Quem se organiza aqui em cima aguenta mais que qualquer um.",
+    "inicios": [
+      {"id":"morro_da_alvorada","nome":"Morro da Alvorada","x":4400,"z":1250,"dificuldade":"difícil","descricao":"Casa no meio do morro, com laje. A associação ainda se reúne. Eles sobem devagar, mas sobem."}
+    ],
+    "lugares": [] },
+  "rural": { "nome":"Sítios","macro":"serra","renda":0,"tensao":220,"densidade":0.15,"descricao":"Casa longe da estrada, galinheiro, horta e açude. Comida que se planta e silêncio que se escuta.",
+    "inicios": [
+      {"id":"sitio_da_serra","nome":"Sítio da Serra","x":2368,"z":3136,"dificuldade":"mais fácil","descricao":"Casa de sítio com fogão a lenha. Pouca gente, muito mato e neblina que chega sem avisar."}
+    ],
+    "lugares": [] },
+  "minas_vila": { "nome":"Arraial do Sino Quebrado","macro":"serra","renda":1,"tensao":127,"densidade":0.4,"descricao":"Vila de pedra e cal no alto da serra. A neblina da manhã acorda todos, e o sino chama os que ainda andam.",
+    "inicios": [
+      {"id":"arraial_do_sino","mapa":2,"nome":"Arraial do Sino Quebrado","x":2748,"z":1494,"dificuldade":"difícil","descricao":"Casa geminada numa ladeira de pedra. De manhã a neblina tapa a rua e acorda todo mundo; ao meio-dia ela some."}
+    ],
+    "lugares": [] },
+  "minas_mina": { "nome":"Mina da Serra Funda","macro":"serra","renda":0,"tensao":220,"densidade":0.12,"descricao":"Uma cava em degraus, uma barragem de lama e galerias velhas que passam por baixo da vila.",
+    "inicios": [],
+    "lugares": [] },
+  "minas_favela": { "nome":"Alto da Pedreira","macro":"serra","renda":0,"tensao":127,"densidade":0.45,"descricao":"Bairro que subiu na pedreira que deu a pedra da vila. Terraço, quintal e bica que não secou.",
+    "inicios": [],
+    "lugares": [] },
+  "garoa_centro": { "nome":"Centro da Garoa","macro":"serra","renda":2,"tensao":127,"densidade":0.8,"descricao":"Prédio encostado em prédio, garoa que não para e gente demais meio acordada. Aqui se anda por dentro: galeria, viaduto e metrô.",
+    "inicios": [
+      {"id":"centro_da_garoa","mapa":2,"nome":"Centro da Garoa","x":4400,"z":5600,"dificuldade":"muito difícil","descricao":"Um apartamento num prédio do centro. Lá fora garoa, e eles nunca dormem de todo. Ache o caminho coberto."}
+    ],
+    "lugares": [] },
+  "garoa_fabril": { "nome":"Baixada dos Apitos","macro":"serra","renda":1,"tensao":127,"densidade":0.5,"descricao":"Galpão de tijolo, vila operária e um pátio de trens parado na mesma hora em que a cidade parou.",
+    "inicios": [],
+    "lugares": [] },
+  "garoa_periferia": { "nome":"Jardim Nova Aurora","macro":"serra","renda":0,"tensao":127,"densidade":0.6,"descricao":"Bairro de tijolo dos dois lados de um córrego. Rua comprida, laje alta e comércio na rua de cima. Quando chove forte, o córrego sai.",
+    "inicios": [
+      {"id":"jardim_nova_aurora","mapa":2,"nome":"Jardim Nova Aurora","x":4236,"z":6520,"dificuldade":"difícil","descricao":"Sobrado de tijolo na rua do comércio. Tem de tudo por perto, e a garoa deixa todos eles meio acordados."}
+    ],
+    "lugares": [] }
+}

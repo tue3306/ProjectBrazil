@@ -1,0 +1,23 @@
+// Pista da fazenda (só no mapa 2): o segundo aeródromo. Duzentos metros de terra, um teco-teco que não voa, um tambor de gasolina de avião e a fila de quem esperava o próximo voo.
+// Os tambores da beira acendem de verdade (sim/lume_fogos.js): três acesos fazem as vezes de luz de pista (sim/aeroporto_pista.js › balizada).
+import { O, chaveNome as N, onda } from './obra.js';
+import { TAM } from '../../tabelas.js'; import { versaoDe } from '../../mapas.js';
+import { Lapis } from './aeroporto_lapis.js'; import { PISTA_ROCA as P, emRet } from './aeroporto_traco.js';
+/** Mato derrubado além das duas cabeceiras, para sobrar céu na subida. */
+const ROCADO = 62;
+export function pistaDaFazenda(o, l) {
+  if (versaoDe(o.ctx.dados) < 2) return; const L = new Lapis(o), s = o.sorteio, { x, z } = l;
+  for (let b = 0; b < TAM; b++) for (let a = 0; a < TAM; a++) { const X = o.x0 + a, Z = o.z0 + b; if (emRet([P.x0, P.z0, P.x1, P.z1], X, Z)) { const c = X - P.x0; o.chao(X, Z, onda(X / 5, Z / 17, 45) > 0.8 ? 'grama_seca' : (c > 5 && c < 9) || (c > 11 && c < 15) ? 'terra_vermelha' : 'terra'); o.marcar(X, Z, O.PISTA); } else if (emRet([P.x0 - 4, P.z0 - ROCADO, P.x1 + 4, P.z1 + ROCADO], X, Z) && o.o(X, Z) === O.LIVRE) o.marcar(X, Z, O.PATIO); }
+  // o que cresceu e o que caiu na terra batida: sai na pá, um por um
+  const nela = (t, a, b, r = 0) => L.por(t, P.x0 + a, P.z0 + b, 0, r, { pista: true }); nela('cupinzeiro', 7, 28); nela('cupinzeiro', 12, 57); nela('tronco', 5, 116); nela('cupinzeiro', 9, 143); nela('corpo_animal', 11, 171); nela('cupinzeiro', 4, 178);
+  for (const b of [6, 46, 126, 166, 194]) for (const a of [-2, P.x1 - P.x0 + 1]) L.por('tambor_fogo', P.x0 + a, P.z0 + b); for (let i = 0; i < 44; i++) L.por('capim', P.x0 - 3 + ((s.n() * 26) | 0), P.z0 + ((s.n() * 200) | 0), 0, (s.n() * 4) | 0);
+  if (!L.p.dentro(x + 32, z + 80)) { if (L.p.dentro(x + 33, z + 6)) L.lista(x, z, 0, [['biruta', 33, 6], ['placa_aviso', 32, 10, 3, { textoId: 'aeroporto.placa.roca' }]]); return; }
+  // a fila: mala, gente e fita no braço, até o portão que nunca abriu
+  L.lista(x, z, 0, [['mala_fechada', 32, 62, 0, { variante: 2 }], ['corpo', 32, 64], ['mochila_largada', 33, 67], ['mala_fechada', 32, 69, 1, { variante: 7 }], ['corpo', 33, 70, 0, { estado: 'podre' }], ['boneca_pano', 32, 73], ['mala_fechada', 33, 75, 0, { variante: 10 }], ['cadeira_rodas', 31, 77, 1], ['corpo', 32, 90, 0, { estado: 'podre' }], ['mala_aberta', 31, 88], ['sapato_perdido', 33, 92], ['roupa_espalhada', 32, 86], ['bilhete', 33, 65, 0, { textoId: 'aeroporto.bilhete.roca_fila' }]]); L.horda(x + 33, z + 68, 0, 6);
+  // o tambor de gasolina de avião: pouca, e com água no fundo
+  L.lista(x, z, 0, [['bomba_aviacao', 36, 119, 0, { tanque: 'gasolina_aviacao', reserva: 'fazenda', litros0: 48 }], ['tambor', 37, 119], ['tambor', 38, 119], ['tambor', 38, 118], ['pneus', 40, 119], ['bilhete', 38, 105, 0, { textoId: 'aeroporto.bilhete.roca_aviao' }], ['caixote', 46, 104], ['escada_mao', 47, 106], ['mancha_oleo', 41, 110], ['mancha_oleo', 40, 112], ['galinheiro', 50, 126, 0, { guardado: 'roca' }], ['caixa_dagua', 50, 131], ['varal', 37, 136], ['horta_canteiro', 42, 136], ['horta_canteiro', 43, 136], ['horta_canteiro', 44, 136]]);
+  // casa do piloto: sala com cozinha, quarto e banheiro, porta na frente e nos fundos
+  const c = { x: x + 37, z: z + 124, w: 12, d: 9 }; o.tirar(c.x, c.z, c.w, c.d); const base = Math.round(o.media(c.x, c.z, c.w, c.d) * 100) / 100; o.nivelar(c.x, c.z, c.w, c.d, base, 2); const pr = L.predio('casa_simples', N('Casa do piloto da fazenda'), c.x, c.z, c.w, c.d, base, { cobertura: 'telha', acab: 'azul_velho', regiao: l.regiao, renda: 1 }); if (!pr) return;
+  L.sala(pr, c.x, c.z, 7, 9, 0, 'sala', 'cimento_queimado'); L.sala(pr, c.x + 7, c.z, 5, 5, 0, 'quarto', 'cimento_queimado'); L.sala(pr, c.x + 7, c.z + 5, 5, 4, 0, 'banheiro', 'azulejo_piso'); L.porta(c.x, c.z + 4, 0, 3, 'porta_madeira'); L.porta(c.x + 3, c.z + 8, 0, 2, 'porta_madeira'); L.porta(c.x + 7, c.z + 2, 0, 3); L.porta(c.x + 7, c.z + 6, 0, 3); L.janela(c.x + 3, c.z, 0, 0); L.janela(c.x, c.z + 7, 0, 3); L.janela(c.x + 11, c.z + 2, 0, 1); L.janela(c.x + 11, c.z + 7, 0, 1, 'basculante');
+  L.lista(c.x, c.z, 0, [['bancada', 1, 0], ['helice_parede', 0, 1, 1, { peca: 'helice' }], ['prateleira_ferramenta', 5, 0], ['armario_aco', 6, 1, 3, { guardado: 'roca_casa' }], ['mesa', 2, 4], ['cadeira', 2, 5, 2], ['radio', 4, 3], ['bilhete', 3, 6, 0, { textoId: 'aeroporto.bilhete.roca_diario' }], ['fogao', 5, 8, 2], ['pia_cozinha', 6, 8, 2], ['armario_cozinha', 6, 7, 3], ['cama_solteiro', 10, 1], ['guarda_roupa', 8, 4, 2], ['criado_mudo', 11, 0], ['oratorio', 8, 0], ['vaso_sanitario', 11, 6, 3], ['pia_banheiro', 9, 8, 2], ['chuveiro', 11, 8]]); L.horda(x + 45, z + 88, 0, 4);
+}

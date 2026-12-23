@@ -1,0 +1,299 @@
+# id|nome|kg|litros|marcas separadas por vírgula, com :valor quando houver
+# --- comida seca
+feijao_cru_1kg|feijão carioca (1 kg)|1|1.25|comida,seco,precisa_cozinhar,base,proteina,kcal:3300,validade:540
+arroz_1kg|arroz (1 kg)|1|1.2|comida,seco,precisa_cozinhar,base,kcal:3600,validade:540
+macarrao|macarrão|0.5|1|comida,seco,precisa_cozinhar,base,kcal:1800,validade:540
+macarrao_ze_pressa|Macarrão Instantâneo Zé Pressa|0.08|0.3|comida,seco,base,kcal:380,validade:300
+farinha_mandioca|farinha de mandioca|0.5|0.7|comida,seco,base,kcal:1800,validade:360
+farinha_milho|flocão de milho|0.5|0.7|comida,seco,precisa_cozinhar,base,kcal:1800,validade:300
+goma_tapioca|goma de tapioca|0.5|0.5|comida,seco,precisa_cozinhar,base,kcal:1700,validade:120
+polvilho|polvilho|0.5|0.6|comida,seco,precisa_cozinhar,base,kcal:1750,validade:365
+canjica_seca|milho de canjica|0.5|0.6|comida,seco,precisa_cozinhar,base,kcal:1750,validade:400
+acucar|açúcar|1|1|comida,seco,tempero,kcal:3870,validade:900
+sal|sal|1|0.8|comida,seco,tempero,conserva,kcal:0,validade:9999
+cafe_po|café em pó|0.5|0.8|comida,seco,cafe,kcal:10,validade:365
+leite_po|leite em pó|0.4|0.7|comida,seco,proteina,kcal:2000,validade:365
+bolacha|bolacha de maisena|0.2|0.5|comida,seco,pronto,kcal:880,validade:240
+rapadura|rapadura|0.5|0.4|comida,seco,pronto,doce,kcal:1900,validade:700
+pacoca|paçoca de rolha|0.1|0.12|comida,seco,pronto,doce,kcal:500,validade:240
+oleo|óleo de soja|0.9|0.9|comida,gordura,kcal:7900,validade:365,combustivel_fraco
+tempero_caseiro|tempero caseiro|0.2|0.2|comida,tempero,kcal:60,validade:180
+# --- lata e pronto
+sardinha_lata|sardinha em lata|0.13|0.12|comida,lata,pronto,proteina,kcal:260,validade:1400
+milho_lata|milho em lata|0.3|0.3|comida,lata,pronto,legume,kcal:180,validade:1100
+feijoada_lata|feijoada em lata|0.43|0.42|comida,lata,pronto,proteina,kcal:560,validade:1100
+salsicha_lata|salsicha em lata|0.3|0.3|comida,lata,pronto,proteina,kcal:480,validade:1000
+leite_condensado|leite condensado|0.4|0.35|comida,lata,pronto,doce,kcal:1290,validade:700
+goiabada|goiabada|0.6|0.5|comida,pronto,doce,kcal:1700,validade:700
+charque|charque|0.5|0.5|comida,proteina,salgado,precisa_cozinhar,kcal:1250,validade:120
+salgadinho|Salgadinho Tranco|0.1|1|comida,pronto,kcal:520,validade:150
+# --- fresco
+pao_frances|pão francês|0.05|0.2|comida,pronto,base,kcal:140,validade:3
+pao_queijo|pão de queijo|0.05|0.1|comida,pronto,kcal:160,validade:4
+ovo|ovo|0.06|0.07|comida,fresco,precisa_cozinhar,proteina,kcal:80,validade:25
+carne_crua|carne crua|0.5|0.5|comida,fresco,precisa_cozinhar,proteina,carne,kcal:1100,validade:3
+frango_cru|frango cru|0.5|0.6|comida,fresco,precisa_cozinhar,proteina,carne,kcal:900,validade:3
+peixe_cru|peixe cru|0.5|0.6|comida,fresco,precisa_cozinhar,proteina,peixe,kcal:600,validade:2
+caranguejo|caranguejo|0.2|0.4|comida,fresco,precisa_cozinhar,proteina,peixe,kcal:120,validade:2
+carne_seca|carne seca no sol|0.3|0.4|comida,seco,proteina,salgado,kcal:900,validade:90
+peixe_salgado|peixe salgado|0.3|0.4|comida,seco,proteina,salgado,precisa_cozinhar,kcal:700,validade:120
+queijo|queijo|0.4|0.4|comida,fresco,pronto,proteina,gordura,kcal:1300,validade:20
+leite_fresco|leite fresco|1|1|comida,fresco,bebida,proteina,kcal:620,validade:3
+mandioca|mandioca mansa|0.6|0.7|comida,fresco,precisa_cozinhar,base,raiz,kcal:950,validade:8
+mandioca_brava|mandioca-brava|0.6|0.7|comida,fresco,toxico_cru,precisa_processar,raiz,kcal:900,validade:8
+batata|batata|0.2|0.25|comida,fresco,precisa_cozinhar,base,legume,kcal:150,validade:30
+abobora|abóbora|2|3|comida,fresco,precisa_cozinhar,legume,kcal:520,validade:60
+couve|couve|0.2|0.8|comida,fresco,legume,kcal:60,validade:5
+tomate|tomate|0.12|0.15|comida,fresco,pronto,legume,kcal:22,validade:8
+cebola|cebola|0.12|0.15|comida,fresco,tempero,legume,kcal:48,validade:40
+alho|alho|0.05|0.06|comida,fresco,tempero,kcal:70,validade:90
+milho_espiga|espiga de milho|0.3|0.5|comida,fresco,precisa_cozinhar,base,kcal:260,validade:6
+banana|banana|0.12|0.15|comida,fresco,pronto,fruta,kcal:105,validade:7
+manga|manga|0.3|0.35|comida,fresco,pronto,fruta,kcal:180,validade:8
+laranja|laranja|0.2|0.25|comida,fresco,pronto,fruta,agua:0.12,kcal:85,validade:25
+coco_verde|coco verde|1.4|2|comida,fresco,fruta,agua:0.4,precisa_abrir,kcal:140,validade:25
+pequi|pequi|0.1|0.12|comida,fresco,fruta,precisa_cozinhar,gordura,kcal:200,validade:6
+buriti_fruto|buriti|0.08|0.1|comida,fresco,pronto,fruta,kcal:110,validade:8
+cana|cana-de-açúcar|0.6|0.8|comida,fresco,pronto,doce,kcal:230,validade:15
+pimenta|pimenta|0.03|0.04|comida,fresco,tempero,kcal:8,validade:20
+erva_cidreira|erva-cidreira|0.05|0.2|comida,erva,cha,kcal:2,validade:10
+boldo|boldo|0.05|0.2|comida,erva,cha,kcal:2,validade:10
+# --- pratos
+arroz_feijao|prato de arroz e feijão|0.5|0.6|comida,prato,pronto,kcal:780,validade:2,prazer:3
+cuscuz|cuscuz|0.35|0.5|comida,prato,pronto,kcal:520,validade:2,prazer:2
+tapioca|tapioca|0.15|0.2|comida,prato,pronto,kcal:340,validade:1,prazer:3
+farofa|farofa|0.2|0.3|comida,prato,pronto,kcal:480,validade:6,prazer:2
+moqueca|moqueca|0.6|0.6|comida,prato,pronto,kcal:720,validade:2,prazer:4
+galinhada|galinhada|0.6|0.6|comida,prato,pronto,kcal:860,validade:2,prazer:4
+feijoada|feijoada|0.6|0.6|comida,prato,pronto,kcal:980,validade:3,prazer:5
+canjica|canjica|0.4|0.4|comida,prato,pronto,doce,kcal:460,validade:2,prazer:3
+caldo_mandioca|caldo de mandioca|0.5|0.5|comida,prato,pronto,kcal:430,validade:2,prazer:3,agua:0.3
+carne_assada|carne assada|0.4|0.4|comida,prato,pronto,proteina,kcal:980,validade:3,prazer:3
+peixe_assado|peixe assado|0.4|0.4|comida,prato,pronto,proteina,kcal:560,validade:2,prazer:3
+ovo_cozido|ovo cozido|0.05|0.06|comida,prato,pronto,proteina,kcal:78,validade:5,prazer:1
+legumes_cozidos|legumes cozidos|0.4|0.4|comida,prato,pronto,legume,kcal:220,validade:2,prazer:1
+sopa|sopa de sobras|0.5|0.5|comida,prato,pronto,kcal:320,validade:2,prazer:2,agua:0.3
+cafe_coado|café coado|0.2|0.2|bebida,prato,cafeina:0.6,agua:0.2,kcal:5,validade:1,prazer:3
+cha_cidreira|chá de cidreira|0.2|0.2|bebida,prato,agua:0.2,kcal:2,validade:1,calma:1,prazer:2
+cha_boldo|chá de boldo|0.2|0.2|bebida,prato,agua:0.2,kcal:2,validade:1,prazer:-1
+comida_podre|comida podre|0.3|0.3|podre,lixo,kcal:60
+comida_queimada|comida queimada|0.3|0.3|comida,pronto,kcal:120,prazer:-2,validade:20
+# --- bebidas e recipientes
+garrafa_pet|garrafa PET|0.04|2|recipiente_liquido:2,plastico,vazio
+garrafa_agua|garrafinha|0.02|0.5|recipiente_liquido:0.5,plastico,vazio
+garrafao_20l|galão de 20 litros|0.8|22|recipiente_liquido:20,plastico,vazio
+cantil|cantil|0.3|1|recipiente_liquido:1,metal
+garrafa_termica|garrafa térmica|0.6|1.3|recipiente_liquido:1,termica
+panela|panela|0.9|4|recipiente_liquido:3,cozinha,panela,metal,arma_leve
+panela_pressao|panela de pressão|2|6|recipiente_liquido:4,cozinha,panela,pressao,metal,arma:contusao
+balde|balde|0.6|10|recipiente_liquido:10,plastico
+lata_vazia|lata vazia|0.05|0.4|recipiente_liquido:0.35,lata_vazia,metal,lixo
+refrigerante|Refrigerante Cajuína Braba|0.35|0.35|bebida,pronto,agua:0.33,kcal:140,validade:300,prazer:2
+cerveja|Cerveja Boteco|0.35|0.35|bebida,pronto,alcool:0.5,agua:0.25,kcal:150,validade:240,prazer:2
+cachaca|Cachaça Três Tombos|0.9|0.75|bebida,alcool:4,desinfeta,inflamavel,kcal:1700,validade:9999
+agua_coco|água de coco|0.3|0.3|bebida,pronto,agua:0.3,kcal:55,validade:30,prazer:2
+# --- saúde
+bandagem|bandagem|0.05|0.1|curativo:0.7,limpo,medico
+atadura_suja|atadura suja|0.05|0.1|curativo:0.3,sujo,pano
+pano_limpo|pano limpo|0.05|0.1|curativo:0.4,limpo,pano
+gaze_esteril|gaze estéril|0.03|0.05|curativo:0.95,limpo,medico
+esparadrapo|esparadrapo|0.05|0.05|medico,fixa
+antisseptico|antisséptico|0.1|0.1|desinfeta,medico,usos:8
+alcool_70|álcool 70|0.5|0.5|desinfeta,medico,inflamavel,usos:20
+kit_sutura|kit de sutura|0.1|0.1|sutura,medico,usos:4
+tala|tala|0.3|0.6|imobiliza,medico
+analgesico|analgésico|0.02|0.03|remedio,dor,usos:10,medico
+antitermico|antitérmico|0.02|0.03|remedio,febre,usos:10,medico
+antibiotico|antibiótico|0.02|0.03|remedio,infeccao,usos:7,medico
+antialergico|antialérgico|0.02|0.03|remedio,alergia,usos:10,medico
+soro_oral|soro de reidratação|0.03|0.05|remedio,hidrata,usos:1,medico
+soro_antiofidico|soro antiveneno|0.1|0.1|remedio,veneno,usos:1,medico,raro
+vitamina|vitaminas|0.05|0.1|remedio,vitamina,usos:30,medico
+calmante|calmante|0.02|0.03|remedio,calma:2,usos:10,medico
+repelente|repelente|0.1|0.1|repelente,usos:15
+kit_primeiros|kit de primeiros socorros|0.8|2|recipiente:3,medico
+termometro|termômetro|0.02|0.03|ferramenta,medico,termometro
+mascara_pano|máscara de pano|0.02|0.05|veste:rosto,mascara:0.3
+mascara_pff2|máscara PFF2|0.02|0.08|veste:rosto,mascara:0.85
+luva_borracha|luvas de borracha|0.05|0.1|veste:maos,luva
+# --- armas brancas e ferramentas
+facao|facão|0.6|0.8|arma:corte,ferramenta,facao,metal
+faca_cozinha|faca de cozinha|0.15|0.2|arma:perfura,ferramenta,faca,cozinha,metal
+peixeira|peixeira|0.3|0.4|arma:perfura,ferramenta,faca,metal
+machado|machado|1.8|2.5|arma:corte,ferramenta,machado,metal,duas_maos
+machadinha|machadinha|0.8|1|arma:corte,ferramenta,machado,metal
+enxada|enxada|1.6|4|arma:corte,ferramenta,enxada,duas_maos
+pa|pá|1.8|4|arma:contusao,ferramenta,pa,duas_maos
+foice|foice|1.1|3|arma:corte,ferramenta,foice,duas_maos
+taco|taco de madeira|1|2|arma:contusao,duas_maos,madeira
+taco_pregos|taco com pregos|1.2|2.2|arma:perfura,duas_maos,madeira
+vergalhao|vergalhão|1.2|1|arma:contusao,metal,material
+cabo_vassoura|cabo de vassoura|0.4|1.5|arma:contusao,madeira,duas_maos
+lanca_improvisada|lança improvisada|0.7|2|arma:perfura,madeira,duas_maos
+martelo|martelo|0.7|0.8|arma:contusao,ferramenta,martelo,metal
+marreta|marreta|4|3|arma:contusao,ferramenta,marreta,duas_maos,metal
+pe_de_cabra|pé de cabra|1.8|1.2|arma:contusao,ferramenta,alavanca,metal
+chave_fenda|chave de fenda|0.15|0.15|arma:perfura,ferramenta,chave_fenda,metal
+chave_roda|chave de roda|1.5|1|arma:contusao,ferramenta,chave_roda,metal
+chave_inglesa|chave inglesa|0.8|0.5|arma:contusao,ferramenta,chave_inglesa,metal
+alicate|alicate|0.3|0.3|ferramenta,alicate,metal
+serrote|serrote|0.7|1.5|arma:corte,ferramenta,serrote,metal
+colher_pedreiro|colher de pedreiro|0.4|0.5|ferramenta,pedreiro,metal
+tesoura|tesoura|0.1|0.15|arma:perfura,ferramenta,tesoura,metal
+abridor_lata|abridor de lata|0.08|0.08|ferramenta,abre_lata,metal
+agulha_linha|agulha e linha|0.02|0.02|ferramenta,costura,usos:20
+kit_solda|ferro de solda|0.3|0.4|ferramenta,solda
+macaco_carro|macaco|3|3|ferramenta,macaco,metal
+vara_pesca|vara de pesca|0.5|2|ferramenta,pesca
+isqueiro|isqueiro|0.02|0.02|ferramenta,acende,usos:80
+fosforo|caixa de fósforos|0.02|0.03|ferramenta,acende,usos:40
+lanterna|lanterna|0.3|0.4|luz:14,pilhas:2,ferramenta
+radio_comunicador|rádio comunicador|0.3|0.4|radio,pilhas:2
+# --- armas de fogo
+revolver|revólver velho|0.9|0.8|arma:fogo,fogo:revolver,raro
+espingarda|espingarda de caça|3.2|5|arma:fogo,fogo:espingarda,duas_maos,raro
+garrucha|garrucha enferrujada|1.1|1.2|arma:fogo,fogo:espingarda,raro
+municao_revolver|munição de revólver|0.015|0.01|municao:revolver
+cartucho|cartucho de espingarda|0.04|0.03|municao:espingarda
+rojao|rojão|0.15|0.3|rojao,barulho,inflamavel
+coquetel|garrafa incendiária|0.8|0.8|arremesso,fogo_arma,inflamavel
+estilingue|estilingue|0.2|0.3|arma:estilingue
+# --- materiais
+tabua|tábua|1.5|4|material,madeira
+sarrafo|sarrafo|0.6|1.5|material,madeira
+lenha|lenha|1.5|3|material,madeira,queima:60
+tijolo|tijolo baiano|2.2|3|material,tijolo
+bloco_concreto|bloco de concreto|9|9|material,bloco
+cimento_saco|saco de cimento|10|7|material,cimento
+areia_saco|saco de areia|10|7|material,areia
+telha|telha|2|2|material,telha
+chapa_zinco|chapa de zinco|4|6|material,zinco,metal
+lona|lona|1.5|3|material,lona
+prego|pregos|0.005|0.002|material,prego,metal
+parafuso|parafusos|0.005|0.002|material,parafuso,metal
+arame|arame|0.3|0.2|material,arame,metal
+arame_farpado|arame farpado|1.5|2|material,farpado,metal
+corda|corda|0.6|0.8|material,corda
+barbante|barbante|0.05|0.05|material,barbante
+corrente|corrente|2|0.8|material,corrente,metal
+cadeado|cadeado|0.3|0.1|material,cadeado,metal
+fita_isolante|fita isolante|0.05|0.05|material,fita,usos:12
+fita_silver|fita larga|0.2|0.2|material,fita,usos:20
+cola|cola|0.1|0.1|material,cola,usos:10
+retalho|retalho|0.05|0.1|material,pano
+couro|couro|0.3|0.4|material,couro
+sucata_metal|sucata de metal|1|1|material,metal,sucata
+sucata_eletronica|sucata eletrônica|0.2|0.3|material,eletronica,sucata
+fio_cobre|fio de cobre|0.3|0.2|material,fio
+cano_pvc|cano de PVC|0.5|1.5|material,cano
+mangueira_gas|mangueira de gás|0.2|0.3|material,mangueira_gas
+mangueira|mangueira|0.8|2|material,mangueira
+vela_ignicao|vela de ignição|0.05|0.05|peca,ignicao
+disjuntor|disjuntor|0.1|0.1|material,disjuntor,eletronica
+transformador_tensao|transformador de tensão|3|3|material,transforma,eletronica
+lampada_led|lâmpada|0.1|0.3|material,lampada
+caco_vidro|cacos de vidro|0.1|0.1|material,caco,arma_leve
+saco_plastico|saco plástico|0.02|0.05|material,plastico
+papelao_item|papelão|0.2|1|material,papel,queima:5
+jornal|jornal velho|0.1|0.2|material,papel,queima:3,ler
+carvao|carvão|1|3|material,queima:90
+silica_pote|pote de sílica|0.3|0.4|seca
+adubo|adubo|1|1.2|adubo
+calcario|calcário|2|2|corrige_solo
+pilha|pilha|0.02|0.01|pilha
+bateria_carro|bateria de carro|12|8|bateria,peca
+pneu_item|pneu|9|50|peca,pneu,borracha
+peca_motor|peças de motor|4|4|peca,motor
+# --- combustível
+galao_gasolina|galão de combustível|0.7|11|recipiente_liquido:10,combustivel,plastico
+botijao_p13|botijão de gás|28|35|gas,metal
+alcool_combustivel|garrafa de etanol|0.8|1|combustivel_l:1,inflamavel
+# --- higiene
+sabao|sabão em barra|0.2|0.2|sabao,usos:30
+escova_dentes|escova e pasta de dentes|0.1|0.1|dente,usos:40
+papel_higienico|papel higiênico|0.1|1|papel,higiene,usos:20
+absorvente|absorventes|0.05|0.2|higiene,absorvente,usos:8,curativo:0.5
+coletor|coletor menstrual|0.03|0.05|higiene,absorvente
+agua_sanitaria|água sanitária|1|1|limpa,trata_agua,usos:40
+esfregao|esfregão|0.8|3|ferramenta,limpa_chao
+# --- roupa
+camiseta|camiseta|0.2|0.6|veste:tronco,roupa,calor:0.1,pano
+camisa_social|camisa|0.25|0.7|veste:tronco,roupa,calor:0.15,pano
+regata|regata|0.12|0.4|veste:tronco,roupa,calor:0.05,pano
+moletom|moletom|0.6|2|veste:casaco,roupa,calor:0.45,protege:0.08
+jaqueta_couro|jaqueta de couro|1.6|3|veste:casaco,roupa,calor:0.4,protege:0.35
+jaqueta_jeans|jaqueta jeans|0.9|2.2|veste:casaco,roupa,calor:0.35,protege:0.2
+capa_chuva|capa de chuva|0.4|1|veste:casaco,roupa,calor:0.1,seca_chuva:0.9
+capa_saco|capa de saco de lixo|0.1|0.3|veste:casaco,roupa,calor:0.05,seca_chuva:0.6
+colete_refletivo|colete refletivo|0.2|0.4|veste:casaco,roupa,calor:0.02,visivel
+jaleco|jaleco|0.3|0.8|veste:casaco,roupa,calor:0.1
+calca_jeans|calça jeans|0.6|1.2|veste:pernas,roupa,calor:0.2,protege:0.15,pano
+calca_moletom|calça de moletom|0.4|1.2|veste:pernas,roupa,calor:0.25,protege:0.05,pano
+bermuda|bermuda|0.25|0.6|veste:pernas,roupa,calor:0.06,pano
+saia|saia|0.25|0.6|veste:pernas,roupa,calor:0.06,pano
+vestido|vestido|0.3|0.8|veste:tronco,roupa,calor:0.08,pano
+chinelo|chinelo|0.3|1|veste:pes,roupa,calor:0
+tenis|tênis|0.7|3|veste:pes,roupa,calor:0.08,protege:0.1
+botina|botina|1.3|4|veste:pes,roupa,calor:0.12,protege:0.4
+galocha|galocha|1.4|5|veste:pes,roupa,calor:0.1,protege:0.3,impermeavel
+bone|boné|0.1|0.5|veste:cabeca,roupa,calor:0.03,sombra
+chapeu_palha|chapéu de palha|0.15|2|veste:cabeca,roupa,calor:0.02,sombra
+gorro|gorro|0.08|0.3|veste:cabeca,roupa,calor:0.15
+capacete_moto|capacete de moto|1.4|8|veste:cabeca,roupa,calor:0.2,protege:0.8
+capacete_obra|capacete de obra|0.4|4|veste:cabeca,roupa,calor:0.02,protege:0.55
+luva_couro|luvas de couro|0.2|0.4|veste:maos,roupa,calor:0.1,protege:0.4
+oculos|óculos|0.03|0.1|veste:olhos,oculos
+relogio|relógio de pulso|0.05|0.03|veste:pulso,relogio
+cobertor|cobertor|1.2|5|coberta:0.5,pano
+lencol|lençol|0.5|1.5|coberta:0.15,pano,material
+mosquiteiro|mosquiteiro|0.5|1.5|mosquiteiro
+# --- bolsas
+mochila|mochila|0.8|4|veste:costas,recipiente:22
+mochila_cargueira|mochila cargueira|2|8|veste:costas,recipiente:50
+mochila_escolar|mochila escolar|0.6|3|veste:costas,recipiente:16
+sacola|sacola de feira|0.1|0.5|bolsa_mao,recipiente:14
+sacola_plastica|sacolinha plástica|0.01|0.05|bolsa_mao,recipiente:6,plastico
+pochete|pochete|0.2|0.6|veste:cintura,recipiente:2.5
+cinto_ferramentas|cinto de ferramentas|0.7|1.2|veste:cintura,recipiente:5
+# --- leitura, lazer e história
+livro_culinaria|livro: Comida de Panela|0.5|0.8|livro,ensina:cozinha
+livro_primeiros|livro: Socorro em Casa|0.5|0.8|livro,ensina:primeiros_socorros
+livro_carpintaria|livro: Marcenaria sem Segredo|0.5|0.8|livro,ensina:carpintaria
+livro_alvenaria|livro: Levantando Parede|0.5|0.8|livro,ensina:alvenaria
+livro_eletrica|livro: Elétrica Residencial|0.5|0.8|livro,ensina:eletrica
+livro_hidraulica|livro: Água que Sobe|0.5|0.8|livro,ensina:hidraulica
+livro_mecanica|livro: Manual do Mecânico|0.6|0.9|livro,ensina:mecanica
+livro_agricultura|livro: Horta no Quintal|0.5|0.8|livro,ensina:agricultura
+livro_pesca|livro: Conversa de Pescador|0.4|0.6|livro,ensina:pesca
+livro_costura|livro: Corte e Costura|0.4|0.6|livro,ensina:costura
+romance|romance de banca|0.2|0.3|livro,lazer:2
+revista|revista velha|0.15|0.2|lazer:1,papel,queima:2
+domino|jogo de dominó|0.4|0.4|lazer:3,social
+baralho|baralho|0.1|0.1|lazer:2,social
+bola|bola de futebol|0.4|5|lazer:3,social
+violao|violão|1.6|14|lazer:4,social,musica,arma_leve
+terco|terço|0.02|0.02|rezar,memoria
+foto_familia|foto de família|0.01|0.02|memoria,papel
+caderno|caderno|0.2|0.3|caderno,papel
+caneta|caneta|0.01|0.01|escreve
+mapa_bairro|mapa do bairro|0.05|0.1|mapa,papel
+documento|documento|0.02|0.05|historia,papel
+chave|chave|0.02|0.02|chave
+dinheiro|notas de dinheiro|0.01|0.01|dinheiro,papel,queima:1
+celular|celular descarregado|0.2|0.1|eletronica,sucata
+brinquedo|brinquedo de criança|0.2|0.5|memoria
+cigarro|maço de cigarros|0.03|0.05|tabaco,usos:20
+fumo_corda|fumo de corda|0.1|0.1|tabaco,usos:12
+# --- sementes
+semente_mandioca|rama de mandioca|0.2|0.5|semente:mandioca
+semente_milho|sementes de milho|0.05|0.05|semente:milho
+semente_feijao|sementes de feijão|0.05|0.05|semente:feijao
+semente_abobora|sementes de abóbora|0.02|0.03|semente:abobora
+semente_couve|sementes de couve|0.01|0.02|semente:couve
+semente_tomate|sementes de tomate|0.01|0.02|semente:tomate
+muda_banana|muda de bananeira|1|3|semente:banana
+muda_cana|tolete de cana|0.4|0.6|semente:cana
+muda_erva|mudas de ervas|0.05|0.2|semente:ervas
+racao|ração|1|1.5|racao,seco
+milho_seco|milho seco|1|1.2|racao,comida,seco,precisa_cozinhar,base,kcal:3500,validade:365
+isca|minhocas|0.05|0.05|isca

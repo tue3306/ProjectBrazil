@@ -1,0 +1,42 @@
+// O que fica atrás do azulejo nas estações do metrô da Garoa: bilheteria, banheiros, posto do vigia, máquinas, depósito, copa, sala do chefe e a família que se mudou para lá.
+// Cada sala tem porta para o cais. Só entra onde não há porão de vizinho e a rua passa por cima com folga; onde não cabe, a sala não existe.
+import { chaveNome } from './obra.js';
+import { Sorteio, mistura } from '../../../core/sementes.js';
+const FUNDO = 5, FOLGA = 2.8;
+/** Pendurados: dividem a célula com o que está no chão. */
+const ALTO = new Set(['luz_fria', 'quadro', 'armario_aereo', 'oratorio']);
+/** u corre ao longo do cais, v vai da porta (0) ao fundo (4). Móvel: [tipo, u, v, costas]. costas: 0 fundo, 1 parede da esquerda no mapa, 2 cais, 3 parede da direita. Item: [tipo, u, v, quantos]. */
+const SALAS = {
+  bilheteria: { w: 8, tipo: 'recepcao', piso: 'ceramica_clara', acab: 'azul_velho', porta: 0, janelas: [2, 3, 4, 5], moveis: [['balcao', 2, 0, 2], ['balcao', 3, 0, 2], ['caixa_registradora', 4, 0, 2], ['balcao', 5, 0, 2], ['cadeira', 3, 1, 0], ['cadeira', 5, 2, 1], ['cedulas', 4, 1, 0], ['escrivaninha', 1, 4, 0], ['arquivo', 4, 4, 0], ['arquivo', 5, 4, 0], ['armario_aco', 7, 4, 3], ['lixeira', 7, 0, 3], ['quadro', 0, 2, 1], ['jornal_velho', 2, 2, 0], ['luz_fria', 4, 2, 0]], itens: [['caderno', 2, 3, 1], ['caneta', 3, 3, 2]] },
+  feminino: { w: 6, tipo: 'banheiro', piso: 'azulejo_piso', acab: 'azulejo_branco', porta: 1, moveis: [['vaso_sanitario', 0, 4, 0], ['vaso_sanitario', 2, 4, 0], ['vaso_sanitario', 4, 4, 0], ['pia_banheiro', 5, 1, 3], ['pia_banheiro', 5, 2, 3], ['lixeira', 0, 1, 1], ['balde_goteira', 3, 2, 0], ['mofo', 4, 3, 0], ['mala_aberta', 3, 0, 2], ['luz_fria', 2, 2, 0]], itens: [['papel_higienico', 1, 3, 1], ['sabao', 4, 1, 1]] },
+  masculino: { w: 6, tipo: 'banheiro', piso: 'azulejo_piso', acab: 'mofado', porta: 1, moveis: [['vaso_sanitario', 1, 4, 0], ['vaso_sanitario', 3, 4, 0], ['vaso_sanitario', 5, 4, 0], ['pia_banheiro', 0, 2, 1], ['pia_banheiro', 0, 3, 1], ['corpo', 4, 1, 1], ['poca_sangue', 3, 2, 0], ['vidro_quebrado', 1, 2, 0], ['mofo', 4, 3, 0], ['luz_fria', 2, 2, 0]], itens: [['agua_sanitaria', 5, 3, 1]] },
+  vigia: { w: 5, tipo: 'escritorio', piso: 'cimento_queimado', acab: 'verde_velho', porta: 2, janelas: [4], moveis: [['escrivaninha', 0, 4, 0], ['cadeira', 0, 3, 2], ['armario_aco', 3, 4, 0], ['armario_aco', 4, 4, 0], ['cama_solteiro', 0, 1, 1], ['quadro', 4, 2, 3], ['bilhete', 1, 3, 0, { textoId: 'garoa.bilhete_estacao_1' }], ['garrafas_vazias', 3, 2, 0], ['luz_fria', 2, 2, 0]], itens: [['radio_comunicador', 3, 1, 1], ['apito', 2, 3, 1], ['cassetete', 4, 1, 1]] },
+  maquinas: { w: 8, tipo: 'casa_maquinas', piso: 'cimento', acab: 'concreto', porta: 1, metal: true, moveis: [['quadro_forca', 0, 4, 0], ['quadro_forca', 2, 4, 0], ['gerador', 5, 4, 0], ['bomba_dagua', 6, 4, 0], ['bomba_dagua', 7, 4, 0], ['compressor', 7, 2, 3], ['bancada', 3, 0, 2], ['prateleira_ferramenta', 5, 0, 2], ['prateleira_ferramenta', 6, 0, 2], ['tambor', 7, 0, 2], ['mancha_oleo', 5, 2, 0], ['mancha_oleo', 3, 2, 0], ['balde_goteira', 6, 3, 0], ['luz_fria', 4, 2, 0]], itens: [['fio_cobre', 4, 3, 2], ['fita_isolante', 2, 2, 1], ['luva_borracha', 5, 1, 1]] },
+  deposito: { w: 7, tipo: 'deposito', piso: 'cimento', acab: 'reboco_cru', porta: 3, moveis: [['prateleira_galpao', 0, 4, 0], ['prateleira_galpao', 2, 4, 0], ['prateleira_galpao', 4, 4, 0], ['armario_aco', 6, 4, 0], ['caixa_papelao', 0, 1, 1], ['caixa_papelao', 0, 2, 1], ['caixote', 6, 1, 3], ['caixote', 6, 2, 3], ['cone', 5, 0, 0], ['cone', 4, 1, 0], ['carrinho_mao', 1, 2, 0], ['lixo_solto', 3, 2, 0], ['luz_fria', 3, 1, 0]], itens: [['extintor', 1, 0, 1], ['colete_refletivo', 2, 3, 1], ['pilha', 5, 3, 2]] },
+  copa: { w: 5, tipo: 'cozinha', piso: 'ceramica_clara', acab: 'amarelo_velho', porta: 4, moveis: [['pia_cozinha', 0, 4, 0], ['fogao', 1, 4, 0], ['geladeira', 2, 4, 0], ['botijao', 3, 4, 0], ['armario_aereo', 0, 4, 0], ['mesa', 0, 1, 1], ['cadeira', 1, 1, 3], ['armario_aco', 4, 4, 3], ['lixeira', 0, 0, 1], ['luz_fria', 2, 2, 0]], itens: [['cafe_po', 1, 3, 1], ['bolacha', 3, 2, 1]] },
+  chefe: { w: 6, tipo: 'escritorio', piso: 'taco', acab: 'branco_sujo', porta: 1, moveis: [['estante_livros', 0, 4, 0], ['estante_livros', 1, 4, 0], ['arquivo', 2, 4, 0], ['arquivo', 3, 4, 0], ['escrivaninha', 3, 2, 0], ['poltrona', 4, 3, 0], ['planta_vaso', 5, 4, 0], ['quadro', 5, 2, 3], ['lixeira', 5, 0, 3], ['luz_fria', 2, 2, 0]], itens: [['mapa_bairro', 2, 3, 1], ['lanterna', 5, 1, 1]] },
+  morada: { w: 9, tipo: 'barraco', piso: 'cimento_queimado', acab: 'bloco', porta: 4, moveis: [['colchao', 0, 3, 0], ['colchao', 2, 3, 0], ['colchao', 7, 3, 0], ['corpo_coberto', 8, 3, 0], ['oratorio', 4, 4, 0], ['mesa_plastico', 7, 0, 2], ['cadeira_plastico', 6, 0, 1], ['fogareiro', 8, 1, 3], ['caixote', 0, 1, 1], ['caixote', 0, 0, 1], ['balde_goteira', 1, 0, 0], ['boneca_pano', 3, 3, 0], ['triciclo', 5, 3, 1], ['mochila_largada', 1, 2, 0], ['roupa_espalhada', 2, 1, 0], ['roupa_espalhada', 6, 2, 0], ['garrafas_vazias', 3, 0, 0], ['lamparina_acesa', 5, 4, 0], ['bilhete', 4, 2, 0, { textoId: 'garoa.bilhete_estacao_2' }], ['vela_acesa', 6, 4, 0, { ligado: false }]], itens: [['cobertor', 1, 4, 1], ['fosforo', 7, 1, 1], ['sardinha_lata', 8, 2, 2], ['garrafa_agua', 1, 1, 1]] },
+};
+/** Ordem das salas em cada estação: [cais norte, cais sul]. */
+const PLANTA = { espigao: [['bilheteria', 'feminino', 'masculino', 'vigia', 'maquinas', 'deposito'], ['chefe', 'copa', 'morada', 'deposito', 'maquinas']], vale: [['bilheteria', 'vigia', 'feminino', 'masculino', 'maquinas'], ['copa', 'morada', 'deposito', 'chefe']] };
+
+/** Abre as salas de uma estação deste setor. e: { nome, id, x0, x1 }, y: altura do cais, bordas: [primeira linha do cais ao norte, última ao sul]. Devolve as colunas de porta, por linha do cais: "x,z". */
+export function salasDaEstacao(obra, e, y, bordas, base) {
+  const { planta: p, c0 } = obra, portas = new Set(), s = new Sorteio(mistura(base, 'salas_da_estacao', e.id)); if (!p.dentro(e.x0, bordas[0]) && !p.dentro(e.x0, bordas[1])) return portas;
+  for (const sul of [0, 1]) {
+    const cais = bordas[sul], Z = (v) => (sul ? cais + 1 + v : cais - 1 - v), fundo = sul ? 2 : 0; if (!p.dentro(e.x0, cais) || !p.dentro(e.x0, Z(FUNDO - 1))) continue;
+    const cabe = (x) => { for (let v = 0; v < FUNDO; v++) { const i = obra.i(x, Z(v)), f = obra.s.camadas[-1]; if (i < 0 || !(c0.altura[i] >= y + FOLGA) || (f && f.altura[i] === f.altura[i])) return false; } return true; };
+    let x = e.x0, pr = null; for (const nome of PLANTA[e.id][sul]) {
+      const q = SALAS[nome]; let n = 0, a = x; while (a + n < e.x1 && n < q.w) { if (cabe(a + n)) n++; else { a += n + 1; n = 0; pr = null; } } if (n < q.w) { x = Math.min(x, a); continue; }
+      if (!pr) pr = p.predio({ tipo: 'passagem', nome: chaveNome(e.nome), x0: a, z0: Math.min(Z(0), Z(FUNDO - 1)), x1: a, z1: Math.max(Z(0), Z(FUNDO - 1)) + 1, base: y + 3, pisos: 0, subsolos: 1, cobertura: 'nenhuma', acab: 'concreto', estado: 'saqueada', renda: 1, regiao: 'garoa_centro' });
+      const primeira = pr.x1 === a && pr.x0 === a; pr.x1 = a + q.w; p.sala(pr, a, pr.z0, q.w, FUNDO, -1, { tipo: q.tipo, piso: q.piso });
+      for (let v = 0; v < FUNDO; v++) for (let u = 0; u < q.w; u++) { p.parede(a + u, Z(v), -1, fundo, v === FUNDO - 1 ? 'parede' : 'nada', q.acab); if (u === q.w - 1) p.parede(a + u, Z(v), -1, 1, 'parede'); if (!u && primeira) p.parede(a, Z(v), -1, 3, 'parede'); }
+      // a parede de azulejo é do cais: porta e guichê abrem nela
+      const lado = sul ? 2 : 0; p.porta(a + q.porta, cais, -1, lado, q.metal ? 'porta_metal' : 'porta_madeira', { aberta: s.chance(0.35) }); portas.add(`${a + q.porta},${cais}`); for (const u of q.janelas || []) p.janela(a + u, cais, -1, lado, 'janela_grade', { quebrada: s.chance(0.7), guiche: true });
+      for (const [t, u, v, costas, ex] of q.moveis) { const m = obra.moveis[t]; if (!m) continue; const [w, d] = costas % 2 ? [m.tam[1], m.tam[0]] : m.tam, z = sul ? Z(v) : Z(v + d - 1), r = costas % 2 ? costas : costas ^ fundo; if (ALTO.has(t) || p.livre(a + u, z, w, d, -1)) p.objeto(t, a + u, z, -1, r, ex); }
+      for (const [t, u, v, qtd] of q.itens) { if (!obra.ctx.dados.itens[t] || !p.livre(a + u, Z(v), 1, 1, -1) || !s.chance(0.75)) continue; const o = p.objeto('item_chao', a + u, Z(v), -1, 0, { item: { id: '', tipo: t, qtd, cond: +s.entre(0.5, 0.95).toFixed(2), nasc: 0, umid: 0 }, dx: 0, dz: 0 }); if (o) o.item.id = `g${o.id}`; }
+      x = a + q.w;
+    }
+  }
+  return portas;
+}

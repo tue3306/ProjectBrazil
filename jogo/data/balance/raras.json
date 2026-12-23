@@ -1,0 +1,21 @@
+{
+ "moveis": ["guarda_roupa", "mala", "vestiario", "comoda", "corpo"],
+ "chance": 0.004,
+ "sobe": 0.0011,
+ "teto": 0.07,
+ "folga_dias": 1.5,
+ "pecas": {
+  "gibao_vaqueiro": {"peso": 1, "predios": ["curral", "casa_sitio", "casa_farinha"], "regioes": [], "efeitos": {"folego_gasto": 0.04}},
+  "chapeu_vaqueiro": {"peso": 0.6, "predios": ["bar", "feira_coberta", "casa_sitio", "restaurante"], "regioes": [], "efeitos": {"carisma": 0.14, "solidao": -0.1, "calor": -0.1}},
+  "capa_boiadeiro": {"peso": 1, "predios": ["casa_sitio", "curral", "hotel"], "regioes": ["serra_mata", "rural", "cerrado"], "efeitos": {"frio": -0.25, "sono_qualidade": 0.08, "velocidade_correr": -0.05}},
+  "casaco_general": {"peso": 1, "predios": ["ministerio", "palacio", "mansao", "clube"], "regioes": [], "efeitos": {"comando": 0.2, "carisma": 0.06, "barulho": 0.05}},
+  "avental_acougueiro": {"peso": 1, "predios": ["frigorifico", "mercadinho", "feira_coberta"], "regioes": [], "efeitos": {"medo_sangue": -0.5, "golpe": 0.05}},
+  "macacao_mergulho": {"peso": 1, "predios": ["estaleiro", "palafita", "armazem", "quiosque_praia"], "regioes": [], "efeitos": {"frio": -0.2, "barulho": -0.06, "calor": 0.12}},
+  "coturno_antigo": {"peso": 0.3, "predios": ["delegacia", "sobrado", "casa_media", "hotel"], "regioes": [], "efeitos": {"queda": -0.15, "escalar": 0.1, "barulho": 0.05}},
+  "camisa_bordada": {"peso": 0.4, "predios": ["sobrado_colonial", "palafita", "casa_simples"], "regioes": [], "efeitos": {"carisma": 0.16, "solidao": -0.08, "tristeza": -0.08}},
+  "luva_alta_tensao": {"peso": 1, "predios": ["galpao", "estacao_trem", "deposito_construcao"], "regioes": [], "efeitos": {"soltar": 0.1, "fabricar_erro": 0.05}},
+  "mascara_gas": {"peso": 1, "predios": ["bunker", "ministerio", "hospital", "estacao_trem"], "regioes": [], "efeitos": {"visao": -0.1, "percepcao": -0.05, "folego_recupera": -0.05}},
+  "jamaxim": {"peso": 1, "predios": ["casa_farinha", "casa_sitio", "feira_coberta", "palafita"], "regioes": [], "efeitos": {"carga": 0.12, "folego_gasto": -0.03}},
+  "calca_retalhos": {"peso": 0.25, "predios": ["casa_simples", "barraco", "casa_morro", "associacao"], "regioes": [], "efeitos": {"panico": -0.1, "solidao": -0.1}}
+ }
+}

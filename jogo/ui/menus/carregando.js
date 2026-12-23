@@ -1,0 +1,14 @@
+// Espera: a sala da vela ao fundo, o nome, uma frase que serve para sobreviver e um pavio que queima. Aparece antes dos textos chegarem, então tem reserva escrita aqui.
+import { frases, temTexto } from '../../core/texto.js'; import { el, tt, escrever, botao, estilo } from '../pecas.js'; import { nomeDoJogo } from './letreiro.js';
+const FASES = { dados: 'Abrindo as gavetas', visual: 'Acendendo as luzes que ainda acendem', mundo: 'Levantando as ruas' };
+export class Carregando {
+  constructor() { this.frase = el('p.espera-dica'); this.fase = el('p.espera-fase'); this.cheio = el('i'); this.brasa = el('b'); this.barra = el('div.espera-barra', { role: 'progressbar', 'aria-label': 'Carregando', 'aria-valuemin': 0, 'aria-valuemax': 100 }, this.cheio, this.brasa); this.fundo = el('div.espera-fundo', { 'aria-hidden': 'true' }); this.no = el('div.espera', { role: 'status', 'aria-live': 'polite', hidden: true }, this.fundo, el('div.espera-meio', nomeDoJogo(120), this.frase, this.barra, this.fase, (this.saida = el('div.espera-saida', { hidden: true }, botao(tt('tela.espera.recarregar', 'Abrir de novo'), () => location.reload()))))); this.t = 0; this.parte = 0; this.alvo = 0; this.muda = 0; this.i = -1; }
+  mostrar(fase, parte) { clearTimeout(this.saindo); this.no.classList.remove('saindo'); if (this.no.hidden) { this.no.hidden = false; this.t = 0; this.parte = 0; this.muda = 0; this.fundo.style.backgroundImage = `url(/assets/menus/espera_${fase === 'mundo' ? 'janela' : 'sala'}.webp)`; } this.saida.hidden = true; this.alvo = Math.max(0, Math.min(1, parte || 0)); if (this.parte > this.alvo) this.parte = this.alvo; escrever(this.fase, tt(`tela.espera.${fase}`, FASES[fase] || '')); if (!this.muda) this.#outraFrase(); this.#encher(Math.max(this.parte, this.alvo * 0.8)); }
+  #encher(p) { estilo(this.barra, '--parte', p.toFixed(3)); this.barra.setAttribute('aria-valuenow', Math.round(p * 100)); }
+  #outraFrase() { if (!temTexto('tela.espera.uteis')) return; this.muda = 7; const l = frases('tela.espera.uteis'); let i; do i = Math.floor(Math.random() * l.length); while (l.length > 1 && i === this.i); this.i = i; escrever(this.frase, l[i]); }
+  falhou() { this.no.hidden = false; this.saida.hidden = false; }
+  esconder() { clearTimeout(this.saindo); this.no.classList.remove('saindo'); this.no.hidden = true; }
+  /** O mundo e as folhas da tela aparecem por baixo, já pintados, e a espera some por cima deles. */
+  revelar() { if (this.no.hidden) return; requestAnimationFrame(() => requestAnimationFrame(() => { if (this.no.hidden) return; this.no.classList.add('saindo'); this.saindo = setTimeout(() => this.esconder(), 650); })); }
+  quadro(dt) { if (this.no.hidden) return; this.t += dt; this.parte += (this.alvo + (1 - this.alvo) * 0.5 * (1 - Math.exp(-this.t / 6)) - this.parte) * Math.min(1, dt * 3); this.#encher(this.parte); if ((this.muda -= dt) <= 0) this.#outraFrase(); }
+}

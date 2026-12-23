@@ -1,0 +1,20 @@
+// O cerco: partida curta contra ondas que crescem, até a última onda ou até a morte.
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { bairro, rodar, anotar, semFalhas } from './apoio_ameaca.js';
+const partida = async (semente, ondas = 3) => { const s = await bairro({ semente, umidade: 0.9 }); s.opcoes.modo = 'cerco'; const c = s.populacao.cerco; c.B = { ...c.B, ondas }; c.comecar(); return s; };
+/** Um jogador que briga de facão: a cada golpe acerta quem está mais perto, até 1,6 m. */
+const lutar = (s) => { const j = s.jogador; let perto = null, d = 1.6; for (const z of s.serenados.lista) if (z.vivo && z.k === j.k) { const q = Math.hypot(z.x - j.x, z.z - j.z); if (q < d) { d = q; perto = z; } } if (perto) s.serenados.ferir(perto, { parte: 'cabeca', dano: 40, tipo: 'corte', dx: 0, dz: 1, de: j }); };
+test('CM-063: três ondas até a vitória: crescem, vêm de fora da vista, dão folga e prêmio, e o resultado confere', async () => {
+  const s = await partida('cerco'), j = s.jogador, l = anotar(s, 'cerco:onda', 'cerco:folga', 'cerco:fim', 'serenado:criado'); s.saude.ferir = () => null; s.combate.derrubar = () => null; assert.ok(j.maos.dir, 'arma na mão'); const comeco = s.populacao.cerco.estado(); assert.equal(comeco.onda, 0); assert.ok(comeco.proxima_s > 0 && comeco.proxima_s <= 60, 'pronto para lutar em menos de um minuto'); const vistos = new Set(s.serenados.lista.map((z) => z.id)); let maisPerto = 99, t = 0; const itens = s.itens.contar ? null : 0; void itens;
+  while (!s.populacao.cerco.fim && t < 1500) { rodar(s, 0.5, 0.05); t += 0.5; lutar(s); for (const z of s.serenados.lista) if (z.cerco && !vistos.has(z.id)) { vistos.add(z.id); maisPerto = Math.min(maisPerto, Math.hypot(z.x - j.x, z.z - j.z)); } }
+  const e = s.populacao.cerco.estado(), q = l['cerco:onda'].map((o) => o.quantos); console.log('ondas de', q.join(', '), '| nasceu mais perto a', maisPerto.toFixed(0), 'm |', JSON.stringify(e)); assert.equal(q.length, 3); assert.ok(q[0] < q[1] && q[1] < q[2]); assert.equal(l['cerco:folga'].length, 2); assert.equal(l['cerco:fim'].length, 1); assert.equal(e.fim.venceu, true); assert.equal(e.fim.ondas, 3); assert.ok(e.fim.abates >= q[0] + q[1] + q[2] && e.fim.tempo_s > 30 && l['cerco:fim'][0].texto); assert.ok(maisPerto > 18); semFalhas(s, 'populacao', 'serenados');
+});
+test('CM-063: morrer acaba o cerco; salvar no meio e carregar continua na mesma onda', async () => {
+  const s = await partida('cerco2'); s.saude.ferir = () => null; s.combate.derrubar = () => null; const l = anotar(s, 'cerco:fim'); while (s.populacao.cerco.onda < 1) rodar(s, 0.5, 0.05); rodar(s, 6, 0.05); const antes = s.populacao.cerco.estado(), d = JSON.parse(JSON.stringify(s.populacao.salvar())); s.populacao.carregar(d); assert.deepEqual(s.populacao.cerco.estado().onda, antes.onda); assert.equal(s.populacao.cerco.estado().abates, antes.abates); rodar(s, 1, 0.05); assert.equal(s.populacao.cerco.estado().faltam, antes.faltam); s.jogador.vivo = false; s.eventos.emitir('jogador:morreu', { causa: 'mordida' }); assert.equal(l['cerco:fim'].length, 1); assert.equal(l['cerco:fim'][0].venceu, false); rodar(s, 5, 0.05); assert.equal(l['cerco:fim'].length, 1);
+});
+test('um serenado preso longe não segura a onda para sempre: sai e outro entra no lugar', async () => {
+  const s = await partida('preso', 1); s.saude.ferir = () => null; s.combate.derrubar = () => null; const j = s.jogador, L = s.serenados.lista; while (s.populacao.cerco.onda < 1 || s.populacao.cerco.fila) rodar(s, 0.5, 0.05);
+  const z = L.filter((q) => q.vivo && q.cerco).sort((a, b) => Math.hypot(b.x - j.x, b.z - j.z) - Math.hypot(a.x - j.x, a.z - j.z))[0], x = z.x, y = z.z; let t = 0; while (!s.populacao.cerco.fim && t < 260) { if (z.vivo && z.cerco) { z.x = x; z.z = y; } rodar(s, 0.5, 0.05); t += 0.5; lutar(s); }
+  assert.equal(z.cerco, false, 'o preso saiu'); assert.equal(s.populacao.cerco.fim?.venceu, true, 'a onda acabou'); semFalhas(s);
+});
+test('sem a opção, o cerco não existe', async () => { const s = await bairro({ semente: 'x' }); rodar(s, 5, 0.1); assert.equal(s.populacao.cerco.estado(), null); });

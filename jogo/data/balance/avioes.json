@@ -1,0 +1,41 @@
+{
+  "notas": "Aviões pequenos: medidas, voo, peças, combustível e risco. Unidades no nome: _m metros, _ms metros por segundo, _s segundos da simulação, _l litros, _kg quilos, _rad radianos. O resto vai de 0 a 1.",
+  "modelos": {
+    "tecoteco": { "nome": "aviao.modelo.tecoteco", "comp_m": 8, "enverga_m": 11, "largo_m": 1.2, "alto_m": 2.4, "asa_y_m": 1.9, "asa_z_m": 0.7, "eixo_m": 1.1, "helice": true, "classe": "tecoteco",
+      "combustivel": "gasolina_aviacao", "tanque_l": 60, "consumo_l_min": 3.6, "massa_kg": 620, "carga_kg": 170,
+      "empuxo_ms2": 3.1, "arrasto": 0.00128, "induzido_ms2": 0.42, "estol_ms": 21, "decola_ms": 25, "cruzeiro_ms": 40, "maximo_ms": 56, "sobe_rad": 0.2, "desce_rad": 0.3, "rola_rad": 0.82, "vira": 1.45, "teto_m": 170, "pista_m": 260,
+      "pecas": ["motor", "helice", "pneu", "bateria", "comando"], "som_m": 210 },
+    "jatinho": { "nome": "aviao.modelo.jatinho", "comp_m": 15, "enverga_m": 14, "largo_m": 1.9, "alto_m": 4.4, "asa_y_m": 0.9, "asa_z_m": -0.8, "eixo_m": 1.7, "helice": false, "classe": "jatinho",
+      "combustivel": "querosene", "tanque_l": 900, "consumo_l_min": 95, "massa_kg": 5200, "carga_kg": 700,
+      "empuxo_ms2": 3.6, "arrasto": 0.00052, "induzido_ms2": 0.5, "estol_ms": 34, "decola_ms": 42, "cruzeiro_ms": 62, "maximo_ms": 82, "sobe_rad": 0.24, "desce_rad": 0.26, "rola_rad": 0.7, "vira": 1.25, "teto_m": 240, "pista_m": 620,
+      "pecas": ["motor", "pneu", "bateria", "comando"], "som_m": 340 }
+  },
+  "lugares": [
+    { "id": "teco_a", "modelo": "tecoteco", "x": 939.5, "z": 5391, "ang": 1.5708, "pintura": 0, "defeitos": 3, "chave": "escola", "combustivel_l": 4, "agua": 0.5 },
+    { "id": "teco_b", "modelo": "tecoteco", "x": 939.5, "z": 5457, "ang": 1.5708, "pintura": 2, "defeitos": 4, "chave": "dono", "combustivel_l": 9, "agua": 0.75 },
+    { "id": "jatinho", "modelo": "jatinho", "x": 941, "z": 5435, "ang": 1.5708, "pintura": 0, "defeitos": 4, "chave": "doutor", "combustivel_l": 60, "agua": 0.35 },
+    { "id": "teco_c", "modelo": "tecoteco", "x": 1961, "z": 1200, "ang": -1.5708, "pintura": 3, "defeitos": 4, "chave": "roca", "combustivel_l": 0, "agua": 0.2 }
+  ],
+  "voo": {
+    "gravidade": 9.8, "motor_taxa": 1.1, "manete_s": 0.55, "manete_minima": 0.12, "roda_atrito": 0.35, "freio_ms2": 3.4, "chao_vira": 0.55, "chao_vira_ms": 9, "rola_taxa": 1.9, "nariz_taxa": 1.5,
+    "estol_avisa": 1.1, "estol_nariz_rad": -0.62, "estol_sai": 1.12, "toque_bom_ms": 2.1, "toque_duro_ms": 4.4, "toque_mata_ms": 9, "toque_mao": 1.5, "asa_no_chao_rad": 0.34, "vento_ms": 9, "rajada_ms": 4, "tremor": 0.34, "noite_tremor": 0.3, "sem_mao": 0.62,
+    "voa_acima_m": 2.5, "olha_m": 45, "batida_quebra_ms": 7, "asa_encosta": 0.18, "batida_mata_ms": 24
+  },
+  "pisos": { "asfalto": [0.3, 0], "cimento": [0.3, 0], "liso": [0.35, 0], "terra": [0.75, 0.25], "grama": [1.0, 0.4], "areia": [1.7, 0.45], "mole": [2.6, 0.9], "agua": [9, 1] },
+  "panes": { "motor_de": 0.55, "motor_por_min": 1.6, "comando_de": 0.5, "comando_por_min": 1.1, "agua_por_min": 5, "agua_perdoa": 0.06, "trava_s": [0.7, 2.2], "engasga_s": [0.6, 2.4], "religa_s": 2.6 },
+  "desgaste": { "motor_por_min": 0.006, "pneu_toque": 0.03, "pneu_ruim": 0.18, "bateria_partida": 0.2, "bateria_motor_min": 0.12, "helice_corpo": 0.1, "helice_coisa": 0.5 },
+  "dano": { "corpo_a_corpo_ms": 5, "helice_m": 1.3, "helice_giro": 0.25, "helice_dano": 5, "asa_dano_ms": 0.16, "freia_corpo": 0.97, "pneu_corpo": 0.02, "apanha_comando": 0.012, "apanha_pega": 0.22, "fere_de_ms": 7, "fere_por_ms": 0.045, "mata_de_ms": 24 },
+  "oficina": { "olhar_s": 14, "tempo_nivel": 0.06, "experiencia": 2.2, "erra_nivel": 0.09, "arromba_s": 16, "arromba_m": 30, "direta_s": 26, "direta_chance": 0.42, "direta_nivel": 0.09, "direta_gasta": 0.06,
+    "pecas": {
+      "motor": { "item": { "tecoteco": "cilindro_aviao", "jatinho": "palheta_turbina" }, "ferramentas": ["chave_inglesa"], "segundos": 75, "nivel": 3, "remenda": { "com": { "selante_aviao": 2, "oleo_motor": 1 }, "ate": 0.6, "ganho": 0.32, "segundos": 48 } },
+      "helice": { "item": { "tecoteco": "helice_aviao" }, "ferramentas": ["chave_inglesa"], "segundos": 46, "nivel": 2, "remenda": { "com": { "selante_aviao": 2 }, "ate": 0.5, "ganho": 0.25, "segundos": 40 } },
+      "pneu": { "item": { "tecoteco": "pneu_aviao", "jatinho": "pneu_aviao" }, "ferramentas": ["chave_roda"], "segundos": 34, "nivel": 1, "remenda": { "com": { "remendo_pneu": 1 }, "ate": 0.6, "ganho": 0.35, "segundos": 26 } },
+      "bateria": { "item": { "tecoteco": "bateria_aviao", "jatinho": "bateria_aviao" }, "ferramentas": ["chave_inglesa"], "segundos": 14, "nivel": 0 },
+      "comando": { "item": { "tecoteco": "cabo_comando", "jatinho": "cabo_comando" }, "ferramentas": ["chave_fenda"], "segundos": 58, "nivel": 2, "remenda": { "com": { "arame": 2, "fita_isolante": 2 }, "ate": 0.55, "ganho": 0.3, "segundos": 36 } }
+    } },
+  "combustivel": { "reserva_l": { "gasolina_aviacao": [110, 170], "querosene": [900, 1300] }, "agua_bomba": [0.12, 0.3], "manivela_l_s": 0.9, "forca_l_s": 4, "manivela_m": 38, "forca_m": 55, "mangueira_m": 46, "mangueira_manivela_l_s": 6, "mangueira_forca_l_s": 30, "despeja_l_s": 1.6, "filtra": 0.92, "drena_s": 11, "drena_tira": 0.55, "drena_l": 1.2, "fonte_s": 20, "fonte_l": 1.5, "fonte_m": 55, "fonte_alcance_m": 14, "fonte_carga": 0.9, "chupeta_s": 26, "chupeta_carga": 0.45, "chupeta_alcance_m": 7 },
+  "do_alto": { "de_m": 12, "base_m": 70, "por_m": 2.6, "max_m": 380, "noite_corta": 0.8, "neblina_corta": 0.7 },
+  "vista": { "chao_m": 22, "alto_m": 52, "cheia_alto_m": 45, "cheia_ms": 40, "adiante_s": 0.42 },
+  "partida": { "segundos": 4.2, "base": 0.3, "motor": 0.5, "papeis": 0.08, "mao": 0.12, "agua": 0.6, "errado": 0.9, "carga_min": 0.12, "comb_min_l": 0.6, "sabe_min": 15, "marcha_lenta": 0.24 },
+  "porao": { "chama_m": 9, "lugares": { "tecoteco": 1, "jatinho": 5 }, "carga_vol_l": { "tecoteco": 160, "jatinho": 900 }, "solta_alto_m": 6, "solta_espalha_m": 5, "solta_quebra": 0.55, "amigo_m": 48, "amigo_rep_kg": 0.008, "amigo_rep_max": 0.1 }
+}

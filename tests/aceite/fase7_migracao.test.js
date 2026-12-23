@@ -1,0 +1,13 @@
+// Fase 7 e seção 10.3: migração por som, e ninguém nasce do nada.
+import test from 'node:test';
+import { assert, noMapa, rodar, setoresPorRegiao, n1, pct, MINUTO_POR_PASSO, TAM, semDefeitos } from './apoio_6_8.js';
+const regioes = setoresPorRegiao(), viz = ([x, z]) => regioes.suburbio.filter(([a, b]) => Math.abs(a - x) <= 2 && Math.abs(b - z) <= 2).length; const [SX, SZ] = [...regioes.suburbio].sort((a, b) => viz(b) - viz(a))[0];
+const total = (sim) => { let n = 0; for (let bz = 0; bz < 128; bz++) for (let bx = 0; bx < 192; bx++) n += sim.populacao.noBloco(bx, bz); return n; };
+const emVolta = (sim, x, z, raio) => { let n = 0; for (let bz = Math.floor((z - raio) / 32); bz <= (z + raio) / 32; bz++) for (let bx = Math.floor((x - raio) / 32); bx <= (x + raio) / 32; bx++) n += sim.populacao.noBloco(bx, bz); return n; };
+const novo = (semente) => noMapa({ semente, lugar: { x: SX * TAM + 64.5, z: SZ * TAM + 64.5, k: 0 }, opcoes: { ...MINUTO_POR_PASSO, mes: 6 } });
+test('há infectados no mapa, e no subúrbio úmido mais que no cerrado', async () => { const sim = await novo('m1'); const t = total(sim); assert.ok(t > 500, `esperava população de infectados espalhada pelo mapa; a soma de todos os blocos deu ${t}`); const den = (l) => l.reduce((a, [x, z]) => a + emVolta(sim, x * TAM + 64, z * TAM + 64, 40), 0) / l.length; const s = den(regioes.suburbio), c = den(regioes.cerrado); assert.ok(s > c * 2, `esperava o subúrbio bem mais cheio que o cerrado; veio ${n1(s)} contra ${n1(c)} por setor`); });
+test('em 5 dias ninguém aparece do nada: reposição só por migração', async () => { const sim = await novo('m2'); const a = total(sim); assert.ok(a > 0, 'não há infectado nenhum'); rodar(sim, 0.25 * 1440 * 5, 0.25); const b = total(sim); assert.ok(b <= a * 1.02, `a soma do mapa cresceu de ${a} para ${b}`); assert.ok(b >= a * 0.9, `a soma do mapa caiu de ${a} para ${b} sem ninguém lutar`); semDefeitos(sim, 'depois de 5 dias'); });
+test('barulho grande puxa quem está longe', async () => {
+  const medir = async (barulho) => { const sim = await novo('m3'), j = sim.jogador; const x = j.x + 60, z = j.z; rodar(sim, 0.25 * 60 * 12, 0.25); const antes = emVolta(sim, x, z, 48); for (let n = 0; n < 240; n++) { if (barulho && n % 2 === 0) sim.som.emitir({ tipo: 'alarme', x, z, k: 0 }); sim.passo(0.25); } return { antes, depois: emVolta(sim, x, z, 48) }; };
+  const com = await medir(true), sem = await medir(false); assert.ok(com.antes > 0, 'não há infectado perto do barulho para medir'); assert.ok(com.depois > sem.depois * 1.2 && com.depois > com.antes, `4 horas de alarme de carro (90 m) tinham de encher a rua: com alarme foi de ${com.antes} a ${com.depois}; sem alarme, de ${sem.antes} a ${sem.depois}`);
+});

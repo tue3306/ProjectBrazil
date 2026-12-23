@@ -1,0 +1,137 @@
+{
+ "furtividade": {
+  "nome": "pessoa.hab.furtividade",
+  "texto": "pessoa.hab.furtividade.texto",
+  "grupo": "corpo",
+  "max_video": 0
+ },
+ "corrida": {
+  "nome": "pessoa.hab.corrida",
+  "texto": "pessoa.hab.corrida.texto",
+  "grupo": "corpo",
+  "max_video": 0
+ },
+ "escalada": {
+  "nome": "pessoa.hab.escalada",
+  "texto": "pessoa.hab.escalada.texto",
+  "grupo": "corpo"
+ },
+ "corte": {
+  "nome": "pessoa.hab.corte",
+  "texto": "pessoa.hab.corte.texto",
+  "grupo": "luta"
+ },
+ "contusao": {
+  "nome": "pessoa.hab.contusao",
+  "texto": "pessoa.hab.contusao.texto",
+  "grupo": "luta"
+ },
+ "perfuracao": {
+  "nome": "pessoa.hab.perfuracao",
+  "texto": "pessoa.hab.perfuracao.texto",
+  "grupo": "luta"
+ },
+ "desarmado": {
+  "nome": "pessoa.hab.desarmado",
+  "texto": "pessoa.hab.desarmado.texto",
+  "grupo": "luta"
+ },
+ "pontaria": {
+  "nome": "pessoa.hab.pontaria",
+  "texto": "pessoa.hab.pontaria.texto",
+  "grupo": "luta"
+ },
+ "primeiros_socorros": {
+  "nome": "pessoa.hab.primeiros_socorros",
+  "texto": "pessoa.hab.primeiros_socorros.texto",
+  "grupo": "cuidado",
+  "livro": "livro_primeiros"
+ },
+ "cozinha": {
+  "nome": "pessoa.hab.cozinha",
+  "texto": "pessoa.hab.cozinha.texto",
+  "grupo": "cuidado",
+  "livro": "livro_culinaria"
+ },
+ "conservacao": {
+  "nome": "pessoa.hab.conservacao",
+  "texto": "pessoa.hab.conservacao.texto",
+  "grupo": "cuidado",
+  "livro": "livro_culinaria"
+ },
+ "costura": {
+  "nome": "pessoa.hab.costura",
+  "texto": "pessoa.hab.costura.texto",
+  "grupo": "cuidado",
+  "livro": "livro_costura"
+ },
+ "agricultura": {
+  "nome": "pessoa.hab.agricultura",
+  "texto": "pessoa.hab.agricultura.texto",
+  "grupo": "terra",
+  "livro": "livro_agricultura"
+ },
+ "pesca": {
+  "nome": "pessoa.hab.pesca",
+  "texto": "pessoa.hab.pesca.texto",
+  "grupo": "terra",
+  "livro": "livro_pesca"
+ },
+ "criacao": {
+  "nome": "pessoa.hab.criacao",
+  "texto": "pessoa.hab.criacao.texto",
+  "grupo": "terra",
+  "livro": "livro_agricultura"
+ },
+ "carpintaria": {
+  "nome": "pessoa.hab.carpintaria",
+  "texto": "pessoa.hab.carpintaria.texto",
+  "grupo": "oficio",
+  "livro": "livro_carpintaria"
+ },
+ "alvenaria": {
+  "nome": "pessoa.hab.alvenaria",
+  "texto": "pessoa.hab.alvenaria.texto",
+  "grupo": "oficio",
+  "livro": "livro_alvenaria"
+ },
+ "eletrica": {
+  "nome": "pessoa.hab.eletrica",
+  "texto": "pessoa.hab.eletrica.texto",
+  "grupo": "oficio",
+  "livro": "livro_eletrica"
+ },
+ "hidraulica": {
+  "nome": "pessoa.hab.hidraulica",
+  "texto": "pessoa.hab.hidraulica.texto",
+  "grupo": "oficio",
+  "livro": "livro_hidraulica"
+ },
+ "mecanica": {
+  "nome": "pessoa.hab.mecanica",
+  "texto": "pessoa.hab.mecanica.texto",
+  "grupo": "oficio",
+  "livro": "livro_mecanica"
+ },
+ "eletronica": {
+  "nome": "pessoa.hab.eletronica",
+  "texto": "pessoa.hab.eletronica.texto",
+  "grupo": "oficio",
+  "livro": "livro_eletrica"
+ },
+ "direcao": {
+  "nome": "pessoa.hab.direcao",
+  "texto": "pessoa.hab.direcao.texto",
+  "grupo": "oficio"
+ },
+ "lideranca": {
+  "nome": "pessoa.hab.lideranca",
+  "texto": "pessoa.hab.lideranca.texto",
+  "grupo": "gente"
+ },
+ "conversa": {
+  "nome": "pessoa.hab.conversa",
+  "texto": "pessoa.hab.conversa.texto",
+  "grupo": "gente"
+ }
+}

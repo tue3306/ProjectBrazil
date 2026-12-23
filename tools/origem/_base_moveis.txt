@@ -1,0 +1,190 @@
+# id|nome|w,d|alto|flags s=solido q=quebra v=vaza(ve através) a=pula|vida|material|recipiente vol:loot|marcas
+porta_madeira|porta de madeira|1,1|2.2|q|120|madeira||porta
+porta_reforcada|porta reforçada|1,1|2.2|q|320|madeira||porta
+porta_metal|porta de ferro|1,1|2.2|q|480|metal||porta
+porta_vidro|porta de vidro|1,1|2.2|qv|50|vidro||porta
+porta_enrolar|porta de enrolar|1,1|2.6|q|420|metal||porta
+portao_ferro|portão de ferro|1,1|2.3|qv|420|metal||porta,portao
+portao_madeira|portão de madeira|1,1|2|q|180|madeira||porta,portao
+janela_vidro|janela de vidro|1,1|1.4|qv|25|vidro||janela
+janela_madeira|janela de madeira|1,1|1.4|q|70|madeira||janela
+janela_grade|janela com grade|1,1|1.4|qv|360|metal||janela
+basculante|basculante|1,1|0.6|qv|25|vidro||janela
+cama_solteiro|cama de solteiro|1,2|0.6|sqa|90|madeira||dormir:1,sentar
+cama_casal|cama de casal|2,2|0.6|sqa|120|madeira||dormir:1,sentar
+beliche|beliche|1,2|1.7|sq|120|madeira||dormir:0.95
+colchao|colchão no chão|1,2|0.2||40|tecido||dormir:0.9,sentar
+rede|rede de dormir|1,2|1|v|30|tecido||dormir:0.85,sentar
+sofa|sofá|2,1|0.8|sqa|80|tecido|15:sofa|dormir:0.75,sentar
+poltrona|poltrona|1,1|0.8|sqa|60|tecido|8:sofa|dormir:0.65,sentar
+papelao|cama de papelão|1,2|0.05||10|papel||dormir:0.65
+esteira|esteira de palha|1,2|0.05||10|palha||dormir:0.65
+maca|maca hospitalar|1,2|0.9|sqa|90|metal||dormir:0.8
+cadeira|cadeira|1,1|0.9|sqa|40|madeira||sentar,barricada
+cadeira_plastico|cadeira de plástico|1,1|0.8|sqa|20|plastico||sentar,barricada
+banco_praca|banco de praça|2,1|0.8|sa|150|cimento||sentar,dormir:0.55
+mesa|mesa|2,1|0.8|sqa|80|madeira||mesa,barricada
+mesa_plastico|mesa de bar|1,1|0.75|sqa|30|plastico||mesa,barricada
+mesa_centro|mesa de centro|1,1|0.45|sqa|40|madeira|6:sala|mesa
+escrivaninha|escrivaninha|2,1|0.8|sqa|80|madeira|25:escritorio|mesa,barricada
+balcao|balcão|1,1|1|sqa|120|madeira|30:balcao|mesa
+caixa_registradora|caixa do mercadinho|1,1|1.2|sq|80|metal|5:caixa|
+guarda_roupa|guarda-roupa|2,1|2.1|sq|140|madeira|120:guarda_roupa|barricada
+comoda|cômoda|1,1|1|sqa|90|madeira|60:comoda|barricada
+criado_mudo|criado-mudo|1,1|0.6|sqa|40|madeira|12:criado_mudo|
+estante|estante|2,1|2|sq|100|madeira|60:estante|barricada
+estante_livros|estante de livros|1,1|2|sq|90|madeira|50:livros|barricada
+rack_tv|rack com televisão|2,1|1.1|sqa|70|madeira|30:sala|eletrico:110
+armario_cozinha|armário de cozinha|1,1|0.9|sqa|80|madeira|45:cozinha|mesa
+armario_aereo|armário de parede|1,1|2.1||60|madeira|35:cozinha_seco|
+pia_cozinha|pia de cozinha|1,1|0.95|sqa|120|cimento|20:pia|agua,mesa
+fogao|fogão a gás|1,1|0.95|sqa|140|metal|25:forno|cozinhar:gas
+fogao_lenha|fogão a lenha|2,1|0.9|sa|300|tijolo|15:lenha|cozinhar:lenha,fogo
+churrasqueira|churrasqueira|1,1|1|sa|200|tijolo|10:lenha|cozinhar:lenha,fogo
+fogareiro|fogareiro|1,1|0.3||30|metal||cozinhar:alcool
+fogueira|fogueira|1,1|0.3||40|madeira||cozinhar:lenha,fogo
+geladeira|geladeira|1,1|1.7|sq|180|metal|130:geladeira|eletrico:90,frio,barricada
+freezer|freezer|2,1|1|sqa|200|metal|200:freezer|eletrico:150,frio
+filtro_barro|filtro de barro|1,1|1.2|sq|25|barro||agua_filtro
+botijao|botijão de gás|1,1|0.5|sq|200|metal||gas
+tanque|tanque de lavar|1,1|0.9|sa|200|cimento||agua,lavar
+maquina_lavar|máquina de lavar|1,1|1|sqa|120|metal|50:roupa_suja|eletrico:400,lavar
+varal|varal|3,1|1.8|v|20|corda||secar
+vaso_sanitario|vaso sanitário|1,1|0.7|sa|120|louca||agua_vaso
+pia_banheiro|pia de banheiro|1,1|0.9|sa|100|louca|8:banheiro|agua
+chuveiro|chuveiro elétrico|1,1|2.1||40|plastico||agua,banho,eletrico:5400
+armario_banheiro|armário de banheiro|1,1|1.8||40|vidro|10:banheiro|espelho
+ventilador|ventilador|1,1|1.2|sqa|25|plastico||eletrico:60,vento
+radio|rádio de pilha|1,1|0.3||20|plastico||radio
+televisao|televisão velha|1,1|0.6|sq|25|plastico||eletrico:110
+computador|computador|1,1|0.6|sq|25|plastico||eletrico:200
+abajur|abajur|1,1|0.5||15|plastico||eletrico:15,luz
+lampada|lâmpada no teto|1,1|2.9||10|vidro||eletrico:15,luz
+luz_fria|luminária fria|1,1|2.9||10|vidro||eletrico:36,luz
+vela_acesa|vela|1,1|0.2||5|cera||luz_fogo
+lampiao|lampião|1,1|0.4||15|metal||luz_fogo
+tapete|tapete|2,1|0.02||10|tecido||
+quadro|quadro na parede|1,1|1.8||10|madeira||
+oratorio|oratório|1,1|1.4||30|madeira|4:altar|rezar
+panela_fogo|panela esquecida no fogão|1,1|1.2||20|metal|4:panela|
+caixa_papelao|caixa de papelão|1,1|0.5|sqa|15|papel|30:caixa|
+caixote|caixote|1,1|0.8|sqa|60|madeira|50:caixa|barricada
+saco_lixo|saco de lixo|1,1|0.5||10|plastico|20:lixo|
+lixeira|lixeira|1,1|1|sqa|60|plastico|60:lixo|
+cacamba_lixo|caçamba de lixo|2,1|1.4|sq|300|metal|300:lixo|barricada
+prateleira_mercado|gôndola de mercado|1,1|1.7|sq|90|metal|80:mercado|barricada
+prateleira_farmacia|prateleira de farmácia|1,1|1.9|sq|90|metal|50:farmacia|
+prateleira_ferramenta|prateleira de ferramentas|1,1|1.9|sq|90|metal|70:ferramentas|
+prateleira_galpao|porta-pallet|2,1|2.6|sq|200|metal|200:galpao|
+expositor_pao|expositor de pão|2,1|1.3|sq|60|vidro|40:padaria|
+expositor_carne|balcão de açougue|2,1|1.3|sq|90|vidro|80:acougue|frio,eletrico:200
+geladeira_bebida|geladeira de bebidas|1,1|2|sq|120|vidro|120:bebidas|frio,eletrico:200
+armario_remedio|armário de remédios|1,1|1.9|sq|110|metal|50:remedios|
+armario_aco|armário de aço|1,1|1.9|sq|180|metal|70:vestiario|barricada
+arquivo|arquivo de aço|1,1|1.3|sq|180|metal|40:arquivo|barricada
+soro|suporte de soro|1,1|1.8||20|metal||
+quadro_negro|quadro-negro|2,1|2||40|madeira||
+carteira_escolar|carteira escolar|1,1|0.8|sqa|40|madeira|3:escola|sentar,barricada
+banco_igreja|banco de igreja|3,1|0.9|sqa|120|madeira||sentar,barricada
+altar|altar|2,1|1.1|sa|200|pedra|10:altar|rezar
+mesa_sinuca|mesa de sinuca|3,2|0.9|sa|200|madeira||mesa
+bancada|bancada de oficina|2,1|0.95|sqa|160|madeira|40:oficina|bancada,mesa
+elevador_carro|elevador de carro|2,4|0.2|v|400|metal||
+compressor|compressor|1,1|0.9|sq|150|metal||
+pneus|pilha de pneus|1,1|0.9|sqa|200|borracha||barricada
+tambor|tambor|1,1|0.9|sq|200|metal|100:vazio|coletor:100
+bomba_combustivel|bomba de combustível|1,1|1.9|s|300|metal||combustivel
+gerador|gerador a gasolina|1,1|0.8|sqa|200|metal||gerador
+painel_solar|painel solar|2,1|1|sqv|60|vidro||solar
+bateria_estacionaria|bateria|1,1|0.4|sq|80|metal||bateria
+caixa_dagua|caixa d'água|2,2|1.4|s|300|plastico||reservatorio:1000
+cisterna|cisterna|2,2|1.2|s|400|cimento||reservatorio:5000
+poco|poço|1,1|1|s|500|pedra||agua_poco
+bica|bica|1,1|0.9|s|200|pedra||agua_bica
+balde_goteira|balde|1,1|0.3||15|plastico||coletor:10
+calha|calha com tambor|1,1|1|sq|60|metal||coletor:120
+armadilha_latas|alarme de latas|1,1|0.4|v|10|metal||alarme
+cacos_muro|cacos no muro|1,1|0.2||50|vidro||cacos
+barricada_tabuas|barricada de tábuas|1,1|2|sq|220|madeira||barricada
+sacos_areia|sacos de areia|1,1|1|sqa|400|areia||barricada
+parede_madeira_obra|parede em obra|1,1|2.5|sq|80|madeira||obra
+horta_canteiro|canteiro|1,1|0.3||60|terra||cultivo
+vaso_pneu|pneu com terra|1,1|0.3||80|borracha||cultivo
+vaso_balde|balde com terra|1,1|0.4||30|plastico||cultivo
+galinheiro|galinheiro|2,2|1.6|sq|120|madeira|15:ninho|criacao
+cocho|cocho|2,1|0.6|sa|100|madeira|40:cocho|
+cerca_curral|porteira|1,1|1.2|qv|120|madeira||porta
+braseiro|braseiro|1,1|0.5|s|60|metal||fogo,luz_fogo
+silica|pote de sílica|1,1|0.2||10|plastico||seca:1
+desumidificador|desumidificador|1,1|0.7|sq|40|plastico||eletrico:300,seca:4
+poste|poste de concreto|1,1|8|s|2000|cimento||poste
+poste_madeira|poste de madeira|1,1|7|s|800|madeira||poste
+poste_ornamental|poste do calçadão|1,1|5|s|800|metal||poste
+transformador|transformador|1,1|1.4|s|400|metal||rede
+semaforo|semáforo|1,1|4|s|400|metal||
+placa_rua|placa de rua|1,1|2.6||100|metal||placa
+placa_onibus|ponto de ônibus|3,1|2.4|sv|200|metal||sentar
+orelhao|orelhão|1,1|2|s|150|metal||
+quiosque|quiosque|3,3|2.8|s|300|madeira|80:quiosque|
+barraca_feira|barraca de feira|2,2|2.3|sqv|60|madeira|40:feira|
+carrinho_feira|carrinho de feira|1,1|1|q|40|metal|60:feira|carrinho
+carrinho_mercado|carrinho de mercado|1,1|1|q|60|metal|80:vazio|carrinho
+carrinho_mao|carrinho de mão|1,1|0.7|q|80|metal|60:vazio|carrinho
+isopor|isopor|1,1|0.5|sqa|15|isopor|30:isopor|frio_passivo
+mala_aberta|mala feita pela metade|1,1|0.4||20|tecido|35:mala|historia
+mochila_largada|mochila largada|1,1|0.4||20|tecido|25:mochila|historia
+bilhete|bilhete|1,1|0.02||1|papel||historia,ler
+cartaz|cartaz na parede|1,1|1.8||1|papel||historia,ler
+corpo|corpo|1,2|0.3||60|carne|15:corpo|cadaver
+corpo_ensacado|corpo ensacado|1,2|0.3||60|plastico||cadaver
+ossada|ossada|1,2|0.2||20|osso|8:corpo|cadaver
+corpo_animal|carcaça de animal|1,1|0.3||30|carne||cadaver
+poca_sangue|poça de sangue velho|1,1|0.01||1|sangue||sangue
+marca_arrasto|marca de arrasto|1,2|0.01||1|sangue||sangue
+ninho_sereno|ninho do sereno|2,2|0.8||160|fungo||ninho
+mofo|mofo do sereno|1,1|0.02||20|fungo||mofo
+entulho|entulho|1,1|0.6|sa|200|entulho|6:entulho|
+vidro_quebrado|cacos de vidro|1,1|0.02||1|vidro||cacos
+cruz_madeira|cruz de madeira|1,1|1||40|madeira||tumulo
+cova|cova|1,2|0.2||100|terra||tumulo
+bloqueio_policia|barreira de bloqueio|2,1|1|sqa|150|metal||barricada
+barreira_concreto|barreira de concreto|2,1|0.9|sa|2000|cimento||
+cone|cone|1,1|0.7||10|plastico||
+barraca_campanha|barraca de campanha|3,3|2.2|s|120|tecido|60:militar|dormir:0.7
+conteiner|contêiner|3,6|2.6|s|5000|metal|400:conteiner|
+trailer_lanche|trailer de lanche|3,2|2.6|s|400|metal|60:cozinha|cozinhar:gas
+barco_seco|barco na areia|2,4|1|sa|300|madeira|40:barco|
+estatua|estátua|1,1|2.6|s|900|pedra||
+fonte|chafariz|3,3|1.2|sa|900|pedra||agua_bica
+tumulo|túmulo|1,2|0.9|sa|900|pedra||tumulo
+arvore_cerrado|árvore torta|1,1|4|s|400|madeira||arvore,lenha
+arvore_copa|árvore grande|1,1|7|s|700|madeira||arvore,lenha
+ipe|ipê|1,1|6|s|500|madeira||arvore,lenha
+mangueira|mangueira|1,1|7|s|700|madeira|20:mangueira|arvore,lenha
+coqueiro|coqueiro|1,1|7|s|400|madeira|12:coqueiro|arvore,lenha
+bananeira|bananeira|1,1|3|qs|60|planta|12:bananeira|arvore
+buriti|buriti|1,1|8|s|500|madeira|12:buriti|arvore,lenha
+pequizeiro|pequizeiro|1,1|4|s|400|madeira|12:pequi|arvore,lenha
+arvore_mangue|árvore do mangue|1,1|4|s|300|madeira||arvore,lenha
+arvore_seca|árvore morta|1,1|4|s|250|madeira||arvore,lenha
+pinheiro|araucária|1,1|9|s|700|madeira||arvore,lenha
+arbusto|arbusto|1,1|1||20|planta|3:arbusto|
+capim|capim alto|1,1|1||5|planta||capim
+samambaia|samambaia|1,1|0.8||5|planta||
+bambu|bambuzal|1,1|5|sq|80|planta||bambu
+cupinzeiro|cupinzeiro|1,1|1.4|s|300|terra||
+pedra_grande|pedra|2,2|1.6|s|5000|pedra||
+pedra_pequena|pedra pequena|1,1|0.4|sa|900|pedra||
+planta_vaso|vaso de planta|1,1|0.9||15|barro||
+tronco|tronco caído|1,3|0.5|sa|200|madeira||lenha,sentar
+antena|antena|1,1|1.6||30|metal||
+vergalhoes|vergalhões de espera|1,1|0.8||80|metal||
+fio_eletrico|gato de energia|1,1|3||10|metal||
+escada_mao|escada de mão|1,1|3|v|60|madeira||subir
+trave|trave de futebol|1,4|2.2|v|150|metal||
+brinquedo_praca|escorregador|1,3|2|s|200|metal||
+bandeirola|varal de bandeirolas|3,1|3||5|papel||
+gaiola_teleferico|cabine do teleférico|2,2|2.4|s|600|metal|10:mochila|
+cancela|cancela de pedágio|3,1|1.1|sqa|80|metal||
+cabine_pedagio|cabine de pedágio|2,2|2.6|s|400|metal|25:caixa|
+trilho_vagao|vagão de trem|3,12|3.4|s|9000|metal|80:mochila|

@@ -1,0 +1,23 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { de, serenado, itens } from './_apoio.js';
+const { PECAS, geometriaDa, Palco } = await de('render/gente_lote.js'), { montar, assinatura } = await de('render/gente_visual.js'), R = await de('render/roupas.js'), { lugarNaPele } = await de('render/corpos.js'), { ELENCO, doElenco } = await de('render/elenco.js');
+const T = { VESTE: R.VESTE, COR_PADRAO: R.COR_PADRAO, RESERVA: R.RESERVA, PADRAO: R.PADRAO, lugar: lugarNaPele }; const TIPOS = ['comum', 'recente', 'encharcado', 'ressecado', 'coro']; const tri = Palco.prototype.triDe, orcar = Palco.prototype.orcar;
+const conta = (m) => { const d = { pecas: m.pecas, nivel: 1, triDe: tri }; orcar.call({ triDe: tri }, d); return tri.call(null, d); };
+test('toda peça tem malha válida nos três níveis e o nível simples nunca pesa mais', () => {
+  for (const n of Object.keys(PECAS)) { let antes = Infinity; for (const nv of [0, 1, 2]) { const g = geometriaDa(n, nv); assert.ok(g, `${n}@${nv}`); const p = g.attributes.position, nr = g.attributes.normal; assert.ok(p.count > 2 && g.index.count % 3 === 0, n); for (const v of p.array) if (!Number.isFinite(v)) assert.fail(`${n}@${nv} tem posição inválida`); for (const v of nr.array) if (!Number.isFinite(v)) assert.fail(`${n}@${nv} tem normal inválida`); for (const i of g.index.array) if (i >= p.count) assert.fail(`${n}@${nv} índice fora`); assert.ok(g.index.count <= antes, `${n}@${nv} pesa mais que o nível de cima`); antes = g.index.count; } }
+});
+test('corpo no nível do jogo cabe em 5 mil triângulos: 600 serenados e o elenco', async () => {
+  let pior = 0, soma = 0; for (let i = 0; i < 600; i++) { const tipo = TIPOS[i % 5], s = await serenado(i, 0, 0, tipo); if (i % 7 === 0) s.aparencia.faltando = ['braco_e']; if (i % 11 === 0) s.aparencia.ventre_aberto = true; const t = conta(montar(s.aparencia, { semente: (i * 0.6180339) % 1, serenado: true, tipo }, T)); pior = Math.max(pior, t); soma += t; }
+  for (const [k, e] of Object.entries(ELENCO)) pior = Math.max(pior, conta(montar(e.aparencia, { semente: 0.5, elenco: doElenco(k, e.aparencia) }, T))); console.log(`triângulos por corpo no nível do jogo: média ${Math.round(soma / 600)}, pior ${pior}`); assert.ok(pior <= 5000, `pior ${pior}`);
+});
+test('a mesma semente dá sempre o mesmo corpo e vizinhos nunca saem iguais', async () => {
+  const vistos = new Set(); for (let i = 0; i < 200; i++) { const s = await serenado(i), op = { semente: (i * 0.6180339) % 1, serenado: true, tipo: 'comum' }; const a = montar(s.aparencia, op, T), b = montar(s.aparencia, op, T); assert.deepEqual([...a.d], [...b.d]); assert.deepEqual(a.pecas.map((p) => p.n), b.pecas.map((p) => p.n)); vistos.add([...a.d].map((v) => v.toFixed(2)).join() + a.pecas.map((p) => p.n + p.a).join()); } assert.equal(vistos.size, 200);
+});
+test('ninguém fica sem roupa de baixo, nem quem chega sem roupa nenhuma', () => {
+  for (const sexo of ['m', 'f']) for (const serenado of [false, true]) { const m = montar({ sexo, idade: 30, altura: 1.7, massa: 1, pele: '#8a5737', roupas: {}, cabelo: { tipo: 'curto', cor: '#111' } }, { semente: 0.3, serenado, tipo: 'comum' }, T); const n = m.pecas.map((p) => p.n); assert.ok(n.includes('bermuda'), `${sexo} ${n}`); if (sexo === 'f') assert.ok(n.includes('regata')); }
+});
+test('toda roupa de itens.json tem desenho', () => { const faltam = []; for (const [id, i] of Object.entries(itens)) { const v = i.veste || i.vestir || i.roupa; if (v && !R.VESTE[id]) faltam.push(id); } assert.deepEqual(faltam, []); });
+test('sangue mínimo: nada de membro faltando nem ferida aberta; cabeça esmagada só no pesado', async () => {
+  const s = await serenado(3); Object.assign(s.aparencia, { faltando: ['braco_e', 'cabeca'], ventre_aberto: true, cabeca_esmagada: true }); const m = montar(s.aparencia, { semente: 0.4, serenado: true, tipo: 'comum', sangue: 'minimo' }, T); assert.equal(m.feridas.length, 0); assert.ok(!m.pecas.some((p) => /coto|visceras|costelas|cranio/.test(p.n))); assert.equal(m.esmaga, 0); s.aparencia.faltando = []; const p = montar(s.aparencia, { semente: 0.4, serenado: true, tipo: 'comum' }, T); assert.ok(p.esmaga > 0.5 && p.pecas.some((q) => q.n === 'cranio') && p.pecas.some((q) => q.n === 'visceras'));
+});
+test('a assinatura muda quando muda a roupa, o corte ou a ferida', () => { const a = { ...ELENCO.caio.aparencia, faltando: [], feridas: [] }; const base = assinatura(a); assert.notEqual(assinatura({ ...a, faltando: ['braco_e'] }), base); assert.notEqual(assinatura({ ...a, feridas: ['cabeca'] }), base); assert.notEqual(assinatura({ ...a, roupas: { ...a.roupas, tronco: null } }), base); });

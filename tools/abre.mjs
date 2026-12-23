@@ -1,0 +1,5 @@
+// Prova rápida: o jogo ainda começa? Monta uma partida no pátio e outra no mapa, anda 2 s em cada, e lista erro de sistema e comando repetido.
+// Uso: node tools/abre.mjs   (rode depois de criar comando, evento ou sistema; node --check e validar-dados não pegam isto)
+import { noPatio, noMapa, rodar } from '../tests/apoio.js';
+const t0 = performance.now(); let ruim = 0; for (const [nome, faz] of [['pátio', noPatio], ['mapa', noMapa]]) { try { const s = await faz(nome === 'mapa' ? { semente: 'abre', lugar: { x: 508, z: 3382, procurar: true } } : { semente: 'abre' }); rodar(s, 2, 1 / 20); const f = s.falhas.map((x) => `  ${x.sistema}.${x.metodo}: ${x.erro.message}`), r = (s.comandos.repetidos || []).map((c) => `  comando repetido: ${c}`); ruim += f.length + r.length; console.log(`${nome}: ${f.length + r.length ? 'COM ERRO' : 'abriu'}`); for (const l of [...f, ...r]) console.log(l); } catch (e) { ruim++; console.log(`${nome}: NÃO ABRE: ${e.stack.split('\n').slice(0, 4).join('\n')}`); } }
+console.log(`${((performance.now() - t0) / 1000).toFixed(1)} s`); process.exit(ruim ? 1 : 0);

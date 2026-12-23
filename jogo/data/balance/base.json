@@ -1,0 +1,868 @@
+{
+ "notas": "Tempos em minutos de jogo, distâncias em metros, pesos em quilos, taxas de 0 a 1. Vida na mesma régua de moveis.json: uma batida de serenado tira perto de 8.",
+ "alcance_m": 3.4,
+ "minimo_s": 1.4,
+ "habilidade": {
+  "tempo_nivel": 0.055,
+  "tempo_base": 1.25,
+  "falta_por_nivel": 0.18,
+  "folga_niveis": 3,
+  "aprende_min": 0.02,
+  "escuro": 0.22,
+  "escuro_tempo": 1.35,
+  "chuva_tempo": 1.25,
+  "folego_min": 0.004,
+  "kcal_min": 4.5
+ },
+ "qualidade": {
+  "base": 0.42,
+  "nivel": 0.055,
+  "bem_feito": 0.12,
+  "gambiarra": 0.55,
+  "escuro": 0.15,
+  "chuva": 0.12,
+  "molhado": 0.3,
+  "ferramenta_ruim": 0.12,
+  "min": 0.12,
+  "vida": [
+   0.65,
+   1.2
+  ]
+ },
+ "gambiarra": {
+  "tempo": 0.55,
+  "material": 0.65,
+  "vida": 0.5,
+  "gasta": 3.2,
+  "conserto": 0.55,
+  "improvisa": {
+   "martelo|marreta": "pedra|porrete|lenha|machadinha|cano_ferro|frigideira",
+   "serrote|facao|machado": "faca|machadinha",
+   "pedreiro": "pa|faca|talheres|sarrafo",
+   "pa|enxada|picareta": "foice|vergalhao|prato_fundo|panela",
+   "enxada|pa|picareta": "foice|vergalhao|prato_fundo|panela",
+   "chave_fenda": "faca|faca_improvisada",
+   "alicate": "tesoura|faca",
+   "costura": "arame",
+   "costura|tesoura": "faca|arame",
+   "solda|alicate": "arame|martelo",
+   "alicate|solda": "arame|martelo",
+   "facao|machado": "faca|serrote",
+   "facao|serrote": "faca",
+   "martelo|marreta|trena": "pedra|lenha|porrete"
+  }
+ },
+ "tabua": {
+  "vida": 90,
+  "max": 4,
+  "pregos": 4,
+  "min": 4,
+  "tirar_min": 3,
+  "volta_prego": 0.5,
+  "volta_tabua": 0.85
+ },
+ "reforco": {
+  "chapa": 170,
+  "grade": 380,
+  "ferrolho": 70,
+  "corrente": 130,
+  "escora": 90,
+  "lona": 6,
+  "plastico": 4,
+  "tirar_min": 4,
+  "volta": 0.7
+ },
+ "resistencia": {
+  "madeira": {
+   "batida": 1,
+   "corte": 1.25,
+   "fogo": 1.6,
+   "carro": 1,
+   "marreta": 1.8
+  },
+  "metal": {
+   "batida": 0.75,
+   "corte": 0.35,
+   "fogo": 0.15,
+   "carro": 1,
+   "marreta": 1
+  },
+  "vidro": {
+   "batida": 1,
+   "corte": 1,
+   "fogo": 0.5,
+   "carro": 1,
+   "marreta": 1
+  },
+  "tecido": {
+   "batida": 0.9,
+   "corte": 2,
+   "fogo": 2.5,
+   "carro": 1,
+   "marreta": 0.8
+  },
+  "plastico": {
+   "batida": 1,
+   "corte": 1.4,
+   "fogo": 2,
+   "carro": 1,
+   "marreta": 1.2
+  },
+  "tijolo": {
+   "batida": 0.08,
+   "corte": 0.04,
+   "fogo": 0.05,
+   "carro": 1,
+   "marreta": 1.4
+  },
+  "cimento": {
+   "batida": 0.04,
+   "corte": 0.02,
+   "fogo": 0.04,
+   "carro": 0.8,
+   "marreta": 0.9
+  },
+  "barro": {
+   "batida": 0.3,
+   "corte": 0.35,
+   "fogo": 0.05,
+   "carro": 1.1,
+   "marreta": 1.8
+  },
+  "terra": {
+   "batida": 0.05,
+   "corte": 0.05,
+   "fogo": 0,
+   "carro": 0.2,
+   "marreta": 0.2
+  },
+  "outro": {
+   "batida": 1,
+   "corte": 1,
+   "fogo": 1,
+   "carro": 1,
+   "marreta": 1
+  }
+ },
+ "pressao": {
+  "janela_s": 5,
+  "por_corpo": 0.08,
+  "maximo": 1.6
+ },
+ "aviso_em": [
+  0.6,
+  0.3,
+  0.12
+ ],
+ "aviso_dist_m": 14,
+ "paredes": {
+  "parede": {
+   "vida": 1500,
+   "material": "tijolo",
+   "deixa": "quebrada",
+   "sobra": {
+    "entulho": 1
+   },
+   "marreta_min": 22,
+   "volta": {
+    "tijolo": [
+     2,
+     6
+    ]
+   }
+  },
+  "janela": {
+   "vida": 1500,
+   "material": "tijolo",
+   "deixa": "quebrada",
+   "sobra": {
+    "entulho": 1
+   },
+   "marreta_min": 22,
+   "volta": {
+    "tijolo": [
+     1,
+     4
+    ]
+   }
+  },
+  "mureta": {
+   "vida": 600,
+   "material": "tijolo",
+   "deixa": "nada",
+   "sobra": {
+    "entulho": 1
+   },
+   "marreta_min": 9,
+   "volta": {
+    "tijolo": [
+     2,
+     5
+    ]
+   }
+  },
+  "muro": {
+   "vida": 1200,
+   "material": "tijolo",
+   "deixa": "nada",
+   "sobra": {
+    "entulho": 1
+   },
+   "marreta_min": 18,
+   "volta": {
+    "tijolo": [
+     2,
+     6
+    ]
+   }
+  },
+  "cobogo": {
+   "vida": 420,
+   "material": "tijolo",
+   "deixa": "quebrada",
+   "sobra": {
+    "entulho": 1
+   },
+   "marreta_min": 8,
+   "volta": {}
+  },
+  "grade": {
+   "vida": 700,
+   "material": "metal",
+   "deixa": "nada",
+   "sobra": {},
+   "marreta_min": 20,
+   "volta": {
+    "vergalhao": [
+     1,
+     3
+    ]
+   }
+  },
+  "cerca": {
+   "vida": 140,
+   "material": "madeira",
+   "deixa": "nada",
+   "sobra": {},
+   "marreta_min": 3,
+   "volta": {
+    "sarrafo": [
+     0,
+     2
+    ]
+   }
+  },
+  "guarda_corpo": {
+   "vida": 160,
+   "material": "metal",
+   "deixa": "nada",
+   "sobra": {},
+   "marreta_min": 5,
+   "volta": {
+    "sucata_metal": [
+     0,
+     1
+    ]
+   }
+  },
+  "tabuas": {
+   "vida": 200,
+   "material": "madeira",
+   "deixa": "quebrada",
+   "sobra": {},
+   "marreta_min": 4,
+   "volta": {
+    "tabua": [
+     1,
+     2
+    ],
+    "sarrafo": [
+     0,
+     2
+    ]
+   }
+  },
+  "zinco": {
+   "vida": 180,
+   "material": "metal",
+   "deixa": "quebrada",
+   "sobra": {},
+   "marreta_min": 4,
+   "volta": {
+    "chapa_zinco": [
+     0,
+     1
+    ],
+    "sarrafo": [
+     0,
+     1
+    ]
+   }
+  },
+  "vidro": {
+   "vida": 30,
+   "material": "vidro",
+   "deixa": "quebrada",
+   "sobra": {
+    "vidro_quebrado": 1
+   },
+   "marreta_min": 1,
+   "volta": {
+    "caco_vidro": [
+     1,
+     3
+    ]
+   }
+  }
+ },
+ "marreta": {
+  "golpe_min": 1.5,
+  "nivel": 0.05,
+  "sem_marreta": 2.4
+ },
+ "conserto": {
+  "min_por_tabua": 6,
+  "vida_por_material": 45,
+  "minimo": 0.05,
+  "volta": [
+   0.7,
+   1
+  ],
+  "quebrada_extra": 2
+ },
+ "estrutura": {
+  "tipos": {
+   "concreto": {
+    "kg": 520,
+    "vao": 3,
+    "fragil": false,
+    "material": "cimento",
+    "cai": "entulho",
+    "dano": 85,
+    "gravidade": 0.85,
+    "sem_apoio_min": 9
+   },
+   "armado": {
+    "kg": 900,
+    "vao": 4,
+    "fragil": false,
+    "material": "cimento",
+    "cai": "entulho",
+    "dano": 95,
+    "gravidade": 0.9,
+    "sem_apoio_min": 14
+   },
+   "existente": {
+    "kg": 640,
+    "vao": 5,
+    "fragil": false,
+    "material": "cimento",
+    "cai": "entulho",
+    "dano": 90,
+    "gravidade": 0.85,
+    "sem_apoio_min": 10
+   },
+   "tabua": {
+    "kg": 230,
+    "vao": 2,
+    "fragil": false,
+    "material": "madeira",
+    "cai": null,
+    "dano": 26,
+    "gravidade": 0.35,
+    "sem_apoio_min": 1.5
+   },
+   "ponte": {
+    "kg": 150,
+    "vao": 3,
+    "fragil": false,
+    "material": "madeira",
+    "cai": null,
+    "dano": 14,
+    "gravidade": 0.2,
+    "sem_apoio_min": 0.5
+   },
+   "telha": {
+    "kg": 62,
+    "vao": 4,
+    "fragil": true,
+    "material": "tijolo",
+    "cai": null,
+    "dano": 22,
+    "gravidade": 0.35,
+    "sem_apoio_min": 1
+   },
+   "zinco": {
+    "kg": 95,
+    "vao": 4,
+    "fragil": true,
+    "material": "metal",
+    "cai": null,
+    "dano": 20,
+    "gravidade": 0.35,
+    "sem_apoio_min": 1
+   },
+   "lona": {
+    "kg": 6,
+    "vao": 3,
+    "fragil": true,
+    "material": "tecido",
+    "cai": null,
+    "dano": 0,
+    "gravidade": 0,
+    "sem_apoio_min": 0.5
+   }
+  },
+  "vizinho": 0.22,
+  "perda_vao": 0.22,
+  "corpo_kg": 72,
+  "agachado": 0.55,
+  "avisa_em": 0.85,
+  "aviso_min": 14,
+  "tapar_min": 18,
+  "trinca_min": 0.09,
+  "trinca_cede": 3,
+  "fragil_s": 0.9,
+  "revisa_raio": 3
+ },
+ "peso_m3": {
+  "madeira": 32,
+  "metal": 42,
+  "tecido": 26,
+  "vidro": 45,
+  "plastico": 9,
+  "cimento": 200,
+  "tijolo": 180,
+  "pedra": 420,
+  "louca": 60,
+  "palha": 9,
+  "papel": 10,
+  "isopor": 3,
+  "borracha": 60,
+  "barro": 80,
+  "carne": 120,
+  "terra": 300,
+  "areia": 220,
+  "entulho": 200,
+  "corda": 8,
+  "outro": 30
+ },
+ "cura": {
+  "frio_mult": 0.7,
+  "calor_mult": 1.2,
+  "seco_perde": 0.012,
+  "chuva_perde": 0.16,
+  "chuva_min": 0.12,
+  "pisada_ate": 0.3,
+  "pisada_perde": 0.1,
+  "molhada": 0.05,
+  "vida_ini": 0.3,
+  "lavou_em": 0.25
+ },
+ "gasto": {
+  "madeira": {
+   "base": 0.003,
+   "umido": 0.03,
+   "corte_umidade": 0.55,
+   "chuva": 0.09,
+   "cupim": 0.05,
+   "cupim_chance_dia": 0.004
+  },
+  "metal": {
+   "base": 0.0015,
+   "umido": 0.022,
+   "corte_umidade": 0.6,
+   "chuva": 0.05,
+   "maresia": 1.9
+  },
+  "tecido": {
+   "base": 0.012,
+   "umido": 0.02,
+   "corte_umidade": 0.6,
+   "chuva": 0.06,
+   "sol": 0.02
+  },
+  "barro": {
+   "base": 0.002,
+   "umido": 0.01,
+   "corte_umidade": 0.75,
+   "chuva": 0.12
+  },
+  "tijolo": {
+   "base": 0.0002,
+   "umido": 0.0004,
+   "corte_umidade": 0.8,
+   "chuva": 0.0012
+  },
+  "cimento": {
+   "base": 0.0001,
+   "umido": 0.0002,
+   "corte_umidade": 0.85,
+   "chuva": 0.0006
+  }
+ },
+ "manter": {
+  "tratada": 0.3,
+  "tratada_dias": 40,
+  "avisa_em": 0.35,
+  "vida_min": 0.3,
+  "grava": 0.02,
+  "min": 10,
+  "devolve": 0.2,
+  "fita_dias": 9
+ },
+ "arrasto": {
+  "max_kg": 230,
+  "por_kg_min": 0.011,
+  "min": 0.35,
+  "som_kg": 14,
+  "ajuda": 0.45,
+  "carga_ajuda_kg": 110,
+  "passos": 9,
+  "empilha_max": 2,
+  "empilha_soma": 0.65,
+  "empilha_min": 2,
+  "empilha_kg": 60,
+  "fixos": [
+   "armario_armas",
+   "guarita",
+   "pia_cozinha",
+   "pia_banheiro",
+   "vaso_sanitario",
+   "chuveiro",
+   "tanque",
+   "lampada",
+   "luz_fria",
+   "fio_eletrico",
+   "armario_aereo",
+   "armario_banheiro",
+   "quadro",
+   "quadro_negro",
+   "cartaz",
+   "calha",
+   "antena",
+   "ninho_sereno",
+   "mofo",
+   "poca_sangue",
+   "marca_arrasto",
+   "tapete",
+   "item_chao",
+   "bilhete",
+   "horta_canteiro",
+   "cova",
+   "cruz_madeira",
+   "capim",
+   "arbusto",
+   "samambaia",
+   "barraca_campanha",
+   "elevador_carro",
+   "bandeirola",
+   "cerca_curral",
+   "parede_madeira_obra",
+   "obra_p",
+   "obra_m",
+   "obra_g",
+   "obra_c",
+   "fosso",
+   "corda_tropeco",
+   "latrina",
+   "pilar_madeira",
+   "folhas_secas",
+   "rachadura",
+   "buraco_asfalto",
+   "mancha_oleo",
+   "marca_pneu",
+   "mato_rachadura",
+   "aguape",
+   "taboa",
+   "galinheiro",
+   "varal",
+   "rede",
+   "fogueira",
+   "torreta",
+   "chapa_choque",
+   "caixa_registradora",
+   "hidrante", "orelhao", "semaforo", "placa_onibus", "placa_estrada", "poco", "bica", "fonte", "tumulo", "estatua", "churrasqueira", "fogao_lenha", "roda_dagua", "cancela", "cabine_pedagio", "trilho_vagao", "guard_rail", "outdoor", "torre_energia", "brinquedo_praca", "escorregador", "balanco", "gangorra", "mesa_concreto", "pilar_y", "pilar_concreto", "estacas", "coluna_catedral", "torre_lei", "cupula_lei", "bacia_lei", "torre_eixo", "pe_ponte", "coluna_estadio", "colunata_palacio", "pe_monumento", "abrigo_plataforma", "capela_esquina", "gato_luz", "escada_caracol", "cruzeiro_alto", "mastro_memorial", "mastro_bandeira", "arcada_palacio", "calha_palacio", "pilar_rodoviaria", "ameia", "guarita_pedra", "gaiola_teleferico", "jirau", "cupinzeiro", "bambu", "transformador", "cisterna", "moinho_motor"
+  ],
+  "soltos": [
+   "colchao",
+   "corpo",
+   "corpo_ensacado",
+   "corpo_coberto",
+   "corpo_animal",
+   "ossada",
+   "saco_lixo",
+   "tapete",
+   "tambor",
+   "caixa_dagua",
+   "carrinho_mao",
+   "carrinho_mercado",
+   "carrinho_feira",
+   "maca",
+   "pneus",
+   "tronco",
+   "bateria_estacionaria",
+   "botijao",
+   "vaso_balde",
+   "vaso_pneu",
+   "balde_goteira"
+  ],
+  "pesos": {
+   "escada_mao": 14,
+   "colchao": 13,
+   "saco_lixo": 7,
+   "corpo": 74,
+   "corpo_ensacado": 76,
+   "corpo_coberto": 75,
+   "ossada": 9,
+   "tambor": 18,
+   "caixa_dagua": 22,
+   "barricada_tabuas": 48,
+   "sacos_areia": 190,
+   "barreira_concreto": 900,
+   "pneus": 46,
+   "pneu_solto": 9,
+   "guarda_roupa": 92,
+   "geladeira": 64,
+   "freezer": 58,
+   "fogao": 38,
+   "maquina_lavar": 42,
+   "botijao": 28,
+   "tronco": 210,
+   "maca": 16,
+   "espantalho": 9,
+   "estante": 44,
+   "comoda": 42,
+   "sofa": 46
+  },
+  "encosta_kg": 80,
+  "encosta_max": 0.86,
+  "encosta_racha": 0.35,
+  "encosta_alto": 0.7,
+  "empurra_kg": 38,
+  "empurra_pancadas": 4,
+  "encosta_pilha": 0.5
+ },
+ "espiar": {
+  "min": 0.6,
+  "alcance_m": 14,
+  "raio_m": 9
+ },
+ "alarme": {
+  "latas_m": 26,
+  "sino_m": 34,
+  "espera_s": 4,
+  "acorda": 0.7
+ },
+ "armadilha": {
+  "armadilha_latas": {
+   "som_m": 26,
+   "cai": 0.35
+  },
+  "armadilha_pregos": {
+   "dano": 15,
+   "gravidade": 0.32,
+   "sujo": 0.7,
+   "usos": 9,
+   "lerdeza_s": 1.2
+  },
+  "fosso": {
+   "dano": 14,
+   "gravidade": 0.3,
+   "cai_s": 5,
+   "chance": 0.92,
+   "agachado": 0.25
+  },
+  "corda_tropeco": {
+   "dano": 5,
+   "gravidade": 0.12,
+   "cai_s": 3,
+   "chance": 0.8,
+   "agachado": 0.05,
+   "usos": 5
+  },
+  "estacas": {
+   "dano": 20,
+   "gravidade": 0.35,
+   "cada_s": 1.6
+  },
+  "cavalete_farpado": {
+   "dano": 9,
+   "gravidade": 0.25,
+   "cada_s": 1.4
+  },
+  "cacos": {
+   "dano": 11,
+   "gravidade": 0.4,
+   "sujo": 0.5
+  },
+  "farpado": {
+   "dano": 9,
+   "gravidade": 0.35,
+   "sujo": 0.6
+  },
+  "rearmar_min": 1.5,
+  "chapa_choque": {
+   "cai_s": 4,
+   "usos": 60
+  },
+  "choque": {
+   "fio_m": 12,
+   "cai_s": 2.6
+  },
+  "torreta": {
+   "olha_s": 0.4,
+   "alcance_m": 14,
+   "arco": 0.62,
+   "pontaria": 0.86,
+   "perde_m": 0.028,
+   "cada_s": 1.2,
+   "gasta": 0.6
+  },
+  "corda_gatilho": {
+   "min": 5,
+   "raio_m": 2.2,
+   "chance": 0.82
+  }
+ },
+ "isca": {
+  "olhar_m": 16,
+  "cada_min": 7,
+  "dano": 6
+ },
+ "corpos": {
+  "cova_min": 38,
+  "ensacar_min": 6,
+  "queima_min": 90,
+  "sangue": 0.35,
+  "alivio": 0.06,
+  "peso_trauma": 0.05,
+  "exposicao": 0.18
+ },
+ "lixo": {
+  "enterrar_min": 14,
+  "jogar_min": 0.8,
+  "alcance_m": 2.6,
+  "cacamba_max": 30
+ },
+ "dedetizar": {
+  "min": 9,
+  "mata": 0.7,
+  "caseiro": 0.45
+ },
+ "arvore": {
+  "vida_min": 0.045,
+  "serrote": 1.7,
+  "facao": 2.4,
+  "queda_dano": 140,
+  "lenha_m": 1.1,
+  "tronco_alto": 4,
+  "tabuas": [
+   3,
+   6
+  ],
+  "sarrafos": [
+   2,
+   4
+  ],
+  "lenha_tronco": [
+   2,
+   5
+  ],
+  "serrar_min": 26,
+  "bambu_min": 3,
+  "bambu": [
+   2,
+   4
+  ]
+ },
+ "mutirao": {
+  "alcance_m": 4,
+  "por_pessoa": 0.55,
+  "max": 5,
+  "sozinho": 0.7,
+  "nivel": 0.05,
+  "teto": 3,
+  "busca_m": 9
+ },
+ "composta": {
+  "dias": 9,
+  "adubo": 3,
+  "cabe": 12
+ },
+ "comodo": {
+  "max_celulas": 144
+ },
+ "seguranca": {
+  "porta_fraca": 0.22,
+  "janela_aberta": 0.3,
+  "janela_vidro": 0.18,
+  "sem_porta": 0.45,
+  "rombo": 0.5,
+  "alto": 0.35,
+  "alarme": 0.1,
+  "vida_boa": 420
+ },
+ "manta": {
+  "tapa": 0.8
+ },
+ "obra": {
+  "volta": 0.6,
+  "desmancha_min": 4,
+  "abastece_min": 1.5,
+  "no_alto": [
+   "lampada",
+   "luz_fria",
+   "fio_eletrico",
+   "bandeirola",
+   "armario_aereo",
+   "armario_banheiro",
+   "quadro",
+   "quadro_negro",
+   "cartaz",
+   "chuveiro",
+   "antena"
+  ]
+ },
+ "descobrir": {
+  "min": 4,
+  "folga": 4
+ },
+ "subir": {
+  "min_m": 1.6,
+  "max_m": 4.2,
+  "alcance_m": 2.4,
+  "apoio_min": 0.75,
+  "braco_m": 2.35,
+  "braco_nivel": 0.05,
+  "forca_min": 0.55,
+  "escada_min": 0.35,
+  "ruido_m": 6,
+  "degrau_quebra": 0.3,
+  "apoio_min_t": 0.5,
+  "risco": 0.16,
+  "risco_nivel": 0.018,
+  "risco_chuva": 0.14,
+  "recolhe_min": 0.8,
+  "arvore_alto": 4,
+  "arvore_vida": 300,
+  "ponte_vel": 2.6,
+  "ponte_cai_s": 0.14
+ },
+ "lar": {
+  "quintal_m": 6,
+  "acampamento_m": 5,
+  "kcal_dia": 2200,
+  "capricho": 2.2,
+  "olha_min": 10,
+  "saudade_min": 180,
+  "alivio": 0.06,
+  "conforto_h": 0.02,
+  "pintado": 0.7
+ },
+ "pintura": {
+  "movel_parte": 0.5,
+  "movel_min": 8,
+  "movel_humor": 0.03
+ }
+}

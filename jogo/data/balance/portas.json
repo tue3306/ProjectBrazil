@@ -1,0 +1,28 @@
+{
+ "notas": "Cada porta tem um fecho com força própria. Cada jeito de forçar tira um tanto por tentativa. Três moedas: tempo, barulho e coisa gasta. Quieto é lento e pede jeito; rápido acorda a rua; certo é raro.",
+ "alcance_m": 2.1,
+ "classes": {
+  "madeira": { "tipos": ["porta_madeira", "portao_madeira"], "fecho": 40 },
+  "vidro": { "tipos": ["porta_vidro"], "fecho": 24 },
+  "reforcada": { "tipos": ["porta_reforcada"], "fecho": 120 },
+  "enrolar": { "tipos": ["porta_enrolar"], "fecho": 170 },
+  "ferro": { "tipos": ["porta_metal", "portao_ferro"], "fecho": 220 },
+  "blindada": { "tipos": ["porta_blindada"], "fecho": 900 }
+ },
+ "jeitos": {
+  "ombro": { "s": 1.5, "ruido": 14, "folego": 0.09, "tira": { "madeira": [8, 16], "vidro": [10, 24], "reforcada": [3, 6] }, "nivel": "desarmado", "por_nivel": 0.05, "machuca": { "madeira": 0.02, "reforcada": 0.12, "vidro": 0.3 }, "parte": "torax", "tropeca": 0.55 },
+  "pe": { "s": 1.1, "ruido": 24, "folego": 0.12, "tira": { "madeira": [13, 25], "vidro": [24, 40], "reforcada": [6, 12] }, "nivel": "desarmado", "por_nivel": 0.05, "machuca": { "madeira": 0.03, "reforcada": 0.06, "vidro": 0.1 }, "descalco": 0.4, "parte": "pe" },
+  "alavanca": { "s": 4.5, "ruido": 12, "folego": 0.06, "tira": { "madeira": [40, 70], "vidro": [40, 60], "reforcada": [34, 58], "enrolar": [38, 64], "ferro": [20, 38] }, "nivel": "carpintaria", "por_nivel": 0.06, "gasta": 0.012 },
+  "marreta": { "s": 1.7, "ruido": 32, "folego": 0.14, "tira": { "madeira": [28, 50], "vidro": [40, 60], "reforcada": [17, 30], "enrolar": [13, 24], "ferro": [8, 16] }, "nivel": "contusao", "por_nivel": 0.05, "gasta": 0.01, "machado": { "madeira": 1.35, "reforcada": 1.2, "enrolar": 0.4, "ferro": 0.3 } },
+  "gazua": { "s": 9, "ruido": 2, "folego": 0.01, "chance": { "madeira": 0.42, "reforcada": 0.22, "enrolar": 0.3, "ferro": 0.14 }, "nivel": "mecanica", "por_nivel": 0.07, "parte_de": 0.24, "arame": 0.55 },
+  "cortar": { "s": 3.6, "ruido": 7, "folego": 0.04, "tira": { "enrolar": [90, 130], "ferro": [30, 50] }, "nivel": "mecanica", "por_nivel": 0.04, "gasta": 0.014, "grade_s": 11 },
+  "macarico": { "s": 8, "ruido": 9, "folego": 0.02, "tira": { "enrolar": [80, 110], "ferro": [80, 110], "blindada": [70, 95], "reforcada": [90, 120] }, "nivel": "mecanica", "por_nivel": 0.04, "gas": 0.075, "fogo": 0.35 },
+  "carro": { "s": 5, "ruido": 46, "folego": 0.03, "tira": { "enrolar": [120, 200], "ferro": [110, 190], "reforcada": [100, 160], "madeira": [200, 240] }, "ate_m": 7, "amassa": 0.03, "corda": 0.18 }
+ },
+ "carga": { "por_s": 3.5, "pavio_s": 8, "forca": 0.42, "ruido": 170, "longe_m": 5 },
+ "ajuda": { "raio_m": 2.6, "soma": 0.75, "maximo": 2 },
+ "contra": { "raio_m": 1.5, "tira": 0.18, "minimo": 0.4 },
+ "folego_minimo": 0.12,
+ "dano_folha": { "ombro": 0.12, "pe": 0.3, "alavanca": 0.2, "marreta": 0.55, "cortar": 0.05, "macarico": 0.25, "carro": 1 },
+ "alarme": { "chance": 0.45, "dura_s": 55, "cada_s": 2.5, "ruido": 75, "mudo": ["gazua", "macarico", "cortar"], "predios": ["farmacia", "mercadinho", "loja", "distribuidora", "banco", "shopping", "supermercado", "joalheria", "loja_caca_pesca", "posto", "laboratorio"] }
+}

@@ -1,0 +1,17 @@
+// Dentro da partida: chuva em três telhados, goteira, telhado do vizinho, ventilador e galo no lugar deles, ameaça atrás da parede e silêncio sem música.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { naProva } from './apoio_som.js';
+test('casa, telhado e parede na partida de verdade', { timeout: 58000 }, async (t) => {
+  const r = await naProva(async () => {
+    const M = await window.prova.mundo(), P = window.prova, s = { teto: {}, fontes: {} }, por = (sim, x, z, k = 0) => sim.jogador.por(x, z, k), sala = { x: 13.5, z: 34.5 };
+    // mesma chuva, mesma casa, três coberturas
+    for (const cobertura of ['zinco', 'telha', 'laje']) { const p = await M.partida({ hora: 15, clima: 'chuva', semente: 'telhado' }); por(p.sim, sala.x, sala.z); p.sim.mundo.predio(sala.x, sala.z, 0).cobertura = cobertura; const q = await M.tocar(p, 9, { ajustes: { volume_efeitos: 0, volume_corpo: 0, volume_musica: 0 } }), i = q.sr * 6; s.teto[cobertura] = { db: P.db(P.forca(q.e, i)), camadas: Object.keys(q.audio.ambientes()).filter((k) => k.startsWith('chuva')).join(' '), nivel: q.audio.ambientes()[`chuva_${cobertura}`] }; s.comodo = p.sim.mundo.comodo(sala.x, sala.z, 0)?.tipo; }
+    // quatro sons da casa: posição, volume que cai com a distância e timbre próprio
+    const anota = (q, id) => { const l = q.motor.registro.filter((e) => e.id === id); return l.map((e) => ({ dist: e.dist, vol: e.vol, lado: e.lado })); };
+    { const p = await M.partida({ hora: 15, clima: 'chuva' }), c = p.sim.mundo.comodo(sala.x, sala.z, 0); por(p.sim, sala.x, sala.z); const a = p.sim.ambiente.comodo(c); a.furo = 1; a.goteira = 1; const q = await M.tocar(p, 14, { olhar: (_, sim) => { sim.ambiente.comodo(c).goteira = 1; } }); s.fontes.goteira = anota(q, 'goteira'); }
+    { const p = await M.partida({ hora: 15, clima: 'chuva' }); p.sim.mundo.predio(sala.x, sala.z, 0).cobertura = 'zinco'; for (const d of [2, 5, 10]) { por(p.sim, 15.5, 38.5 + d); const q = await M.tocar(p, 1.5); (s.fontes.telhado ??= []).push(...anota(q, 'chuva_zinco').slice(0, 1)); } }
+    { const p = await M.partida({ hora: 15 }), v = p.sim.mundo.por({ tipo: 'ventilador', x: 16, z: 34 }) ?? [...p.sim.mundo.objetos.values()].find((w) => w.tipo === 'ventilador'); { p.sim.energia.funcionando = (w) => (w.id === v.id ? 1 : 0); for (const d of [1, 3, 6]) { por(p.sim, v.x + 0.5 - d * 0.6, v.z + 0.5 + d * 0.8); const q = await M.tocar(p, 2); (s.fontes.ventilador ??= []).push(...anota(q, 'ventilador').slice(0, 1)); } } }
+    { const p = await M.partida({ hora: 5, clima: 'limpo', onde: 'patio' }); s.regiaoGalo = p.sim.mapa.regiaoEm(p.sim.jogador.x, p.sim.jogador.z); const q = await M.tocar(p, 60); s.fontes.galo = anota(q, 'galo'); }
+    const fala = (id) => { const g = P.gravar(id, 0), m = P.medir(g.canais[0], g.sr); return Math.round(m.centro); }; s.timbre = Object.fromEntries(['goteira', 'chuva_zinco', 'ventilador', 'galo'].map((i) => [i, fala(i)])); return s;
+  }); t.diagnostic(JSON.stringify(r)); const { teto, fontes } = r; assert.ok(teto.zinco.db > teto.telha.db + 2, JSON.stringify(teto)); assert.ok(teto.zinco.db > teto.laje.db + 2);
+  for (const id of ['goteira', 'telhado', 'ventilador', 'galo']) assert.ok(fontes[id]?.length && fontes[id].every((e) => e.dist > 0 && e.vol > 0), `${id} sem fonte com lugar: ${JSON.stringify(fontes[id])}`); for (const id of ['telhado', 'ventilador']) for (let i = 1; i < fontes[id].length; i++) assert.ok(fontes[id][i].vol < fontes[id][i - 1].vol, `${id} não cai com a distância`);
+});

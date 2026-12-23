@@ -1,0 +1,1006 @@
+{
+ "forte": {
+  "nome": "pessoa.traco.forte",
+  "texto": "pessoa.traco.forte.texto",
+  "custo": 8,
+  "efeitos": {
+   "forca": 0.18,
+   "carga": 0.2,
+   "golpe": 0.12,
+   "soltar": 0.15
+  },
+  "incompativel": [
+   "fraco"
+  ]
+ },
+ "fraco": {
+  "nome": "pessoa.traco.fraco",
+  "texto": "pessoa.traco.fraco.texto",
+  "custo": -6,
+  "efeitos": {
+   "forca": -0.18,
+   "carga": -0.2,
+   "golpe": -0.1,
+   "soltar": -0.15
+  },
+  "incompativel": [
+   "forte"
+  ],
+  "some": {
+   "conta": "esforco",
+   "n": 2600
+  }
+ },
+ "folego_de_varzea": {
+  "nome": "pessoa.traco.folego_de_varzea",
+  "texto": "pessoa.traco.folego_de_varzea.texto",
+  "custo": 6,
+  "efeitos": {
+   "folego_gasto": -0.2,
+   "folego_recupera": 0.15
+  },
+  "incompativel": [
+   "asmatico",
+   "sedentario"
+  ]
+ },
+ "asmatico": {
+  "nome": "pessoa.traco.asmatico",
+  "texto": "pessoa.traco.asmatico.texto",
+  "custo": -7,
+  "efeitos": {
+   "folego_gasto": 0.28,
+   "folego_recupera": -0.25,
+   "tosse": 0.5
+  },
+  "incompativel": [
+   "folego_de_varzea"
+  ]
+ },
+ "sedentario": {
+  "nome": "pessoa.traco.sedentario",
+  "texto": "pessoa.traco.sedentario.texto",
+  "custo": -4,
+  "efeitos": {
+   "folego_gasto": 0.16,
+   "velocidade_correr": -0.05
+  },
+  "incompativel": [
+   "folego_de_varzea",
+   "perna_ligeira"
+  ],
+  "some": {
+   "conta": "corrida_m",
+   "n": 22000
+  }
+ },
+ "perna_ligeira": {
+  "nome": "pessoa.traco.perna_ligeira",
+  "texto": "pessoa.traco.perna_ligeira.texto",
+  "custo": 6,
+  "efeitos": {
+   "velocidade_correr": 0.1
+  },
+  "incompativel": [
+   "joelho_ruim",
+   "sedentario"
+  ]
+ },
+ "joelho_ruim": {
+  "nome": "pessoa.traco.joelho_ruim",
+  "texto": "pessoa.traco.joelho_ruim.texto",
+  "custo": -7,
+  "efeitos": {
+   "velocidade_correr": -0.12,
+   "velocidade_escada": -0.2,
+   "queda": 0.3,
+   "escalar": -0.15
+  },
+  "incompativel": [
+   "perna_ligeira",
+   "criado_em_laje"
+  ]
+ },
+ "calmo": {
+  "nome": "pessoa.traco.calmo",
+  "texto": "pessoa.traco.calmo.texto",
+  "custo": 6,
+  "efeitos": {
+   "panico": -0.3,
+   "estresse": -0.12,
+   "medo_mortos": -0.2
+  },
+  "incompativel": [
+   "ansioso"
+  ]
+ },
+ "ansioso": {
+  "nome": "pessoa.traco.ansioso",
+  "texto": "pessoa.traco.ansioso.texto",
+  "custo": -5,
+  "efeitos": {
+   "panico": 0.3,
+   "estresse": 0.18,
+   "sono_adormecer": 0.25
+  },
+  "incompativel": [
+   "calmo"
+  ],
+  "some": {
+   "conta": "sustos_vencidos",
+   "n": 40
+  }
+ },
+ "sono_leve": {
+  "nome": "pessoa.traco.sono_leve",
+  "texto": "pessoa.traco.sono_leve.texto",
+  "custo": 2,
+  "efeitos": {
+   "sono_leve": 0.45,
+   "sono_qualidade": -0.06
+  },
+  "incompativel": [
+   "sono_pesado"
+  ]
+ },
+ "sono_pesado": {
+  "nome": "pessoa.traco.sono_pesado",
+  "texto": "pessoa.traco.sono_pesado.texto",
+  "custo": -3,
+  "efeitos": {
+   "sono_leve": -0.5,
+   "sono_qualidade": 0.05
+  },
+  "incompativel": [
+   "sono_leve"
+  ]
+ },
+ "dorme_pouco": {
+  "nome": "pessoa.traco.dorme_pouco",
+  "texto": "pessoa.traco.dorme_pouco.texto",
+  "custo": 5,
+  "efeitos": {
+   "sono_necessidade": -0.18
+  },
+  "incompativel": [
+   "dorminhoco",
+   "insone"
+  ]
+ },
+ "dorminhoco": {
+  "nome": "pessoa.traco.dorminhoco",
+  "texto": "pessoa.traco.dorminhoco.texto",
+  "custo": -4,
+  "efeitos": {
+   "sono_necessidade": 0.22
+  },
+  "incompativel": [
+   "dorme_pouco"
+  ]
+ },
+ "insone": {
+  "nome": "pessoa.traco.insone",
+  "texto": "pessoa.traco.insone.texto",
+  "custo": -5,
+  "efeitos": {
+   "sono_adormecer": 0.9,
+   "sono_qualidade": -0.1
+  },
+  "incompativel": [
+   "dorme_pouco"
+  ]
+ },
+ "ronca": {
+  "nome": "pessoa.traco.ronca",
+  "texto": "pessoa.traco.ronca.texto",
+  "custo": -3,
+  "efeitos": {
+   "ronco": 0.7
+  },
+  "incompativel": []
+ },
+ "sonambulo": {
+  "nome": "pessoa.traco.sonambulo",
+  "texto": "pessoa.traco.sonambulo.texto",
+  "custo": -4,
+  "efeitos": {
+   "sonambulo": 0.12
+  },
+  "incompativel": []
+ },
+ "estomago_de_avestruz": {
+  "nome": "pessoa.traco.estomago_de_avestruz",
+  "texto": "pessoa.traco.estomago_de_avestruz.texto",
+  "custo": 4,
+  "efeitos": {
+   "estomago": 0.5
+  },
+  "incompativel": [
+   "estomago_fraco"
+  ]
+ },
+ "estomago_fraco": {
+  "nome": "pessoa.traco.estomago_fraco",
+  "texto": "pessoa.traco.estomago_fraco.texto",
+  "custo": -4,
+  "efeitos": {
+   "estomago": -0.45
+  },
+  "incompativel": [
+   "estomago_de_avestruz"
+  ]
+ },
+ "alergico_a_picada": {
+  "nome": "pessoa.traco.alergico_a_picada",
+  "texto": "pessoa.traco.alergico_a_picada.texto",
+  "custo": -3,
+  "efeitos": {
+   "alergia_picada": 1
+  },
+  "incompativel": []
+ },
+ "enxerga_mal": {
+  "nome": "pessoa.traco.enxerga_mal",
+  "texto": "pessoa.traco.enxerga_mal.texto",
+  "custo": -4,
+  "efeitos": {
+   "visao": -0.4,
+   "mira": -0.25,
+   "percepcao": -0.2
+  },
+  "incompativel": [
+   "vista_boa"
+  ],
+  "sem": "oculos",
+  "da": [
+   "oculos"
+  ]
+ },
+ "vista_boa": {
+  "nome": "pessoa.traco.vista_boa",
+  "texto": "pessoa.traco.vista_boa.texto",
+  "custo": 4,
+  "efeitos": {
+   "visao": 0.2,
+   "mira": 0.1,
+   "percepcao": 0.1
+  },
+  "incompativel": [
+   "enxerga_mal"
+  ]
+ },
+ "ouvido_bom": {
+  "nome": "pessoa.traco.ouvido_bom",
+  "texto": "pessoa.traco.ouvido_bom.texto",
+  "custo": 4,
+  "efeitos": {
+   "audicao": 0.35
+  },
+  "incompativel": [
+   "ouvido_ruim"
+  ]
+ },
+ "ouvido_ruim": {
+  "nome": "pessoa.traco.ouvido_ruim",
+  "texto": "pessoa.traco.ouvido_ruim.texto",
+  "custo": -5,
+  "efeitos": {
+   "audicao": -0.45,
+   "barulho": 0.08
+  },
+  "incompativel": [
+   "ouvido_bom"
+  ]
+ },
+ "olho_de_gato": {
+  "nome": "pessoa.traco.olho_de_gato",
+  "texto": "pessoa.traco.olho_de_gato.texto",
+  "custo": 4,
+  "efeitos": {
+   "visao_noturna": 0.35,
+   "medo_escuro": -0.3
+  },
+  "incompativel": [
+   "medo_do_escuro"
+  ]
+ },
+ "medo_de_altura": {
+  "nome": "pessoa.traco.medo_de_altura",
+  "texto": "pessoa.traco.medo_de_altura.texto",
+  "custo": -3,
+  "efeitos": {
+   "medo_altura": 1,
+   "equilibrio_alto": -0.4
+  },
+  "incompativel": [
+   "criado_em_laje"
+  ],
+  "some": {
+   "conta": "minutos_no_alto",
+   "n": 900
+  }
+ },
+ "medo_do_escuro": {
+  "nome": "pessoa.traco.medo_do_escuro",
+  "texto": "pessoa.traco.medo_do_escuro.texto",
+  "custo": -4,
+  "efeitos": {
+   "medo_escuro": 1
+  },
+  "incompativel": [
+   "olho_de_gato"
+  ],
+  "some": {
+   "conta": "minutos_no_escuro",
+   "n": 1800
+  }
+ },
+ "medo_de_sangue": {
+  "nome": "pessoa.traco.medo_de_sangue",
+  "texto": "pessoa.traco.medo_de_sangue.texto",
+  "custo": -4,
+  "efeitos": {
+   "medo_sangue": 1,
+   "curativo": -0.15
+  },
+  "incompativel": [],
+  "some": {
+   "conta": "curativos",
+   "n": 14
+  },
+  "fora_de": [
+   "tecnica_enfermagem"
+  ]
+ },
+ "medo_de_lugar_fechado": {
+  "nome": "pessoa.traco.medo_de_lugar_fechado",
+  "texto": "pessoa.traco.medo_de_lugar_fechado.texto",
+  "custo": -4,
+  "efeitos": {
+   "claustrofobia": 1
+  },
+  "incompativel": [],
+  "some": {
+   "conta": "minutos_em_subsolo",
+   "n": 1200
+  }
+ },
+ "mao_boa_para_planta": {
+  "nome": "pessoa.traco.mao_boa_para_planta",
+  "texto": "pessoa.traco.mao_boa_para_planta.texto",
+  "custo": 3,
+  "efeitos": {
+   "plantio": 0.3
+  },
+  "incompativel": [],
+  "habilidades": {
+   "agricultura": 1
+  }
+ },
+ "passo_de_gato": {
+  "nome": "pessoa.traco.passo_de_gato",
+  "texto": "pessoa.traco.passo_de_gato.texto",
+  "custo": 6,
+  "efeitos": {
+   "barulho": -0.25,
+   "barulho_acao": -0.15
+  },
+  "incompativel": [
+   "destrambelhado"
+  ],
+  "habilidades": {
+   "furtividade": 1
+  }
+ },
+ "destrambelhado": {
+  "nome": "pessoa.traco.destrambelhado",
+  "texto": "pessoa.traco.destrambelhado.texto",
+  "custo": -5,
+  "efeitos": {
+   "barulho": 0.15,
+   "barulho_acao": 0.3,
+   "equilibrio": -0.3,
+   "derruba": 0.06,
+   "fabricar_erro": 0.25
+  },
+  "incompativel": [
+   "passo_de_gato",
+   "mao_firme",
+   "criado_em_laje"
+  ]
+ },
+ "come_pouco": {
+  "nome": "pessoa.traco.come_pouco",
+  "texto": "pessoa.traco.come_pouco.texto",
+  "custo": 4,
+  "efeitos": {
+   "fome": -0.2
+  },
+  "incompativel": [
+   "bom_de_garfo"
+  ]
+ },
+ "bom_de_garfo": {
+  "nome": "pessoa.traco.bom_de_garfo",
+  "texto": "pessoa.traco.bom_de_garfo.texto",
+  "custo": -3,
+  "efeitos": {
+   "fome": 0.28
+  },
+  "incompativel": [
+   "come_pouco"
+  ]
+ },
+ "pouca_sede": {
+  "nome": "pessoa.traco.pouca_sede",
+  "texto": "pessoa.traco.pouca_sede.texto",
+  "custo": 3,
+  "efeitos": {
+   "sede": -0.18
+  },
+  "incompativel": [
+   "muita_sede"
+  ]
+ },
+ "muita_sede": {
+  "nome": "pessoa.traco.muita_sede",
+  "texto": "pessoa.traco.muita_sede.texto",
+  "custo": -3,
+  "efeitos": {
+   "sede": 0.28
+  },
+  "incompativel": [
+   "pouca_sede"
+  ]
+ },
+ "cicatriza_bem": {
+  "nome": "pessoa.traco.cicatriza_bem",
+  "texto": "pessoa.traco.cicatriza_bem.texto",
+  "custo": 5,
+  "efeitos": {
+   "cicatriza": 0.4,
+   "sangra": -0.12
+  },
+  "incompativel": [
+   "cicatriza_mal"
+  ]
+ },
+ "cicatriza_mal": {
+  "nome": "pessoa.traco.cicatriza_mal",
+  "texto": "pessoa.traco.cicatriza_mal.texto",
+  "custo": -4,
+  "efeitos": {
+   "cicatriza": -0.35,
+   "sangra": 0.15
+  },
+  "incompativel": [
+   "cicatriza_bem"
+  ]
+ },
+ "nunca_adoece": {
+  "nome": "pessoa.traco.nunca_adoece",
+  "texto": "pessoa.traco.nunca_adoece.texto",
+  "custo": 5,
+  "efeitos": {
+   "imunidade": 0.35
+  },
+  "incompativel": [
+   "adoece_facil"
+  ]
+ },
+ "adoece_facil": {
+  "nome": "pessoa.traco.adoece_facil",
+  "texto": "pessoa.traco.adoece_facil.texto",
+  "custo": -5,
+  "efeitos": {
+   "imunidade": -0.35
+  },
+  "incompativel": [
+   "nunca_adoece"
+  ]
+ },
+ "aguenta_dor": {
+  "nome": "pessoa.traco.aguenta_dor",
+  "texto": "pessoa.traco.aguenta_dor.texto",
+  "custo": 5,
+  "efeitos": {
+   "dor": -0.3
+  },
+  "incompativel": [
+   "sente_tudo"
+  ]
+ },
+ "sente_tudo": {
+  "nome": "pessoa.traco.sente_tudo",
+  "texto": "pessoa.traco.sente_tudo.texto",
+  "custo": -4,
+  "efeitos": {
+   "dor": 0.3
+  },
+  "incompativel": [
+   "aguenta_dor"
+  ]
+ },
+ "mao_firme": {
+  "nome": "pessoa.traco.mao_firme",
+  "texto": "pessoa.traco.mao_firme.texto",
+  "custo": 4,
+  "efeitos": {
+   "fabricar_erro": -0.25,
+   "curativo": 0.15,
+   "mira": 0.08,
+   "arrombar": 0.1
+  },
+  "incompativel": [
+   "destrambelhado"
+  ]
+ },
+ "le_rapido": {
+  "nome": "pessoa.traco.le_rapido",
+  "texto": "pessoa.traco.le_rapido.texto",
+  "custo": 2,
+  "efeitos": {
+   "leitura": 0.5
+  },
+  "incompativel": [
+   "le_devagar"
+  ]
+ },
+ "le_devagar": {
+  "nome": "pessoa.traco.le_devagar",
+  "texto": "pessoa.traco.le_devagar.texto",
+  "custo": -2,
+  "efeitos": {
+   "leitura": -0.4
+  },
+  "incompativel": [
+   "le_rapido"
+  ],
+  "fora_de": [
+   "professora",
+   "servidor_publico"
+  ]
+ },
+ "aprende_rapido": {
+  "nome": "pessoa.traco.aprende_rapido",
+  "texto": "pessoa.traco.aprende_rapido.texto",
+  "custo": 6,
+  "efeitos": {
+   "aprendizado": 0.25
+  },
+  "incompativel": [
+   "cabeca_dura"
+  ]
+ },
+ "cabeca_dura": {
+  "nome": "pessoa.traco.cabeca_dura",
+  "texto": "pessoa.traco.cabeca_dura.texto",
+  "custo": -5,
+  "efeitos": {
+   "aprendizado": -0.25
+  },
+  "incompativel": [
+   "aprende_rapido"
+  ]
+ },
+ "bom_de_papo": {
+  "nome": "pessoa.traco.bom_de_papo",
+  "texto": "pessoa.traco.bom_de_papo.texto",
+  "custo": 4,
+  "efeitos": {
+   "carisma": 0.25,
+   "escambo": 0.15,
+   "solidao": 0.15
+  },
+  "incompativel": [
+   "na_sua"
+  ],
+  "habilidades": {
+   "conversa": 1
+  }
+ },
+ "na_sua": {
+  "nome": "pessoa.traco.na_sua",
+  "texto": "pessoa.traco.na_sua.texto",
+  "custo": -1,
+  "efeitos": {
+   "carisma": -0.2,
+   "solidao": -0.45
+  },
+  "incompativel": [
+   "bom_de_papo"
+  ]
+ },
+ "fumante": {
+  "nome": "pessoa.traco.fumante",
+  "texto": "pessoa.traco.fumante.texto",
+  "custo": -3,
+  "efeitos": {
+   "tabaco": 1,
+   "folego_gasto": 0.08,
+   "cheiro": 0.12
+  },
+  "incompativel": [
+   "faro_bom"
+  ]
+ },
+ "viciado_em_cafe": {
+  "nome": "pessoa.traco.viciado_em_cafe",
+  "texto": "pessoa.traco.viciado_em_cafe.texto",
+  "custo": -2,
+  "efeitos": {
+   "cafeina": 1
+  },
+  "incompativel": []
+ },
+ "bebe_demais": {
+  "nome": "pessoa.traco.bebe_demais",
+  "texto": "pessoa.traco.bebe_demais.texto",
+  "custo": -5,
+  "efeitos": {
+   "alcool": 1,
+   "sono_qualidade": -0.05
+  },
+  "incompativel": []
+ },
+ "friorento": {
+  "nome": "pessoa.traco.friorento",
+  "texto": "pessoa.traco.friorento.texto",
+  "custo": -2,
+  "efeitos": {
+   "frio": -0.3
+  },
+  "incompativel": []
+ },
+ "sofre_no_calor": {
+  "nome": "pessoa.traco.sofre_no_calor",
+  "texto": "pessoa.traco.sofre_no_calor.texto",
+  "custo": -2,
+  "efeitos": {
+   "calor": -0.3,
+   "suor": 0.15
+  },
+  "incompativel": [
+   "curtido_de_sol"
+  ]
+ },
+ "curtido_de_sol": {
+  "nome": "pessoa.traco.curtido_de_sol",
+  "texto": "pessoa.traco.curtido_de_sol.texto",
+  "custo": 3,
+  "efeitos": {
+   "calor": 0.3
+  },
+  "incompativel": [
+   "sofre_no_calor"
+  ]
+ },
+ "rei_da_gambiarra": {
+  "nome": "pessoa.traco.rei_da_gambiarra",
+  "texto": "pessoa.traco.rei_da_gambiarra.texto",
+  "custo": 4,
+  "efeitos": {
+   "gambiarra": 0.35,
+   "acao": 0.04
+  },
+  "incompativel": []
+ },
+ "sabe_arrumar_mochila": {
+  "nome": "pessoa.traco.sabe_arrumar_mochila",
+  "texto": "pessoa.traco.sabe_arrumar_mochila.texto",
+  "custo": 4,
+  "efeitos": {
+   "volume": 0.2,
+   "carga": 0.05
+  },
+  "incompativel": []
+ },
+ "rinite": {
+  "nome": "pessoa.traco.rinite",
+  "texto": "pessoa.traco.rinite.texto",
+  "custo": -2,
+  "efeitos": {
+   "tosse": 0.35
+  },
+  "incompativel": [
+   "faro_bom"
+  ]
+ },
+ "sua_muito": {
+  "nome": "pessoa.traco.sua_muito",
+  "texto": "pessoa.traco.sua_muito.texto",
+  "custo": -2,
+  "efeitos": {
+   "suor": 0.4,
+   "cheiro": 0.25,
+   "sede": 0.06
+  },
+  "incompativel": []
+ },
+ "faro_bom": {
+  "nome": "pessoa.traco.faro_bom",
+  "texto": "pessoa.traco.faro_bom.texto",
+  "custo": 2,
+  "efeitos": {
+   "olfato": 0.4
+  },
+  "incompativel": [
+   "fumante",
+   "rinite"
+  ]
+ },
+ "acha_coisa": {
+  "nome": "pessoa.traco.acha_coisa",
+  "texto": "pessoa.traco.acha_coisa.texto",
+  "custo": 4,
+  "efeitos": {
+   "saque": 0.15,
+   "revistar": 0.2
+  },
+  "incompativel": []
+ },
+ "criado_em_laje": {
+  "nome": "pessoa.traco.criado_em_laje",
+  "texto": "pessoa.traco.criado_em_laje.texto",
+  "custo": 4,
+  "efeitos": {
+   "equilibrio": 0.35,
+   "escalar": 0.25,
+   "queda": -0.15
+  },
+  "incompativel": [
+   "medo_de_altura",
+   "joelho_ruim",
+   "destrambelhado"
+  ],
+  "habilidades": {
+   "escalada": 1
+  }
+ },
+ "voz_de_comando": {
+  "nome": "pessoa.traco.voz_de_comando",
+  "texto": "pessoa.traco.voz_de_comando.texto",
+  "custo": 4,
+  "efeitos": {
+   "comando": 0.35,
+   "medo_mortos": -0.05
+  },
+  "incompativel": [
+   "hesitante",
+   "mandao"
+  ],
+  "habilidades": {
+   "lideranca": 2
+  }
+ },
+ "mandao": {
+  "nome": "pessoa.traco.mandao",
+  "texto": "pessoa.traco.mandao.texto",
+  "custo": -2,
+  "efeitos": {
+   "comando": 0.12,
+   "carisma": -0.3,
+   "estresse": 0.08
+  },
+  "incompativel": [
+   "voz_de_comando",
+   "hesitante"
+  ]
+ },
+ "hesitante": {
+  "nome": "pessoa.traco.hesitante",
+  "texto": "pessoa.traco.hesitante.texto",
+  "custo": -3,
+  "efeitos": {
+   "comando": -0.35,
+   "acao": -0.04
+  },
+  "incompativel": [
+   "voz_de_comando",
+   "mandao"
+  ]
+ },
+ "calejado": {
+  "nome": "pessoa.traco.calejado",
+  "texto": "pessoa.traco.calejado.texto",
+  "custo": 0,
+  "efeitos": {
+   "panico": -0.18,
+   "medo_mortos": -0.3
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "gelo_por_dentro": {
+  "nome": "pessoa.traco.gelo_por_dentro",
+  "texto": "pessoa.traco.gelo_por_dentro.texto",
+  "custo": 0,
+  "efeitos": {
+   "panico": -0.15,
+   "tristeza": 0.2,
+   "carisma": -0.12
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "trauma_do_agarrao": {
+  "nome": "pessoa.traco.trauma_do_agarrao",
+  "texto": "pessoa.traco.trauma_do_agarrao.texto",
+  "custo": 0,
+  "efeitos": {
+   "panico": 0.2,
+   "soltar": 0.12,
+   "pesadelo": 0.3
+  },
+  "incompativel": [],
+  "escolha": false,
+  "trauma": true,
+  "some": {
+   "conta": "noites_boas",
+   "n": 9
+  }
+ },
+ "trauma_da_noite": {
+  "nome": "pessoa.traco.trauma_da_noite",
+  "texto": "pessoa.traco.trauma_da_noite.texto",
+  "custo": 0,
+  "efeitos": {
+   "sono_adormecer": 0.4,
+   "pesadelo": 0.5,
+   "medo_escuro": 0.35
+  },
+  "incompativel": [],
+  "escolha": false,
+  "trauma": true,
+  "some": {
+   "conta": "noites_boas",
+   "n": 7
+  }
+ },
+ "trauma_do_fogo": {
+  "nome": "pessoa.traco.trauma_do_fogo",
+  "texto": "pessoa.traco.trauma_do_fogo.texto",
+  "custo": 0,
+  "efeitos": {
+   "medo_fogo": 1,
+   "panico": 0.06
+  },
+  "incompativel": [],
+  "escolha": false,
+  "trauma": true,
+  "some": {
+   "conta": "noites_boas",
+   "n": 14
+  }
+ },
+ "luto": {
+  "nome": "pessoa.traco.luto",
+  "texto": "pessoa.traco.luto.texto",
+  "custo": 0,
+  "efeitos": {
+   "tristeza": 0.3,
+   "tedio": 0.1,
+   "acao": -0.05
+  },
+  "incompativel": [],
+  "escolha": false,
+  "trauma": true,
+  "some": {
+   "conta": "noites_boas",
+   "n": 12
+  }
+ },
+ "peso_na_consciencia": {
+  "nome": "pessoa.traco.peso_na_consciencia",
+  "texto": "pessoa.traco.peso_na_consciencia.texto",
+  "custo": 0,
+  "efeitos": {
+   "sono_qualidade": -0.1,
+   "tristeza": 0.25,
+   "pesadelo": 0.35
+  },
+  "incompativel": [],
+  "escolha": false,
+  "trauma": true,
+  "some": {
+   "conta": "ajudas",
+   "n": 6
+  }
+ },
+ "sono_de_vigia": {
+  "nome": "pessoa.traco.sono_de_vigia",
+  "texto": "pessoa.traco.sono_de_vigia.texto",
+  "custo": 0,
+  "efeitos": {
+   "sono_leve": 0.25,
+   "sono_necessidade": -0.05
+  },
+  "incompativel": [
+   "sono_pesado"
+  ],
+  "escolha": false
+ },
+ "perna_de_escada": {
+  "nome": "pessoa.traco.perna_de_escada",
+  "texto": "pessoa.traco.perna_de_escada.texto",
+  "custo": 0,
+  "efeitos": {
+   "folego_gasto": -0.08,
+   "velocidade_escada": 0.12
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "mao_calejada": {
+  "nome": "pessoa.traco.mao_calejada",
+  "texto": "pessoa.traco.mao_calejada.texto",
+  "custo": 0,
+  "efeitos": {
+   "acao": 0.06,
+   "dor": -0.06,
+   "construir": 0.06
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "casca_grossa": {
+  "nome": "pessoa.traco.casca_grossa",
+  "texto": "pessoa.traco.casca_grossa.texto",
+  "custo": 0,
+  "efeitos": {
+   "dor": -0.12,
+   "sangra": -0.06
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "cicatriz_que_avisa": {
+  "nome": "pessoa.traco.cicatriz_que_avisa",
+  "texto": "pessoa.traco.cicatriz_que_avisa.texto",
+  "custo": 0,
+  "efeitos": {
+   "previsao": 0.35
+  },
+  "incompativel": [],
+  "escolha": false
+ },
+ "estomago_acostumado": {
+  "nome": "pessoa.traco.estomago_acostumado",
+  "texto": "pessoa.traco.estomago_acostumado.texto",
+  "custo": 0,
+  "efeitos": {
+   "estomago": 0.18
+  },
+  "incompativel": [
+   "estomago_de_avestruz"
+  ],
+  "escolha": false
+ },
+ "ouvido_de_rua": {
+  "nome": "pessoa.traco.ouvido_de_rua",
+  "texto": "pessoa.traco.ouvido_de_rua.texto",
+  "custo": 0,
+  "efeitos": {
+   "audicao": 0.15
+  },
+  "incompativel": [
+   "ouvido_ruim",
+   "ouvido_bom"
+  ],
+  "escolha": false
+ },
+ "ganhou_corpo": {
+  "nome": "pessoa.traco.ganhou_corpo",
+  "texto": "pessoa.traco.ganhou_corpo.texto",
+  "custo": 0,
+  "efeitos": {
+   "forca": 0.1,
+   "carga": 0.1
+  },
+  "incompativel": [
+   "fraco",
+   "forte"
+  ],
+  "escolha": false
+ }
+}

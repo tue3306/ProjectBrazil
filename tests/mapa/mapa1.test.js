@@ -1,0 +1,3 @@
+// Mundo salvo no mapa 1 abre igual: setores de todas as regiões, em três sementes, contra a referência congelada. O sul entra sozinho quando for gravado, no dia da entrega (ver mapa1.js).
+import test from 'node:test'; import assert from 'node:assert/strict'; import { conferirTudo } from './mapa1.js';
+test('o mapa 1 continua o mesmo, célula por célula e objeto por objeto', { timeout: 300000 }, async () => { const { n, ruins } = await conferirTudo(); assert.ok(n >= 120, `só ${n} setores conferidos`); assert.deepEqual(ruins.map((q) => `${q.setor} ${q.regiao} ${q.semente}: ${q.mudou.join(', ')}`), [], 'mudou no mapa 1. Veja o quê com: node tests/mapa/mapa1.js ver SETOR SEMENTE PASTA_DA_COPIA'); });

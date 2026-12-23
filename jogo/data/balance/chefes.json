@@ -1,0 +1,19 @@
+{
+  "tela_m": 34, "tirar_s": 3.2, "acorda_ao_tirar": 0.35, "tenta_s": 8, "desiste": 4,
+  "escudo": { "frente": 0.35, "firme": 0.25, "abre": 0.75, "aberto_s": 4, "costas": 2.2 },
+  "cofre": { "seca": 0.45, "alarme_s": 45 },
+  "mestra": { "portas": ["porta_metal", "porta_reforcada", "porta_enrolar", "portao_ferro"] },
+  "comandante": { "raio_m": 45, "cada_s": [14, 20], "aviso_s": 1.2, "apito_m": 90 },
+  "gerente": { "ve_m": 9, "conta_s": 11, "notas": 3 },
+  "carcereiro": { "ouve_m": 26, "para_s": 2.2, "contas": 2, "sair_s": 10 },
+  "regente": { "raio_m": 40, "manda": 3, "cada_s": [11, 17], "aviso_s": 1.6, "surdo_m": 55, "surdo_s": 6 },
+  "artilheiro": { "vel": 5.6, "aviso_s": 0.95, "cada_s": [5, 8], "dura_s": 3, "derruba_s": 1.8, "gravidade": 0.3, "tomba_s": 5, "ve_bola_m": 22, "gol_m": 2.6 },
+  "plantonista": { "exame_s": 3.4, "pressa": 1.25 },
+  "lavadeira": { "refaz_s": 0.05, "seca_s": 0.02, "larga_m": 24, "ve_m": 16 },
+  "maquinista": { "anda_m": 60, "cada_s": [9, 15], "aviso_s": 1.3, "buzina_m": 160, "pressa": 1.55, "ve_luz_m": 14 },
+  "unicos": {
+    "apito": { "segundos": 1.2, "pose": "beber", "som": "apito", "som_cada": 1.3, "som_m": 45, "raio_m": 32, "dura_s": 8, "espera_min": 30 },
+    "canto": { "segundos": 5, "pose": "falar", "som": "coro", "som_cada": 1.6, "som_m": 14, "dura_min": 12, "espera_min": 240 },
+    "trem": { "segundos": 2.5, "pose": "falar", "alcance_m": 420, "espera_min": 360 }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "alcance_m": 2.2, "cond_min": 0.12,
+  "divide": ["corda", "arame", "fio_cobre", "barbante", "lona", "lona_plastica", "chapa_zinco", "tela_arame", "mangueira", "cimento_saco", "areia_saco", "pneu_item", "camara_ar", "couro", "sucata_metal", "sucata_eletronica", "vergalhao", "cano_pvc", "corrente", "papelao_item", "carvao", "lencol", "toalha", "saco_estopa", "coco_seco", "arame_farpado", "telha", "tijolo", "bloco_concreto"],
+  "xp": { "por_hora": 1, "minimo": 0.12, "maximo": 1.6 },
+  "cozinha": {
+    "podre": 0.14,
+    "velho": 0.4,
+    "bocas": { "fogao": 4, "fogao_lenha": 3, "trailer_lanche": 4, "churrasqueira": 2, "fogueira": 2, "fogareiro": 1, "braseiro": 1, "tambor_fogo": 1, "padrao": 1 },
+    "forno": ["fogao", "fogao_lenha", "trailer_lanche"],
+    "chapa": ["churrasqueira", "fogueira", "tambor_fogo", "braseiro", "fogao_lenha", "fogao"],
+    "calor": {
+      "gas": { "forca": 1, "graus": 250, "prazer": 0 },
+      "lenha": { "forca": 0.86, "graus": 290, "prazer": 0.4 },
+      "alcool": { "forca": 0.62, "graus": 170, "prazer": -0.1 }
+    },
+    "aquece": 0.36, "massa_fogao": 0.35, "esfria_min": 34, "cozinha_de": 84, "frita_de": 125, "ferve_de": 95,
+    "evapora_l_min": 0.011, "evapora_pressao": 0.0022, "pressao_rapidez": 2.5, "pressao_solta": 107,
+    "ponto": { "cru": 0.6, "quase": 0.92, "passa": 1.45, "desmancha": 2.3 },
+    "passa_seco": 0.18,
+    "mexer": { "gruda_min": 0.035, "solta": 0.45, "segundos": 5 },
+    "queima_min": 0.055, "queima_grudado": 0.02, "queimado": 0.55, "carvao": 1.4,
+    "fogo_oleo_min": 0.03, "fogo_forca": 0.35,
+    "estoura": { "queimou": 0.5, "chance_min": 0.07, "raio_m": 1.6, "alcance_som": 45, "queimadura": [0.25, 0.55] },
+    "qualidade": { "base": 0.5, "nivel": 0.05, "abaixo": 0.12, "escuro": 0.16, "cansaco": 0.12, "panico": 0.14, "sorte": 0.07, "chute": 2 },
+    "erro": { "base": 0.04, "abaixo": 0.1, "nivel": 0.006, "prazer": -1.4 },
+    "aproveita": { "base": 0.86, "nivel": 0.011, "porcoes": 0.35 },
+    "prazer": { "tempero": 0.5, "sem_tempero": -0.6, "gordura": 0.2, "mistura": 0.45, "troca": -0.35, "troca_max": -0.9, "qualidade": 2, "duro": -1.4, "passado": -0.9, "grudou": -0.8, "lata": -0.4, "requentado": -0.4, "velho": -0.6, "min": -3, "max": 5.5 },
+    "contamina": { "velho": 0.45, "podre": 0.9, "fogo_mata": 0.12, "cru": 0.5, "agua_crua": 0.35, "agua_turva": 0.6, "sujo": 0.12, "quimica": 0.7 },
+    "brava": { "cozida": 0.55, "crua": 1 },
+    "apito": { "graus": 105, "cada_min": 3, "alcance": 15 },
+    "queimada_kcal": 0.35, "queimada_prazer": -2,
+    "prato": { "sai_a": 88, "esfria_min": 30, "ambiente": 24, "quente": 50, "morno": 34 },
+    "requentar": { "minutos": 4, "graus": 78, "mata": 0.35 },
+    "porcoes_escala": [0.34, 2],
+    "gosto": { "estresse": 0.035, "tedio": 0.06, "tristeza": 0.02 },
+    "lavar": { "litros": 0.4, "segundos": 8 },
+    "avisa_m": 7, "avisa_queimado_m": 16,
+    "cheiro": { "sei_m": 24, "cozinhando": 0.45, "fritura": 0.62, "carne": 0.15, "queimado": 0.8, "cafe": 0.35, "agua": 0, "varal": 0.14, "raio_m": 24 }
+  },
+  "cura": {
+    "varal_kg": 4, "jirau_kg": 6,
+    "sol": 1, "vento": 0.3, "umido_de": 0.55, "umido_ate": 0.92, "coberto": 0.3,
+    "chuva_volta": 0.35, "fumaca": 1, "fumaca_m": 1.7, "mosca_h": 0.012, "mosca_salgado": 0.15, "mofo_de": 0.8, "mofo_h": 0.02, "conservar": 0.6, "recolher_s": 5, "pendurar_s": 6
+  },
+  "capricho": {
+    "gambiarra": { "tempo": 0.42, "material": 0.7, "base": 0.36, "teto": 0.6, "erro": 0.04 },
+    "bem_feito": { "tempo": 1, "material": 1, "base": 0.68, "teto": 1, "erro": 0 }
+  },
+  "qualidade": { "nivel": 0.04, "abaixo": 0.1, "bancada": 0.09, "sem_bancada": -0.03, "escuro": -0.26, "escuro_de": 0.35, "cansaco": -0.22, "cansaco_de": 55, "dor": -0.15, "panico": -0.2, "cercado": -0.12, "ferramenta": 0.1, "material": 0.18, "sorte": 0.05, "min": 0.12 },
+  "tempo": { "nivel": 0.045, "falta": 0.14, "minimo": 0.55, "bancada": 0.85, "escuro": 1.35, "serra": 0.6 },
+  "erro": { "base": 0.02, "abaixo": 0.13, "nivel": 0.01, "escuro": 0.08, "cansaco": 0.24, "cercado": 0.06, "panico": 0.1, "max": 0.7, "perde": 0.45, "salva": 0.5, "pior": 0.55 },
+  "escuro_nao_da": 0.05,
+  "cercado_m": 7,
+  "projeto_min": 60, "projeto_volta": 0.8,
+  "prazo": { "base": 0.75, "qualidade": 0.6, "avisa": 0.28, "sobra": 0.6, "pancada_h": 4 },
+  "ferramenta_gasta_h": 0.012,
+  "esforco": { "folego": 0.02, "kcal_h": 70 },
+  "acerto": { "estresse": 0.02, "tedio": 0.05 },
+  "rasgar": { "retalho_kg": 0.05, "rende": 0.72, "sem_corte": 0.6, "segundos": 5, "max": 12 },
+  "desmontar": {
+    "motor_w": 85, "perde_cond": 0.45, "obra": 0.5, "fator_vida": 1, "minutos_devolve": 15, "minutos_max": 60,
+    "materiais": { "madeira": "madeira", "metal": "metal", "tecido": "tecido", "palha": "tecido", "corda": "tecido" },
+    "madeira": { "volta": { "tabua": 0.016, "sarrafo": 0.012, "prego": 0.045 }, "ferramentas": ["#martelo|#alavanca|#marreta|#serrote|#machado"], "minutos_vida": 0.16, "som": "martelo" },
+    "metal": { "volta": { "sucata_metal": 0.012, "parafuso": 0.035 }, "ferramentas": ["#chave_inglesa|#chave_fenda|#marreta|#alavanca"], "minutos_vida": 0.17, "som": "latas" },
+    "tecido": { "volta": { "retalho": 0.085, "sarrafo": 0.01 }, "ferramentas": ["#faca|#facao|tesoura"], "minutos_vida": 0.16, "som": null },
+    "eletrico": { "volta": { "sucata_eletronica": 1.2, "fio_cobre": 0.5 } },
+    "max": { "tabua": 4, "sarrafo": 3, "prego": 12, "sucata_metal": 3, "parafuso": 8, "retalho": 10 }
+  },
+  "partes": {
+    "conjuntos": {
+      "cabo_lamina": { "cabo": { "gasta": 0.4 }, "lamina": { "gasta": 1 } },
+      "cabo_cabeca": { "cabo": { "gasta": 1 }, "cabeca": { "gasta": 0.45 } },
+      "cano_mecanismo": { "cano": { "gasta": 0.5 }, "mecanismo": { "gasta": 1 } }
+    },
+    "itens": {
+      "facao": "cabo_lamina", "faca_cozinha": "cabo_lamina", "peixeira": "cabo_lamina", "foice": "cabo_lamina", "serrote": "cabo_lamina", "tesoura": "cabo_lamina", "cutelo": "cabo_lamina", "lanca_facao": "cabo_lamina", "faca_improvisada": "cabo_lamina", "faca_combate": "cabo_lamina",
+      "machado": "cabo_cabeca", "machadinha": "cabo_cabeca", "machadinha_improvisada": "cabo_cabeca", "enxada": "cabo_cabeca", "pa": "cabo_cabeca", "martelo": "cabo_cabeca", "marreta": "cabo_cabeca", "martelo_improvisado": "cabo_cabeca", "picareta": "cabo_cabeca", "ancinho": "cabo_cabeca", "forcado": "cabo_cabeca", "colher_pedreiro": "cabo_cabeca",
+      "revolver": "cano_mecanismo", "espingarda": "cano_mecanismo", "garrucha": "cano_mecanismo", "pistola": "cano_mecanismo", "carabina": "cano_mecanismo", "fuzil": "cano_mecanismo", "submetralhadora": "cano_mecanismo", "escopeta_repeticao": "cano_mecanismo", "pistola_pesada": "cano_mecanismo", "fuzil_ferrolho": "cano_mecanismo"
+    },
+    "conserta": { "afiar": ["lamina", "cabeca"], "amarrar_de_novo": ["cabo"], "limpar_arma": ["mecanismo"], "desentortar": ["cabeca"] },
+    "fora": ["cabo_novo"],
+    "doador_min": 15,
+    "troca": {
+      "cabo": { "papeis": [{ "papel": "cabo", "aceita": ["#madeira_fina"] }, { "papel": "fixa", "aceita": ["#fixa*0.5"] }], "ferramentas": ["#faca|#facao|#serrote|tesoura"], "minutos": 20, "habilidade": "carpintaria", "nivel": 0, "dificuldade": 0.2 },
+      "lamina": { "papeis": [{ "papel": "chapa", "aceita": ["sucata_metal*2", "barra_ferro"] }, { "papel": "fixa", "aceita": ["#fixa*0.5"] }], "ferramentas": ["#martelo|#marreta", "#afia|tijolo|pedra"], "minutos": 45, "habilidade": "mecanica", "nivel": 2, "dificuldade": 0.4 },
+      "cabeca": { "papeis": [{ "papel": "ferro", "aceita": ["sucata_metal*3", "barra_ferro", "vergalhao*2"] }, { "papel": "fixa", "aceita": ["#fixa*0.5"] }], "ferramentas": ["#martelo|#marreta"], "minutos": 50, "habilidade": "mecanica", "nivel": 2, "dificuldade": 0.4 }
+    }
+  },
+  "conserto": { "bem_feito": 1.2, "gambiarra": 0.75, "gambiarra_perda": 1.7, "nivel": 0.05, "teto_min": 0.25, "pequeno": 0.03 },
+  "brasa": { "minutos": 330, "chuva": 5, "aviso": 0.2 },
+  "filtro": { "segundos_l": 7, "tira_turva": 0.85, "contato": 0.35, "coador": 0.45 },
+  "apito_isca": { "espera_min": 4, "toca_s": 75, "cada_s": 3, "alcance_m": 42 },
+  "armadilhas": {
+    "cada_s": 0.2, "armar_s": 9, "recolher_s": 6,
+    "pregos": { "usos": 6 },
+    "laco": { "raio": 0.45, "segura_s": [35, 95], "gasta": 0.5, "dano": 3 },
+    "caca": { "chance_h": 0.035, "isca": 2.4, "mato": 2.2, "dentro": 0, "noite": 1.4, "gente_m": 9, "laco": 0.7, "foge_h": 30 }
+  },
+  "funcoes": {
+    "tempera": {"medidas":["alho","cebola","tempero_caseiro*0.02kg","tucupi*0.1kg","pimenta","tomate_seco*2","sal*0.01kg","#tempero*0.02kg"],"menos":["acucar","melado","mel"]},
+    "gordura_panela": {"medidas":["oleo*0.03kg","banha*0.03kg","margarina*0.04kg"]},
+    "adoca": {"medidas":["acucar*0.04kg","rapadura*0.05kg","melado*0.05kg","mel*0.05kg","leite_condensado*0.2kg"]},
+    "leite": {"medidas":["leite_fresco*0.5kg","leite_caixa*0.5kg","leite_po*0.08kg","coco_verde","coco_seco*0.5"]},
+    "carnes": {"medidas":["carne_crua*0.5kg","frango_cru*0.5kg","carne_caca*0.5kg","linguica*0.35kg","charque*0.35kg","carne_defumada*0.3kg","carne_seca*0.3kg","salsicha_lata","carne_lata","#carne*0.4kg"],"menos":["visceras"]},
+    "peixes": {"medidas":["peixe_cru*0.5kg","caranguejo*3","peixe_salgado*0.3kg","peixe_defumado*0.3kg","sardinha_lata*2","atum_lata*2","#peixe*0.4kg"]},
+    "proteinas": {"medidas":["carne_crua*0.5kg","frango_cru*0.5kg","carne_caca*0.5kg","linguica*0.35kg","charque*0.35kg","carne_defumada*0.3kg","carne_seca*0.3kg","peixe_cru*0.5kg","ovo*4","salsicha_lata","sardinha_lata*2","#proteina*0.4kg"],"menos":["leite_fresco","leite_po","leite_caixa","feijao_cru_1kg","visceras","racao","racao_lata"]},
+    "legumes": {"medidas":["batata*4","abobora*0.8kg","tomate*5","milho_lata*2","ervilha_lata*2","couve*3","mandioca*0.6kg","#legume*0.6kg"],"menos":["conserva_legumes"]},
+    "frutas": {"medidas":["banana*4","manga*2","laranja*3","mamao*0.6kg","goiaba*4","caju*4","abacaxi*0.6kg","#fruta*0.5kg"],"menos":["pequi","coco_verde","coco_seco"]},
+    "amarra": {"medidas":["barbante","arame*0.4","corda*0.4","fita_silver*4u","fio_cobre*0.4","retalho*3","fita_isolante*7u"]},
+    "cabo": {"medidas":["cabo_vassoura","sarrafo","cano_pvc","cabo_quebrado*2"]},
+    "madeira_fina": {"medidas":["sarrafo","lenha","cabo_vassoura","cabo_quebrado*2","tabua*0.5"]},
+    "fixa": {"medidas":["prego*4","parafuso*3","arame*0.4","fita_silver*4u"]},
+    "fita_cola": {"medidas":["fita_silver*4u","fita_isolante*6u"]},
+    "chapa": {"medidas":["sucata_metal","chapa_zinco*0.4","tela_arame*0.8"]},
+    "pano_corte": {"medidas":["retalho*2","lencol*0.25","toalha*0.4","saco_estopa*0.4","#pano*0.15kg"],"menos":["pano_limpo","atadura_suja","cobertor","roupa_crianca","poncho_cobertor","fralda","pelucia","saco_dormir","rede_dormir"]},
+    "linha_agulha": {"medidas":["agulha_linha*4u","kit_sutura*2u"]},
+    "papel_velho": {"medidas":["jornal*2","papelao_item","revista*2","caderno"]},
+    "lamina": {"medidas":["faca_cozinha","peixeira","tesoura","chave_fenda","faca_improvisada","#caco"]},
+    "pote": {"medidas":["lata_vazia","garrafa_agua","vidro_conserva","garrafa_pet"]},
+    "plastico_fino": {"medidas":["saco_plastico*2","sacola_plastica*3","lona_plastica*0.3","lona*0.2"]},
+    "bigorna": {"medidas":["tijolo","bloco_concreto","pedra","#marreta","panela_pressao","pe_de_cabra","macaco_carro"]}
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "notas": "O CORDAO: o gas verde em volta da regiao. linha = onde o ar mata (folga 0), sempre a pelo menos recuo_m do fim do mapa, para o fim nunca aparecer na tela; ondula e segue vale e estrada. faixa = o aviso antes da linha. dose = quanto o ar da faixa pesa. fases = de 0 a 1 de intoxicacao. fim = depois da linha: linha_s segundos ate cair, com mascara_s a mais so para a melhor mascara. Medido em tools/medir-cordao.mjs; a conta do recuo esta em docs/construcao/ESTADO_CORDAO.md.",
+ "linha": { "recuo_m": 225, "canto_m": 540, "ondas": [[1150, 74], [430, 34], [165, 18], [64, 8]], "vale_m": 20, "via_m": 16, "via_larga_m": 34, "fim_da_casa_m": 40 },
+ "faixa": { "gas_m": 112, "aviso_m": 250, "vista_m": 420, "nasce_m": 150 },
+ "dose": { "expoente": 1.15, "encher_s": 34, "corre": 1.2, "carro": 0.75, "limpa_s": 75, "mascara": 0.9, "pano_molhado": 0.2, "molhado_de": 0.3, "gasta_s": 420, "cai_s": 4.5 },
+ "fases": [0.03, 0.13, 0.3, 0.48, 0.66, 0.84],
+ "corpo": { "velocidade": 0.42, "visao": 0.55, "equilibrio": 0.6, "percepcao": 0.4, "reacao": 0.4, "corre_ate": 0.6, "balanco_m_s": 0.7, "joelho_s": 1.7, "joelho_cada_s": 7 },
+ "fim": { "linha_s": 3, "mascara_s": 3, "volta_s": 7, "pesa": 0.62, "tropeca_em": 0.42, "minimo": 0.6, "sobe_m": 27 },
+ "tosse": { "cada_s": [9, 3.2], "alcance_m": [9, 26], "sequela_cada_s": [26, 60], "sequela_alcance_m": 17 },
+ "sequela": { "de": 0.28, "horas": 5, "folego": 0.35 },
+ "carro": { "engasga_em": 0.3, "engasga_cada_s": [1.4, 3.6], "trava_g": [0.36, 0.95], "trava_s": 3, "barco_freia": 0.55 },
+ "outros": { "gente_para_m": 95, "gente_fala_min": 25, "bicho_foge_m": 70, "sereno_muda_s": 14, "sai_cada_s": [55, 150], "sai_longe_m": [30, 52], "sai_max": 3, "sai_quantos": [1, 2] },
+ "radio": { "descanso_min": 14, "chance_min": 0.16 },
+ "mapa": { "bloco_m": 256, "ve_m": 330 },
+ "antigo": { "casa_m": 34, "pessoa_m": 46 },
+ "recuos": [
+  { "id": "norte_do_eixo", "pontos": [[700, 456], [862, 462]], "r": 70 },
+  { "id": "quartel_divisa", "pontos": [[651, 408], [755, 452]], "r": 60 },
+  { "id": "abrigo_nove", "pontos": [[440, 545], [440, 800]], "r": 60 },
+  { "id": "povo_da_vereda", "x": 566, "z": 1606, "r": 90 },
+  { "id": "ruina_fazenda", "x": 470, "z": 2616, "r": 50 },
+  { "id": "poco_alto", "pontos": [[1400, 452], [1880, 452]], "r": 60 },
+  { "id": "estrada_do_sul", "pontos": [[676, 7640], [880, 7780], [1080, 7836], [1264, 7848], [1540, 7848], [1980, 7853], [2440, 7844], [2620, 7806], [2800, 7740]], "r": 30 }
+ ]
+}

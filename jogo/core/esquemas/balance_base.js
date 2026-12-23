@@ -1,0 +1,34 @@
+// Esquema de data/balance/base.json: obra, reforço, estrutura, armadilha, manutenção e casa. A linguagem dos tipos está em core/dados.js.
+const N = 'numero>=0', P = 'numero>0', F = 'numero0a1', FAIXA = 'lista:numero';
+const MATERIAIS = ['madeira', 'metal', 'vidro', 'tecido', 'plastico', 'tijolo', 'cimento', 'barro', 'terra', 'outro'], MODOS = ['batida', 'corte', 'fogo', 'carro', 'marreta'];
+const campos = (lista, tipo) => Object.fromEntries(lista.map((k) => [k, tipo]));
+const estrutura = { kg: P, vao: 'inteiro', fragil: 'bool', material: 'texto', cai: 'id:moveis?', dano: N, gravidade: F, sem_apoio_min: P }, desgaste = { base: F, umido: F, corte_umidade: F, chuva: F, cupim: 'numero0a1?', cupim_chance_dia: 'numero0a1?', maresia: 'numero>0?', sol: 'numero0a1?' }, fere = { dano: P, gravidade: F };
+export default { forma: 'objeto', campos: {
+  notas: 'texto', alcance_m: P, minimo_s: P, aviso_em: FAIXA, aviso_dist_m: P,
+  habilidade: { tempo_nivel: N, tempo_base: P, falta_por_nivel: N, folga_niveis: 'inteiro', aprende_min: N, escuro: F, escuro_tempo: P, chuva_tempo: P, folego_min: N, kcal_min: N },
+  qualidade: { base: F, nivel: F, bem_feito: F, gambiarra: F, escuro: F, chuva: F, molhado: F, ferramenta_ruim: F, min: F, vida: FAIXA },
+  gambiarra: { tempo: F, material: F, vida: F, gasta: P, conserto: F, improvisa: 'qualquer' },
+  tabua: { vida: P, max: 'inteiro', pregos: 'inteiro', min: P, tirar_min: P, volta_prego: F, volta_tabua: F },
+  reforco: { chapa: P, grade: P, ferrolho: P, corrente: P, escora: P, lona: N, plastico: N, tirar_min: P, volta: F },
+  resistencia: campos(MATERIAIS, campos(MODOS, N)), pressao: { janela_s: P, por_corpo: N, maximo: P }, paredes: 'qualquer',
+  marreta: { golpe_min: P, nivel: F, sem_marreta: P },
+  conserto: { min_por_tabua: P, vida_por_material: P, minimo: F, volta: FAIXA, quebrada_extra: N },
+  estrutura: { tipos: campos(['concreto', 'armado', 'existente', 'tabua', 'ponte', 'telha', 'zinco', 'lona'], estrutura), vizinho: F, perda_vao: F, corpo_kg: P, agachado: F, avisa_em: F, aviso_min: P, tapar_min: P, trinca_min: F, trinca_cede: P, fragil_s: P, revisa_raio: 'inteiro' },
+  peso_m3: 'mapa:numero>0', cura: { frio_mult: P, calor_mult: P, seco_perde: F, chuva_perde: F, chuva_min: F, pisada_ate: F, pisada_perde: F, molhada: F, vida_ini: F, lavou_em: F },
+  gasto: campos(['madeira', 'metal', 'tecido', 'barro', 'tijolo', 'cimento'], desgaste), manter: { tratada: F, tratada_dias: P, avisa_em: F, vida_min: F, grava: F, min: 'inteiro', devolve: F, fita_dias: P }, manta: { tapa: F },
+  arrasto: { max_kg: P, por_kg_min: N, min: P, som_kg: N, ajuda: F, carga_ajuda_kg: P, passos: 'inteiro', empilha_max: 'inteiro', empilha_soma: F, empilha_min: P, empilha_kg: P, fixos: 'lista:id:moveis', soltos: 'lista:id:moveis', pesos: 'mapa:numero>0', encosta_kg: P, encosta_max: F, encosta_pilha: F, encosta_racha: F, encosta_alto: P, empurra_kg: P, empurra_pancadas: 'inteiro' },
+  espiar: { min: P, alcance_m: P, raio_m: P }, alarme: { latas_m: P, sino_m: P, espera_s: P, acorda: F },
+  armadilha: { armadilha_latas: { som_m: P, cai: F }, armadilha_pregos: { ...fere, sujo: F, usos: 'inteiro', lerdeza_s: N }, fosso: { ...fere, cai_s: P, chance: F, agachado: F }, corda_tropeco: { ...fere, cai_s: P, chance: F, agachado: F, usos: 'inteiro' }, estacas: { ...fere, cada_s: P }, cavalete_farpado: { ...fere, cada_s: P }, cacos: { ...fere, sujo: F }, farpado: { ...fere, sujo: F }, rearmar_min: P, chapa_choque: { cai_s: P, usos: 'inteiro' }, choque: { fio_m: P, cai_s: P }, torreta: { olha_s: P, alcance_m: P, arco: P, pontaria: F, perde_m: F, cada_s: P, gasta: N }, corda_gatilho: { min: P, raio_m: P, chance: F } },
+  isca: { olhar_m: P, cada_min: 'inteiro', dano: N }, corpos: { cova_min: P, ensacar_min: P, queima_min: P, sangue: F, alivio: F, peso_trauma: F, exposicao: F }, lixo: { enterrar_min: P, jogar_min: P, alcance_m: P, cacamba_max: 'inteiro' }, dedetizar: { min: P, mata: F, caseiro: F },
+  arvore: { vida_min: P, serrote: P, facao: P, queda_dano: P, lenha_m: P, tronco_alto: P, tabuas: FAIXA, sarrafos: FAIXA, lenha_tronco: FAIXA, serrar_min: P, bambu_min: P, bambu: FAIXA }, composta: { dias: P, adubo: 'inteiro', cabe: 'inteiro' },
+  mutirao: { alcance_m: P, por_pessoa: P, max: 'inteiro', sozinho: P, nivel: F, teto: P, busca_m: P }, comodo: { max_celulas: 'inteiro' }, obra: { volta: F, desmancha_min: P, abastece_min: P, no_alto: 'lista:id:moveis' }, descobrir: { min: P, folga: 'inteiro' }, pintura: { movel_parte: F, movel_min: P, movel_humor: F },
+  seguranca: { porta_fraca: F, janela_aberta: F, janela_vidro: F, sem_porta: F, rombo: F, alto: F, alarme: F, vida_boa: P },
+  subir: { min_m: P, max_m: P, alcance_m: P, apoio_min: P, braco_m: P, braco_nivel: N, forca_min: N, escada_min: P, ruido_m: P, degrau_quebra: F, apoio_min_t: P, risco: F, risco_nivel: F, risco_chuva: F, recolhe_min: P, arvore_alto: P, arvore_vida: P, ponte_vel: P, ponte_cai_s: F },
+  lar: { quintal_m: P, acampamento_m: P, kcal_dia: P, capricho: P, olha_min: 'inteiro', saudade_min: P, alivio: F, conforto_h: F, pintado: F },
+}, extra(b, tudo, erro) {
+  const et = new Set(); for (const i of Object.values(tudo.itens || {})) for (const e of i.etiquetas || []) et.add(e); const existe = (c) => !tudo.itens || c === 'agua' || Object.hasOwn(tudo.itens, c) || et.has(c); const par = (l) => Array.isArray(l) && l.length === 2 && l[0] <= l[1];
+  for (const [f, sub] of Object.entries(b.gambiarra?.improvisa || {})) for (const c of `${f}|${sub}`.split('|')) if (!existe(c)) erro(`gambiarra › improvisa › ${f}`, `sem item nem etiqueta: ${c}`);
+  for (const [nome, p] of Object.entries(b.paredes || {})) { const o = `paredes › ${nome}`; if (!(p.vida > 0)) erro(o, 'falta vida maior que 0'); if (!(p.marreta_min > 0)) erro(o, 'falta marreta_min maior que 0'); if (!['nada', 'quebrada'].includes(p.deixa)) erro(o, 'deixa precisa ser nada ou quebrada'); if (!b.resistencia?.[p.material]) erro(o, `material sem resistência: ${p.material}`); for (const m of Object.keys(p.sobra || {})) if (tudo.moveis && !tudo.moveis[m]) erro(o, `sobra que não existe em moveis: ${m}`); for (const [i, l] of Object.entries(p.volta || {})) if (!existe(i) || !par(l)) erro(o, `volta inválida: ${i}`); }
+  for (const [o, l] of [['qualidade › vida', b.qualidade?.vida], ['conserto › volta', b.conserto?.volta], ['arvore › tabuas', b.arvore?.tabuas], ['arvore › sarrafos', b.arvore?.sarrafos], ['arvore › lenha_tronco', b.arvore?.lenha_tronco], ['arvore › bambu', b.arvore?.bambu]]) if (!par(l)) erro(o, 'precisa de dois números, do menor para o maior');
+  for (const m of Object.keys(b.arrasto?.pesos || {})) if (tudo.moveis && !tudo.moveis[m]) erro('arrasto › pesos', `móvel que não existe: ${m}`); if (!(b.aviso_em || []).every((v, i, l) => v > 0 && v < 1 && (!i || v < l[i - 1]))) erro('aviso_em', 'frações de 0 a 1, da maior para a menor');
+} };

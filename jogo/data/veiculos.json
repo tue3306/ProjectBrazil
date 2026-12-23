@@ -1,0 +1,184 @@
+{
+  "hatch": {
+    "nome": "veiculos.modelo.hatch", "classe": "carro", "conjunto": "carro", "comp": 3.84, "larg": 1.66, "alto": 1.45, "eixo_d": 1.22, "eixo_t": -1.2, "bitola": 0.7, "roda_r": 0.29,
+    "massa": 930, "forca": 4100, "potencia": 48, "vmax": 37, "re": 6, "marchas": 5, "curva": 0.78, "mao": 1, "gira": 1, "tomba": 1.7, "esterco": 0.6, "freio": 7.6, "tracao": 0.6, "aderencia": 1, "sobe": 0.32, "rampa": 0.42, "vau": 0.35,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 45, "consumo_l_min": 1.1, "som": 60, "lataria": 1, "fechado": 0.9, "escondido": 0.35,
+    "bancos": [{ "dx": -0.37, "dz": 0.12, "porta": "esq" }, { "dx": 0.37, "dz": 0.12, "porta": "dir" }, { "dx": -0.37, "dz": -0.74, "porta": "esq" }, { "dx": 0.37, "dz": -0.74, "porta": "dir" }], "assento": 0.42,
+    "carga": { "vol": 230, "kg": 320, "onde": "tras" }, "loot": "mala_popular", "conforto": 0.45, "faroleste": 0.62, "empurra": true, "cores": ["#8c8f8d", "#6f1f1c", "#2f3f52", "#d0cbbd", "#3a3a38", "#7d6a45", "#4d5a48"], "peso_sorte": 30
+  },
+  "sedan": {
+    "nome": "veiculos.modelo.sedan", "classe": "carro", "conjunto": "carro", "comp": 4.4, "larg": 1.72, "alto": 1.42, "eixo_d": 1.34, "eixo_t": -1.28, "bitola": 0.73, "roda_r": 0.3,
+    "massa": 1120, "forca": 4700, "potencia": 66, "vmax": 42, "re": 6, "marchas": 5, "curva": 0.8, "mao": 0.95, "gira": 0.95, "tomba": 1.9, "esterco": 0.58, "freio": 7.8, "tracao": 0.6, "aderencia": 1.02, "sobe": 0.3, "rampa": 0.4, "vau": 0.34,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 50, "consumo_l_min": 1.3, "som": 62, "lataria": 1.1, "fechado": 0.9, "escondido": 0.35,
+    "bancos": [{ "dx": -0.38, "dz": 0.2, "porta": "esq" }, { "dx": 0.38, "dz": 0.2, "porta": "dir" }, { "dx": -0.38, "dz": -0.68, "porta": "esq" }, { "dx": 0.38, "dz": -0.68, "porta": "dir" }], "assento": 0.42,
+    "carga": { "vol": 420, "kg": 380, "onde": "tras" }, "loot": "mala_familia", "conforto": 0.5, "faroleste": 0.65, "empurra": true, "cores": ["#23272a", "#9a9c99", "#4b2426", "#d3cfc2", "#3d4a5a", "#6c665a"], "peso_sorte": 22
+  },
+  "perua": {
+    "nome": "veiculos.modelo.perua", "classe": "carro", "conjunto": "carro", "comp": 4.5, "larg": 1.72, "alto": 1.5, "eixo_d": 1.34, "eixo_t": -1.28, "bitola": 0.73, "roda_r": 0.3,
+    "massa": 1180, "forca": 4700, "potencia": 64, "vmax": 39, "re": 6, "marchas": 5, "curva": 0.75, "mao": 0.92, "gira": 0.9, "tomba": 1.7, "esterco": 0.57, "freio": 7.4, "tracao": 0.6, "aderencia": 1, "sobe": 0.31, "rampa": 0.4, "vau": 0.35,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 52, "consumo_l_min": 1.4, "som": 65, "lataria": 1.1, "fechado": 0.88, "escondido": 0.4,
+    "bancos": [{ "dx": -0.38, "dz": 0.28, "porta": "esq" }, { "dx": 0.38, "dz": 0.28, "porta": "dir" }, { "dx": -0.38, "dz": -0.55, "porta": "esq" }, { "dx": 0.38, "dz": -0.55, "porta": "dir" }], "assento": 0.42,
+    "carga": { "vol": 640, "kg": 450, "onde": "tras" }, "loot": "mala_familia", "conforto": 0.62, "faroleste": 0.65, "empurra": true, "cores": ["#b9b2a0", "#5b3a2b", "#3f5148", "#7f8486", "#6a2a24"], "peso_sorte": 12
+  },
+  "picape": {
+    "nome": "veiculos.modelo.picape", "classe": "carro", "conjunto": "carro", "comp": 4.84, "larg": 1.8, "alto": 1.66, "eixo_d": 1.5, "eixo_t": -1.42, "bitola": 0.77, "roda_r": 0.36,
+    "massa": 1480, "forca": 6900, "potencia": 82, "vmax": 38, "re": 6, "marchas": 5, "curva": 0.66, "mao": 0.85, "gira": 0.8, "tomba": 1.35, "esterco": 0.55, "freio": 7, "tracao": 0.92, "aderencia": 1, "sobe": 0.5, "rampa": 0.55, "vau": 0.55,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 65, "consumo_l_min": 2, "som": 73, "lataria": 1.3, "fechado": 0.88, "escondido": 0.3,
+    "bancos": [{ "dx": -0.4, "dz": 0.35, "porta": "esq" }, { "dx": 0.4, "dz": 0.35, "porta": "dir" }], "assento": 0.56,
+    "carga": { "vol": 1100, "kg": 850, "onde": "cacamba", "aberta": true }, "loot": "cacamba", "conforto": 0.42, "faroleste": 0.68, "empurra": true, "cores": ["#7f8f98", "#5a1f1b", "#c9c4b5", "#38423a", "#8a6d3d"], "peso_sorte": 14
+  },
+  "van": {
+    "nome": "veiculos.modelo.van", "classe": "carro", "conjunto": "carro", "comp": 4.74, "larg": 1.92, "alto": 2.1, "eixo_d": 1.55, "eixo_t": -1.4, "bitola": 0.82, "roda_r": 0.33,
+    "massa": 1750, "forca": 6200, "potencia": 78, "vmax": 34, "re": 5, "marchas": 5, "curva": 0.56, "mao": 0.75, "gira": 0.68, "tomba": 1.13, "esterco": 0.6, "freio": 6.8, "tracao": 0.62, "aderencia": 0.95, "sobe": 0.32, "rampa": 0.36, "vau": 0.4,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 70, "consumo_l_min": 2.1, "som": 70, "lataria": 1.2, "fechado": 0.92, "escondido": 0.75,
+    "bancos": [{ "dx": -0.46, "dz": 1.0, "porta": "esq" }, { "dx": 0.46, "dz": 1.0, "porta": "dir" }, { "dx": -0.46, "dz": 0.1, "porta": "dir" }, { "dx": 0.46, "dz": 0.1, "porta": "dir" }, { "dx": -0.46, "dz": -0.8, "porta": "dir" }, { "dx": 0.46, "dz": -0.8, "porta": "tras" }], "assento": 0.62,
+    "carga": { "vol": 1600, "kg": 900, "onde": "dentro" }, "loot": "van", "conforto": 0.72, "moradia": true, "faroleste": 0.75, "empurra": true, "cores": ["#cdc9bc", "#8f9391", "#5f6d72", "#a99f86"], "peso_sorte": 10
+  },
+  "viatura": {
+    "nome": "veiculos.modelo.viatura", "classe": "carro", "conjunto": "carro", "comp": 4.45, "larg": 1.74, "alto": 1.55, "eixo_d": 1.34, "eixo_t": -1.28, "bitola": 0.74, "roda_r": 0.31,
+    "massa": 1240, "forca": 5600, "potencia": 84, "vmax": 45, "re": 6, "marchas": 5, "curva": 0.86, "mao": 1.05, "gira": 1.05, "tomba": 1.9, "esterco": 0.6, "freio": 8.2, "tracao": 0.62, "aderencia": 1.05, "sobe": 0.32, "rampa": 0.42, "vau": 0.36,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 55, "consumo_l_min": 1.6, "som": 70, "lataria": 1.3, "fechado": 0.92, "escondido": 0.35, "sirene": true,
+    "bancos": [{ "dx": -0.38, "dz": 0.22, "porta": "esq" }, { "dx": 0.38, "dz": 0.22, "porta": "dir" }, { "dx": -0.38, "dz": -0.66, "porta": "esq" }, { "dx": 0.38, "dz": -0.66, "porta": "dir" }], "assento": 0.42,
+    "carga": { "vol": 400, "kg": 380, "onde": "tras" }, "loot": "viatura", "conforto": 0.48, "faroleste": 0.66, "empurra": true, "cores": ["#c8c6bd", "#2c3036"], "peso_sorte": 4
+  },
+  "ambulancia": {
+    "nome": "veiculos.modelo.ambulancia", "classe": "carro", "conjunto": "carro", "comp": 5.7, "larg": 2.0, "alto": 2.45, "eixo_d": 1.8, "eixo_t": -1.55, "bitola": 0.85, "roda_r": 0.34,
+    "massa": 2350, "forca": 7600, "potencia": 96, "vmax": 36, "re": 5, "marchas": 5, "curva": 0.52, "mao": 0.72, "gira": 0.6, "tomba": 0.97, "esterco": 0.58, "freio": 6.8, "tracao": 0.62, "aderencia": 0.95, "sobe": 0.32, "rampa": 0.36, "vau": 0.42,
+    "combustiveis": ["diesel"], "tanque_l": 80, "consumo_l_min": 2.5, "som": 75, "lataria": 1.4, "fechado": 0.95, "escondido": 0.85, "sirene": true,
+    "bancos": [{ "dx": -0.48, "dz": 1.3, "porta": "esq" }, { "dx": 0.48, "dz": 1.3, "porta": "dir" }, { "dx": 0.5, "dz": -0.4, "porta": "tras" }, { "dx": -0.35, "dz": -1.2, "porta": "tras", "leito": true }], "assento": 0.66,
+    "carga": { "vol": 1300, "kg": 800, "onde": "dentro" }, "loot": "ambulancia", "conforto": 0.8, "moradia": true, "faroleste": 0.8, "empurra": false, "cores": ["#d6d2c6"], "peso_sorte": 3
+  },
+  "onibus": {
+    "nome": "veiculos.modelo.onibus", "classe": "pesado", "conjunto": "pesado", "comp": 10.56, "larg": 2.5, "alto": 3.05, "eixo_d": 3.0, "eixo_t": -2.6, "bitola": 1.08, "roda_r": 0.48,
+    "massa": 10200, "forca": 31000, "potencia": 165, "vmax": 24, "re": 3.5, "marchas": 6, "curva": 0.36, "mao": 0.5, "gira": 0.36, "tomba": 0.67, "esterco": 0.75, "freio": 5.4, "tracao": 0.68, "aderencia": 0.86, "sobe": 0.4, "rampa": 0.28, "vau": 0.6,
+    "combustiveis": ["diesel"], "tanque_l": 220, "consumo_l_min": 6.6, "som": 101, "lataria": 2.6, "fechado": 0.96, "escondido": 0.85,
+    "bancos": [{ "dx": -0.75, "dz": 4.3, "porta": "dir" }, { "dx": 0.75, "dz": 2.6, "porta": "dir" }, { "dx": -0.75, "dz": 2.6, "porta": "dir" }, { "dx": -0.75, "dz": 1.2, "porta": "dir" }, { "dx": 0.75, "dz": 1.2, "porta": "dir" }, { "dx": -0.75, "dz": -0.8, "porta": "dir" }, { "dx": 0.75, "dz": -0.8, "porta": "dir" }, { "dx": -0.75, "dz": -2.4, "porta": "tras" }, { "dx": 0.75, "dz": -2.4, "porta": "tras" }, { "dx": 0, "dz": -4.4, "porta": "tras" }], "assento": 1.0,
+    "carga": { "vol": 4200, "kg": 2600, "onde": "dentro" }, "loot": "onibus", "conforto": 0.75, "moradia": true, "faroleste": 1.0, "empurra": false, "cores": ["#b8912b", "#2f4d5c", "#7a2b25", "#9da19c"], "peso_sorte": 5
+  },
+  "onibus_escolar": {
+    "nome": "veiculos.modelo.onibus_escolar", "classe": "pesado", "conjunto": "pesado", "comp": 7.8, "larg": 2.3, "alto": 2.85, "eixo_d": 2.3, "eixo_t": -1.9, "bitola": 1.0, "roda_r": 0.43,
+    "massa": 6200, "forca": 21000, "potencia": 118, "vmax": 25, "re": 3.5, "marchas": 5, "curva": 0.4, "mao": 0.55, "gira": 0.42, "tomba": 0.75, "esterco": 0.72, "freio": 5.8, "tracao": 0.68, "aderencia": 0.88, "sobe": 0.45, "rampa": 0.32, "vau": 0.6,
+    "combustiveis": ["diesel"], "tanque_l": 150, "consumo_l_min": 5, "som": 94, "lataria": 2.2, "fechado": 0.96, "escondido": 0.85,
+    "bancos": [{ "dx": -0.7, "dz": 2.9, "porta": "dir" }, { "dx": 0.7, "dz": 1.5, "porta": "dir" }, { "dx": -0.7, "dz": 1.5, "porta": "dir" }, { "dx": -0.7, "dz": 0.2, "porta": "dir" }, { "dx": 0.7, "dz": 0.2, "porta": "dir" }, { "dx": -0.7, "dz": -1.2, "porta": "tras" }, { "dx": 0.7, "dz": -1.2, "porta": "tras" }, { "dx": 0, "dz": -2.8, "porta": "tras" }], "assento": 0.95,
+    "carga": { "vol": 2800, "kg": 1800, "onde": "dentro" }, "loot": "escolar", "conforto": 0.7, "moradia": true, "faroleste": 0.95, "empurra": false, "cores": ["#b98a1e"], "peso_sorte": 2
+  },
+  "caminhao": {
+    "nome": "veiculos.modelo.caminhao", "classe": "pesado", "conjunto": "pesado", "comp": 6.8, "larg": 2.35, "alto": 2.7, "eixo_d": 2.2, "eixo_t": -1.7, "bitola": 1.0, "roda_r": 0.46,
+    "massa": 5400, "forca": 24000, "potencia": 128, "vmax": 26, "re": 4, "marchas": 6, "curva": 0.44, "mao": 0.58, "gira": 0.46, "tomba": 0.82, "esterco": 0.66, "freio": 5.8, "tracao": 0.75, "aderencia": 0.88, "sobe": 0.5, "rampa": 0.38, "vau": 0.7,
+    "combustiveis": ["diesel"], "tanque_l": 160, "consumo_l_min": 5.2, "som": 104, "lataria": 2.8, "fechado": 0.9, "escondido": 0.35,
+    "bancos": [{ "dx": -0.65, "dz": 2.0, "porta": "esq" }, { "dx": 0.65, "dz": 2.0, "porta": "dir" }, { "dx": 0, "dz": 2.0, "porta": "dir" }], "assento": 1.15,
+    "carga": { "vol": 6000, "kg": 4200, "onde": "cacamba", "aberta": true }, "loot": "caminhao", "conforto": 0.55, "faroleste": 0.95, "empurra": false, "cores": ["#3b5f86", "#7a2620", "#8d8b80", "#4a5a3b"], "peso_sorte": 5
+  },
+  "caminhao_carga": {
+    "nome": "veiculos.modelo.caminhao_carga", "classe": "pesado", "conjunto": "pesado", "comp": 8.5, "larg": 2.5, "alto": 3.7, "eixo_d": 2.7, "eixo_t": -2.4, "bitola": 1.08, "roda_r": 0.5,
+    "massa": 9200, "forca": 34000, "potencia": 185, "vmax": 25, "re": 3, "marchas": 8, "curva": 0.35, "mao": 0.48, "gira": 0.34, "tomba": 0.65, "esterco": 0.7, "freio": 5, "tracao": 0.7, "aderencia": 0.84, "sobe": 0.45, "rampa": 0.3, "vau": 0.7,
+    "combustiveis": ["diesel"], "tanque_l": 300, "consumo_l_min": 7.2, "som": 112, "lataria": 3.4, "fechado": 0.9, "escondido": 0.4,
+    "bancos": [{ "dx": -0.7, "dz": 3.1, "porta": "esq" }, { "dx": 0.7, "dz": 3.1, "porta": "dir" }, { "dx": 0, "dz": 2.4, "porta": "esq", "leito": true }], "assento": 1.3,
+    "carga": { "vol": 11000, "kg": 7500, "onde": "bau" }, "loot": "bau", "conforto": 0.72, "faroleste": 1.0, "empurra": false, "cores": ["#2f4f73", "#6b2420", "#a7a294", "#3d4037"], "peso_sorte": 4
+  },
+  "moto": {
+    "nome": "veiculos.modelo.moto", "classe": "moto", "conjunto": "moto", "comp": 1.9, "larg": 0.72, "alto": 1.1, "eixo_d": 0.605, "eixo_t": -0.62, "bitola": 0, "roda_r": 0.29, "guidao": 1.12,
+    "massa": 118, "forca": 1050, "potencia": 12.5, "vmax": 31, "re": 0.8, "marchas": 5, "curva": 0.86, "mao": 1.25, "gira": 1.2, "esterco": 0.72, "freio": 7.2, "tracao": 0.7, "aderencia": 0.96, "sobe": 0.36, "rampa": 0.6, "vau": 0.35,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 14, "consumo_l_min": 0.34, "som": 75, "lataria": 0.4, "fechado": 0, "escondido": 0,
+    "bancos": [{ "dx": 0, "dz": -0.1, "porta": "aberto" }, { "dx": 0, "dz": -0.55, "porta": "aberto" }], "assento": 0.78, "pedal": true,
+    "carga": { "vol": 45, "kg": 25, "onde": "caixa" }, "loot": "bau_moto", "conforto": 0, "faroleste": 0.8, "empurra": true, "cores": ["#8f2a20", "#1f2224", "#2f4766", "#8b8d86"], "peso_sorte": 14
+  },
+  "motoneta": {
+    "nome": "veiculos.modelo.motoneta", "classe": "moto", "conjunto": "moto", "comp": 1.8, "larg": 0.72, "alto": 1.1, "eixo_d": 0.6, "eixo_t": -0.56, "bitola": 0, "roda_r": 0.215, "guidao": 1.0,
+    "massa": 96, "forca": 820, "potencia": 7.2, "vmax": 21, "re": 0.8, "marchas": 3, "curva": 0.68, "mao": 1.15, "gira": 1.15, "esterco": 0.82, "freio": 6.4, "tracao": 0.66, "aderencia": 0.9, "sobe": 0.26, "rampa": 0.42, "vau": 0.26,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 7, "consumo_l_min": 0.24, "som": 58, "lataria": 0.45, "fechado": 0, "escondido": 0,
+    "bancos": [{ "dx": 0, "dz": -0.1, "porta": "aberto" }, { "dx": 0, "dz": -0.55, "porta": "aberto" }], "assento": 0.78, "pedal": true,
+    "carga": { "vol": 32, "kg": 18, "onde": "caixa" }, "loot": "bau_moto", "conforto": 0, "faroleste": 0.75, "empurra": true, "cores": ["#5f8a86", "#b8b2a0", "#8a3a34", "#3a4a5e"], "peso_sorte": 5
+  },
+  "moto_trilha": {
+    "nome": "veiculos.modelo.moto_trilha", "classe": "moto", "conjunto": "moto", "comp": 2, "larg": 0.72, "alto": 1.1, "eixo_d": 0.605, "eixo_t": -0.62, "bitola": 0, "roda_r": 0.29, "guidao": 1.14,
+    "massa": 112, "forca": 1250, "potencia": 14, "vmax": 28, "re": 0.8, "marchas": 5, "curva": 0.8, "mao": 1.3, "gira": 1.25, "esterco": 0.76, "freio": 6.8, "tracao": 0.9, "aderencia": 1.0, "sobe": 0.48, "rampa": 0.78, "vau": 0.5,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 9, "consumo_l_min": 0.38, "som": 88, "lataria": 0.4, "fechado": 0, "escondido": 0,
+    "bancos": [{ "dx": 0, "dz": -0.1, "porta": "aberto" }, { "dx": 0, "dz": -0.55, "porta": "aberto" }], "assento": 0.78, "pedal": true,
+    "carga": { "vol": 8, "kg": 10, "onde": "caixa" }, "loot": "bau_trilha", "conforto": 0, "faroleste": 0.8, "empurra": true, "cores": ["#9a7a1c", "#7a2620", "#2f4a3a", "#c9c4b5"], "peso_sorte": 4
+  },
+  "bicicleta": {
+    "nome": "veiculos.modelo.bicicleta", "classe": "bicicleta", "conjunto": "bicicleta", "comp": 1.75, "larg": 0.55, "alto": 1.05, "eixo_d": 0.52, "eixo_t": -0.52, "bitola": 0, "roda_r": 0.33, "guidao": 0.92,
+    "massa": 16, "forca": 170, "potencia": 0.42, "vmax": 9.2, "re": 0.6, "marchas": 1, "curva": 0.55, "mao": 1.2, "gira": 1.2, "esterco": 0.8, "freio": 5.2, "tracao": 0.7, "aderencia": 0.86, "sobe": 0.36, "rampa": 0.6, "vau": 0.3,
+    "combustiveis": [], "tanque_l": 0, "consumo_l_min": 0, "som": 3, "lataria": 0.15, "fechado": 0, "escondido": 0,
+    "bancos": [{ "dx": 0, "dz": -0.15, "porta": "aberto" }], "assento": 0.86,
+    "carga": { "vol": 25, "kg": 12, "onde": "cesto", "aberta": true }, "loot": "cesto", "conforto": 0, "empurra": true, "cores": ["#6d2a22", "#2d4a3d", "#33373a", "#8a7a3a"], "peso_sorte": 10
+  },
+  "carroca": {
+    "nome": "veiculos.modelo.carroca", "classe": "carroca", "conjunto": "carroca", "comp": 2.9, "larg": 1.6, "alto": 1.2, "eixo_d": 0, "eixo_t": -0.3, "bitola": 0.72, "roda_r": 0.42, "varal": 1.9,
+    "massa": 210, "forca": 900, "potencia": 2.4, "vmax": 5.6, "re": 0.7, "marchas": 1, "esterco": 0.6, "freio": 3.2, "tracao": 1, "aderencia": 0.8, "sobe": 0.42, "rampa": 0.4, "vau": 0.5,
+    "combustiveis": [], "tanque_l": 0, "consumo_l_min": 0, "som": 16, "lataria": 0.6, "fechado": 0, "escondido": 0, "animal": "cavalo",
+    "bancos": [{ "dx": -0.35, "dz": 0.7, "porta": "aberto" }, { "dx": 0.35, "dz": 0.7, "porta": "aberto" }, { "dx": 0, "dz": -0.7, "porta": "aberto" }], "assento": 0.72,
+    "carga": { "vol": 1300, "kg": 480, "onde": "cacamba", "aberta": true }, "loot": "carroca", "conforto": 0.5, "empurra": true, "cores": ["#6b4a2f", "#5a4636", "#3f5a52"], "peso_sorte": 5
+  },
+  "barco_pesca": {
+    "nome": "veiculos.modelo.barco_pesca", "classe": "barco", "conjunto": "barco", "comp": 6.7, "larg": 2.2, "alto": 2.1, "eixo_d": 2.2, "eixo_t": -2.4, "bitola": 0.8, "roda_r": 0,
+    "massa": 2100, "forca": 5200, "potencia": 34, "vmax": 8.5, "re": 2, "marchas": 1, "esterco": 0.7, "freio": 0.9, "tracao": 1, "aderencia": 1, "sobe": 0, "rampa": 0, "vau": 99,
+    "combustiveis": ["diesel"], "tanque_l": 90, "consumo_l_min": 2.8, "som": 81, "lataria": 1.6, "fechado": 0.35, "escondido": 0.4,
+    "bancos": [{ "dx": 0, "dz": 0.4, "porta": "aberto" }, { "dx": -0.6, "dz": -1.2, "porta": "aberto" }, { "dx": 0.6, "dz": -1.2, "porta": "aberto" }, { "dx": 0, "dz": 1.9, "porta": "aberto" }], "assento": 0.35, "pedal": true,
+    "carga": { "vol": 1500, "kg": 900, "onde": "dentro", "aberta": true }, "loot": "barco", "conforto": 0.6, "moradia": true, "faroleste": 0, "empurra": false, "cores": ["#3f6b78", "#7f3a2c", "#a39d86", "#3c5b43"], "peso_sorte": 3
+  },
+  "canoa": {
+    "nome": "veiculos.modelo.canoa", "classe": "barco", "conjunto": "canoa", "comp": 3.9, "larg": 0.86, "alto": 0.5, "eixo_d": 1.2, "eixo_t": -1.2, "bitola": 0.3, "roda_r": 0,
+    "massa": 62, "forca": 150, "potencia": 0.3, "vmax": 2.6, "re": 1.2, "marchas": 1, "esterco": 0.9, "freio": 0.8, "tracao": 1, "aderencia": 1, "sobe": 0, "rampa": 0, "vau": 99,
+    "combustiveis": [], "tanque_l": 0, "consumo_l_min": 0, "som": 5, "lataria": 0.5, "fechado": 0, "escondido": 0, "remo": true,
+    "bancos": [{ "dx": 0, "dz": -0.9, "porta": "aberto" }, { "dx": 0, "dz": 0.7, "porta": "aberto" }], "assento": 0.12,
+    "carga": { "vol": 180, "kg": 120, "onde": "dentro", "aberta": true }, "loot": "canoa", "conforto": 0.2, "empurra": true, "cores": ["#5b4631", "#41574c", "#6f5a3a"], "peso_sorte": 4
+  },
+  "trator": {
+    "nome": "veiculos.modelo.trator", "classe": "trator", "conjunto": "trator", "comp": 3.6, "larg": 1.86, "alto": 2.3, "eixo_d": 1.05, "eixo_t": -0.95, "bitola": 0.75, "roda_r": 0.62,
+    "massa": 2900, "forca": 24000, "potencia": 52, "vmax": 8.5, "re": 2.8, "marchas": 6, "curva": 0.4, "mao": 0.6, "gira": 0.6, "tomba": 0.81, "esterco": 0.82, "freio": 4.6, "tracao": 0.95, "aderencia": 1.1, "sobe": 0.7, "rampa": 0.65, "vau": 0.9,
+    "combustiveis": ["diesel"], "tanque_l": 70, "consumo_l_min": 2.6, "som": 109, "lataria": 2.4, "fechado": 0, "escondido": 0,
+    "bancos": [{ "dx": 0, "dz": -0.6, "porta": "aberto" }], "assento": 1.05,
+    "carga": { "vol": 60, "kg": 80, "onde": "caixa" }, "loot": "trator", "conforto": 0, "faroleste": 0.55, "empurra": false, "cores": ["#7c3a22", "#7d6a26", "#3f5440"], "peso_sorte": 2
+  },
+  "popular": {
+    "nome": "veiculos.modelo.popular", "classe": "carro", "conjunto": "carro", "comp": 3.82, "larg": 1.6, "alto": 1.35, "eixo_d": 1.2, "eixo_t": -1.16, "bitola": 0.68, "roda_r": 0.285,
+    "massa": 810, "forca": 3700, "potencia": 42, "vmax": 36, "re": 6, "marchas": 5, "curva": 0.72, "mao": 0.95, "gira": 1, "tomba": 1.6, "esterco": 0.62, "freio": 7, "tracao": 0.6, "aderencia": 0.97, "sobe": 0.32, "rampa": 0.42, "vau": 0.34,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 40, "consumo_l_min": 1, "som": 64, "lataria": 0.95, "fechado": 0.9, "escondido": 0.35,
+    "bancos": [{"dx": -0.36, "dz": 0.06, "porta": "esq"}, {"dx": 0.36, "dz": 0.06, "porta": "dir"}, {"dx": -0.36, "dz": -0.74, "porta": "esq"}, {"dx": 0.36, "dz": -0.74, "porta": "dir"}], "assento": 0.42,
+    "carga": {"vol": 210, "kg": 300, "onde": "tras"}, "loot": "mala_popular", "conforto": 0.4, "faroleste": 0.62, "empurra": true, "cores": ["#2b3a78", "#2b3a78", "#c9c4b4", "#7a2a22", "#8a8d86", "#4a5240"], "peso_sorte": 14
+  },
+  "buggy": {
+    "nome": "veiculos.modelo.buggy", "classe": "carro", "conjunto": "buggy", "comp": 3.46, "larg": 1.72, "alto": 1.5, "eixo_d": 1.08, "eixo_t": -0.96, "bitola": 0.7, "roda_r": 0.32,
+    "massa": 610, "forca": 3500, "potencia": 42, "vmax": 33, "re": 5, "marchas": 4, "curva": 0.8, "mao": 1.1, "gira": 1.15, "tomba": 1.8, "esterco": 0.64, "freio": 6.6, "tracao": 0.74, "aderencia": 0.96, "sobe": 0.4, "rampa": 0.55, "vau": 0.32, "flutua": 0.65,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 38, "consumo_l_min": 1.05, "som": 78, "lataria": 0.6, "fechado": 0.15, "escondido": 0.05,
+    "bancos": [{"dx": -0.3, "dz": -0.1, "porta": "aberto"}, {"dx": 0.3, "dz": -0.1, "porta": "aberto"}, {"dx": -0.3, "dz": -0.6, "porta": "aberto"}, {"dx": 0.3, "dz": -0.6, "porta": "aberto"}], "assento": 0.44,
+    "carga": {"vol": 90, "kg": 120, "onde": "caixa", "aberta": true}, "loot": "praia", "conforto": 0.15, "faroleste": 0.7, "empurra": true, "cores": ["#8f5a3a", "#7c7a4a", "#3f6670", "#8a8478"], "peso_sorte": 2
+  },
+  "moto_policia": {
+    "nome": "veiculos.modelo.moto_policia", "classe": "moto", "conjunto": "moto", "comp": 2.1, "larg": 0.86, "alto": 1.15, "eixo_d": 0.605, "eixo_t": -0.62, "bitola": 0, "roda_r": 0.29, "guidao": 1.12,
+    "massa": 168, "forca": 1650, "potencia": 22, "vmax": 38, "re": 0.8, "marchas": 5, "curva": 0.84, "mao": 1.1, "gira": 1.05, "esterco": 0.7, "freio": 8, "tracao": 0.74, "aderencia": 1, "sobe": 0.36, "rampa": 0.6, "vau": 0.36,
+    "combustiveis": ["gasolina", "etanol"], "tanque_l": 18, "consumo_l_min": 0.46, "som": 80, "lataria": 0.55, "fechado": 0, "escondido": 0, "sirene": true,
+    "bancos": [{"dx": 0, "dz": -0.1, "porta": "aberto"}, {"dx": 0, "dz": -0.55, "porta": "aberto"}], "assento": 0.78, "pedal": true,
+    "carga": {"vol": 60, "kg": 30, "onde": "caixa"}, "loot": "bau_policia", "conforto": 0, "faroleste": 0.85, "empurra": true, "cores": ["#d2d2c8"], "peso_sorte": 1
+  },
+  "jabuti": {
+    "nome": "veiculos.modelo.jabuti", "classe": "pesado", "conjunto": "pesado", "comp": 6.4, "larg": 2.46, "alto": 2.78, "eixo_d": 1.92, "eixo_t": -1.72, "bitola": 0.96, "roda_r": 0.52,
+    "massa": 7400, "forca": 27000, "potencia": 112, "vmax": 20, "re": 3.6, "marchas": 5, "curva": 0.42, "mao": 0.55, "gira": 0.42, "tomba": 0.79, "esterco": 0.5, "freio": 6, "tracao": 0.95, "aderencia": 0.92, "sobe": 0.6, "rampa": 0.52, "vau": 0.85,
+    "combustiveis": ["diesel"], "tanque_l": 190, "consumo_l_min": 9, "som": 122, "lataria": 7, "blindado": 1, "frente": 0.8, "busca": true, "fechado": 1, "escondido": 0.6, "sirene": true,
+    "bancos": [{"dx": -0.5, "dz": 1, "porta": "esq"}, {"dx": 0.5, "dz": 1, "porta": "dir"}, {"dx": -0.78, "dz": -0.6, "porta": "tras"}, {"dx": 0.78, "dz": -0.6, "porta": "tras"}, {"dx": -0.78, "dz": -1.8, "porta": "tras"}, {"dx": 0.78, "dz": -1.8, "porta": "tras"}], "assento": 1.18,
+    "carga": {"vol": 2200, "kg": 1500, "onde": "dentro"}, "loot": "jabuti", "conforto": 0.5, "moradia": true, "faroleste": 1.1, "empurra": false, "cores": ["#262a2d"], "peso_sorte": 1
+  },
+  "carro_forte": {
+    "nome": "veiculos.modelo.carro_forte", "classe": "pesado", "conjunto": "pesado", "comp": 6.1, "larg": 2.32, "alto": 2.6, "eixo_d": 1.82, "eixo_t": -1.66, "bitola": 0.9, "roda_r": 0.43,
+    "massa": 5300, "forca": 20000, "potencia": 98, "vmax": 23, "re": 4, "marchas": 5, "curva": 0.42, "mao": 0.58, "gira": 0.45, "tomba": 0.78, "esterco": 0.55, "freio": 6, "tracao": 0.72, "aderencia": 0.9, "sobe": 0.42, "rampa": 0.4, "vau": 0.6,
+    "combustiveis": ["diesel"], "tanque_l": 140, "consumo_l_min": 6, "som": 98, "lataria": 5, "blindado": 0.92, "frente": 0.45, "cofre": true, "fechado": 1, "escondido": 0.55,
+    "bancos": [{"dx": -0.46, "dz": 0.9, "porta": "esq"}, {"dx": 0.46, "dz": 0.9, "porta": "dir"}], "assento": 1.02,
+    "carga": {"vol": 1400, "kg": 1100, "onde": "tras"}, "loot": "cofre", "conforto": 0.4, "faroleste": 0.95, "empurra": false, "cores": ["#cfc9b2"], "peso_sorte": 1
+  },
+  "caminhao_exercito": {
+    "nome": "veiculos.modelo.caminhao_exercito", "classe": "pesado", "conjunto": "pesado", "comp": 7.46, "larg": 2.42, "alto": 2.9, "eixo_d": 2.55, "eixo_t": -1.75, "bitola": 0.98, "roda_r": 0.52,
+    "massa": 6300, "forca": 27000, "potencia": 130, "vmax": 23, "re": 4, "marchas": 6, "curva": 0.42, "mao": 0.55, "gira": 0.42, "tomba": 0.79, "esterco": 0.62, "freio": 5.8, "tracao": 0.95, "aderencia": 0.92, "sobe": 0.62, "rampa": 0.55, "vau": 0.9,
+    "combustiveis": ["diesel"], "tanque_l": 180, "consumo_l_min": 6, "som": 110, "lataria": 3.4, "frente": 0.4, "fechado": 0.88, "escondido": 0.5,
+    "bancos": [{"dx": -0.62, "dz": 1.22, "porta": "esq"}, {"dx": 0.62, "dz": 1.22, "porta": "dir"}, {"dx": -0.8, "dz": -0.6, "porta": "tras"}, {"dx": 0.8, "dz": -0.6, "porta": "tras"}, {"dx": -0.8, "dz": -2, "porta": "tras"}, {"dx": 0.8, "dz": -2, "porta": "tras"}], "assento": 1.2,
+    "carga": {"vol": 5200, "kg": 3800, "onde": "cacamba", "aberta": true}, "loot": "exercito", "conforto": 0.5, "faroleste": 1.05, "empurra": false, "cores": ["#555b3e"], "peso_sorte": 1
+  },
+  "onibus_blindado": {
+    "nome": "veiculos.modelo.onibus_blindado", "classe": "pesado", "conjunto": "pesado", "comp": 11.6, "larg": 2.8, "alto": 3.05, "eixo_d": 3, "eixo_t": -2.6, "bitola": 1.08, "roda_r": 0.48,
+    "massa": 12200, "forca": 33000, "potencia": 160, "vmax": 19, "re": 3, "marchas": 6, "curva": 0.32, "mao": 0.45, "gira": 0.3, "tomba": 0.6, "esterco": 0.72, "freio": 5, "tracao": 0.68, "aderencia": 0.84, "sobe": 0.4, "rampa": 0.26, "vau": 0.6,
+    "combustiveis": ["diesel"], "tanque_l": 220, "consumo_l_min": 9.6, "som": 108, "lataria": 4, "blindado": 0.7, "frente": 0.75, "fechado": 0.98, "escondido": 0.88,
+    "bancos": [{"dx": -0.75, "dz": 4.3, "porta": "dir"}, {"dx": 0.75, "dz": 2.6, "porta": "dir"}, {"dx": -0.75, "dz": 2.6, "porta": "dir"}, {"dx": -0.75, "dz": 1.2, "porta": "dir"}, {"dx": 0.75, "dz": 1.2, "porta": "dir"}, {"dx": -0.75, "dz": -0.8, "porta": "dir"}, {"dx": 0.75, "dz": -0.8, "porta": "dir"}, {"dx": -0.75, "dz": -2.4, "porta": "tras"}, {"dx": 0.75, "dz": -2.4, "porta": "tras"}, {"dx": 0, "dz": -4.4, "porta": "tras", "leito": true}], "assento": 1,
+    "carga": {"vol": 4600, "kg": 2600, "onde": "dentro"}, "loot": "refugio", "conforto": 0.8, "moradia": true, "faroleste": 1, "empurra": false, "cores": ["#746a4a"], "peso_sorte": 1
+  }
+}

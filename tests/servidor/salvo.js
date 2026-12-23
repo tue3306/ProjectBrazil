@@ -1,0 +1,6 @@
+import { VERSAO } from '../../jogo/core/migracoes.js'; import { MAPA } from '../../jogo/world/tabelas.js';
+/** Salvamento pequeno, no mesmo formato de sim.salvar(). */
+export function salvoDeProva({ dia = 3, nome = 'Dita', versao = VERSAO, extra = 0 } = {}) {
+  return { cabecalho: { versao, ...(versao >= 3 ? { mapa: MAPA } : {}), semente: 'prova', mods: [], dia, data: `${dia} de junho`, relogio: '07:30', nome, vivo: true, quando: 1000 + dia }, opcoes: { populacao: 1 }, tempo: { minutos: dia * 1440 + 450, reais: 9, segundosPorMinuto: 2.5, mesInicial: 6, diaInicial: 1 }, sementes: { clima: 123 }, segundos: 77.5, mundo: { ultimoId: 4 }, jogador: { nome, x: 100.5, z: 200.5, k: 0, bolsos: { id: 'bolsos', itens: [{ id: 'i1', tipo: 'facao', qtd: 1, cond: 0.5, nasc: 0, umid: 0 }] } }, estado: { corpo: { fome: 0.3 + extra } },
+    blocos: { '3_6': { visto: 10 + dia, objetos: { o0_1_7: { id: 'o0_1_7', tipo: 'porta_madeira', x: 99, z: 201, k: 0, r: 0, lado: 2, aberta: true }, o0_1_9: null }, celulas: { '99,201,0': { parede: 15 } } }, '4_6': { visto: 11 + dia, objetos: { n1_1: { id: 'n1_1', tipo: 'mesa', x: 130, z: 200, k: 0, r: 0 } }, celulas: {} }, '5_5': { visto: 12, objetos: {}, celulas: {} } } };
+}

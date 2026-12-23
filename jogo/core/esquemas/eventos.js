@@ -1,0 +1,6 @@
+// Esquema de data/eventos.json: quando, onde e com que peso cada acontecimento pode ocorrer. O que ele faz está em sim/acontecimentos_*.js.
+import { REGIOES } from '../../world/tabelas.js';
+const PARES = { dist: 'metros', dura: 'minutos' };
+export default { forma: 'mapa', campos: { peso: 'numero>0', tom: 'um:tensa|estranha|gente|mundo|triste|alivio', descanso: 'numero>=0', dist: 'lista:numero?', dura: 'lista:numero', horas: 'lista:numero?', dia_min: 'inteiro?', dia_max: 'inteiro?', vezes: 'inteiro?', regioes: 'lista:texto?', macros: 'lista:um:planalto|serra|litoral?', dentro: 'bool?', casa: 'bool?', longe: 'numero>=0?', radio: 'bool?', chuva_min: 'numero0a1?', chuva_max: 'numero0a1?', vento_min: 'numero0a1?', umidade_min: 'numero0a1?', umidade_max: 'numero0a1?' }, extra(d, tudo, erro) {
+  for (const [id, e] of Object.entries(d)) { for (const [c, u] of Object.entries(PARES)) if (e[c] && (e[c].length !== 2 || e[c][0] > e[c][1] || e[c][0] < 0)) erro(`${id} › ${c}`, `esperava [menor, maior] em ${u}`); if (e.horas && (e.horas.length !== 2 || e.horas.some((h) => h < 0 || h > 24))) erro(`${id} › horas`, 'esperava duas horas de 0 a 24'); for (const r of e.regioes || []) if (!REGIOES.includes(r)) erro(`${id} › regioes`, `região desconhecida: ${r}`); }
+} };

@@ -1,0 +1,64 @@
+{
+  "chefes": {
+    "comandante": {
+      "nome": "chefes.comandante.nome", "tipo": "comum", "traje": "tropa", "semente": 90210442, "vida": 1.7, "umid": 0.5, "postura": "congelado", "arma": ["pistola", 7, 0.7, 0.95], "distrai": true,
+      "corpo": { "altura": 1.9, "massa": 1.25, "sangue": 0.3 }, "roupas": { "cabeca": { "tipo": "capacete_choque", "cor": "#0f1113" }, "costas": { "tipo": "mochila_cargueira", "cor": "#23262b" } },
+      "bolso": [["documento"], ["cigarro", 2]], "paz": { "acao": true, "item": "apito", "segundos": 3, "de_m": 14, "pose": "beber", "som": "apito", "som_cada": 1.3, "som_m": 30, "postura": "de_pe" },
+      "premio": { "unico": "apito", "itens": [["chave", 1, { "abre": "arsenal_tropa", "apelido": "Chave do arsenal" }]] }
+    },
+    "gerente": {
+      "nome": "chefes.gerente.nome", "tipo": "ressecado", "traje": "reparticao", "semente": 55120379, "vida": 1.5, "umid": 0.34, "postura": "sentado", "distrai": true,
+      "corpo": { "altura": 1.7, "massa": 1.2, "sangue": 0.15 }, "roupas": { "casaco": { "tipo": "sueter", "cor": "#2a2d38" }, "olhos": { "tipo": "oculos", "cor": "#22201e" } },
+      "bolso": [["dinheiro", 1, { "qtd": 12 }]], "premio": { "itens": [["chave", 1, { "abre": "cofre_banco", "apelido": "Chave do cofre" }], ["chave", 1, { "abre": "gaveta_gerente", "apelido": "Chave do armário particular" }]] }
+    },
+    "carcereiro": {
+      "nome": "chefes.carcereiro.nome", "tipo": "comum", "traje": "vigilante", "semente": 71300221, "vida": 1.9, "umid": 0.62, "acordado": true,
+      "corpo": { "altura": 1.86, "massa": 1.45, "sangue": 0.35 }, "roupas": { "cabeca": { "tipo": "bone", "cor": "#1d1f24" } },
+      "bolso": [["cassetete"]], "premio": { "unico": "mestra", "itens": [["chave", 1, { "abre": "guarda_presidio", "apelido": "Chave da sala da guarda" }]] }
+    },
+    "regente": {
+      "nome": "chefes.regente.nome", "tipo": "coro", "traje": "missa", "semente": 33871904, "vida": 1.3, "umid": 0.6, "postura": "de_pe",
+      "corpo": { "altura": 1.82, "massa": 0.85, "sangue": 0.1 }, "roupas": { "casaco": { "tipo": "capa_lona", "cor": "#17181c" } },
+      "bolso": [["terco"]], "paz": { "acao": true, "item": "caderno", "segundos": 7, "de_m": 11, "pose": "falar", "som": "coro", "som_cada": 1.6, "som_m": 24, "postura": "de_pe" }, "premio": { "unico": "canto" }
+    },
+    "artilheiro": {
+      "nome": "chefes.artilheiro.nome", "tipo": "recente", "traje": "corrida", "semente": 90909093, "vida": 2.2, "umid": 0.55, "postura": "sentado",
+      "corpo": { "altura": 1.88, "massa": 1.2, "sangue": 0.4 }, "roupas": { "tronco": { "tipo": "camisa_time", "cor": "#b5492f" } }, "bolso": [], "premio": { "traco": "folego_de_varzea", "itens": [["tenis"]] }
+    },
+    "plantonista": {
+      "nome": "chefes.plantonista.nome", "tipo": "comum", "traje": "medicina", "semente": 61420079, "vida": 1.6, "umid": 0.6, "acordado": true,
+      "corpo": { "altura": 1.74, "massa": 0.9, "sangue": 0.85 }, "roupas": { "casaco": { "tipo": "jaleco", "cor": "#e2e4de" }, "rosto": { "tipo": "mascara_pff2", "cor": "#d9ddd6" } },
+      "bolso": [["bandagem", 2]], "premio": { "traco": "mao_firme", "itens": [["chave", 1, { "abre": "farmacia_plantao", "apelido": "Chave da farmácia" }]] }
+    },
+    "lavadeira": {
+      "nome": "chefes.lavadeira.nome", "tipo": "encharcado", "traje": "vestido", "semente": 48213377, "vida": 1.8, "umid": 1, "acordado": true,
+      "corpo": { "altura": 1.68, "massa": 1.35, "sangue": 0.1, "sexo": "f" }, "roupas": { "cabeca": { "tipo": "chapeu_palha", "cor": "#c2a25a" } }, "bolso": [["sabao", 2]],
+      "premio": { "traco": "estomago_acostumado", "mapa": [["represa", "chefes.lavadeira.agua_represa"], ["pesqueiro", "chefes.lavadeira.agua_pesqueiro"], ["parque_lagoa_doce", "chefes.lavadeira.agua_lagoa"]] }
+    },
+    "maquinista": {
+      "nome": "chefes.maquinista.nome", "tipo": "comum", "traje": "operario", "semente": 20771136, "vida": 1.8, "umid": 0.62, "acordado": true,
+      "corpo": { "altura": 1.8, "massa": 1.3, "sangue": 0.5 }, "roupas": { "cabeca": { "tipo": "bone", "cor": "#26282c" }, "casaco": { "tipo": "colete_refletivo", "cor": "#d8641c" } }, "bolso": [["lanterna", 1, { "carga": 0.4 }]], "premio": { "unico": "trem" }
+    }
+  },
+  "unicos": {
+    "apito": { "item": "apito" },
+    "mestra": { "item": "chaveiro_molho" },
+    "canto": { "item": "caderno" },
+    "trem": { "item": "radio_comunicador", "extra": { "carga": 1 } }
+  },
+  "lugares": {
+    "base_tropa": { "cena": "base_tropa", "ancora": { "veiculo": ["jabuti_poco"] } },
+    "bloqueio_morro": { "cena": "bloqueio_jabuti", "ancora": { "veiculo": "jabuti_morro" } },
+    "bloqueio_oeste": { "cena": "bloqueio_jabuti", "ancora": { "veiculo": "jabuti_oeste" } },
+    "banco": { "cena": "banco", "ancora": { "predio": ["predio_comercial"], "regioes": ["centro_porto", "esplanada", "cidade_satelite", "orla"], "chance": 0.3 } },
+    "carro_forte": { "cena": "carro_forte", "ancora": { "via": "rodovia", "regioes": ["serra_mata"], "perto": "motel_serra" } },
+    "presidio": { "cena": "presidio", "ancora": { "via": ["suburbana", "sitios_sul", "estrada_velha"], "regioes": ["serra_mata", "rural"] } },
+    "comboio": { "cena": "comboio", "ancora": { "via": "rodovia", "regioes": ["cerrado", "serra_mata"], "perto": "pedagio" } },
+    "helicoptero": { "cena": "helicoptero", "ancora": { "regioes": ["serra_mata"] } },
+    "coro": { "cena": "coro", "ancora": { "predio": ["igreja"], "chance": 0.5 } },
+    "plantao": { "cena": "plantao", "ancora": { "predio": ["hospital"] } },
+    "campinho": { "cena": "campinho", "ancora": { "bairro": ["vila_candanga", "poco_alto", "sol_da_chapada", "suburbio_do_trem"] } },
+    "lavadeira": { "cena": "lavadeira", "ancora": { "bairro": ["sitios_do_acude"] } },
+    "patio_trem": { "cena": "patio_trem", "ancora": { "via": "trilho", "regioes": ["suburbio"] } }
+  }
+}
